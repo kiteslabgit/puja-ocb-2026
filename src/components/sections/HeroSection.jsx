@@ -51,11 +51,15 @@ export function HeroSection() {
 
             <h1
               className={`text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight ${
-                isBn ? 'leading-[1.22]' : 'leading-[1.08]'
+                isBn ? 'leading-[1.26]' : 'leading-[1.08]'
               }`}
             >
               {t(HERO_CONTENT.headline)}
-              <span className="block mt-2 text-2xl sm:text-3xl lg:text-[2.1rem] font-medium text-lotus-200">
+              <span
+                className={`block ${
+                  isBn ? 'mt-3' : 'mt-2'
+                } text-2xl sm:text-3xl lg:text-[2.1rem] font-medium text-lotus-200`}
+              >
                 {isBn
                   ? 'বাণী অর্চনা ১৪৩২ — অফিসার্স ক্লাব ঢাকা'
                   : 'Bani Archana 1432 · Officers Club Dhaka'}

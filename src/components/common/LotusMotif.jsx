@@ -1,3 +1,5 @@
+import { useLanguage } from '../../context/LanguageContext';
+
 export function LotusIcon({ className = 'w-8 h-6', color = '#DF568C' }) {
   return (
     <svg
@@ -94,6 +96,7 @@ export function LotusSectionWatermark() {
 }
 
 export function SectionHeader({ eyebrow, title, subtitle, light = false, align = 'center' }) {
+  const { isBn } = useLanguage();
   const isLeft = align === 'left';
   return (
     <div className={isLeft ? 'max-w-3xl text-left' : 'mx-auto max-w-3xl text-center'}>
@@ -111,9 +114,9 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       )}
 
       <h2
-        className={`text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight leading-[1.18] ${
-          light ? 'text-white' : 'text-navy-900'
-        }`}
+        className={`text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
+          isBn ? 'leading-[1.28]' : 'leading-[1.18]'
+        } ${light ? 'text-white' : 'text-navy-900'}`}
       >
         {title}
       </h2>

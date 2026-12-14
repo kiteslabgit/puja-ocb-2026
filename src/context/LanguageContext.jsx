@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { createContext, useContext, useLayoutEffect, useMemo, useState } from 'react';
 
 const STORAGE_KEY = 'ocd-saraswati-puja-2026-lang';
 
@@ -15,12 +15,15 @@ export function LanguageProvider({ children }) {
     return 'en';
   });
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    const isBn = lang === 'bn';
     document.documentElement.lang = lang;
-    document.title =
-      lang === 'bn'
-        ? 'বাণী অর্চনা ১৪৩২ | সরস্বতী পূজা ২০২৬ — অফিসার্স ক্লাব ঢাকা'
-        : 'Saraswati Puja 2026 | Bani Archana 1432 — Officers Club Dhaka';
+    document.documentElement.dataset.lang = lang;
+    document.body.classList.toggle('font-bn', isBn);
+    document.body.classList.toggle('font-en', !isBn);
+    document.title = isBn
+      ? 'বাণী অর্চনা ১৪৩২ | সরস্বতী পূজা ২০২৬ — অফিসার্স ক্লাব ঢাকা'
+      : 'Saraswati Puja 2026 | Bani Archana 1432 — Officers Club Dhaka';
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
     } catch {

@@ -5,7 +5,7 @@ import { LotusIcon } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function HeritagePreviewSection({ onOpenHeritagePage }) {
-  const { t } = useLanguage();
+  const { t, isBn } = useLanguage();
 
   return (
     <section className="relative py-20 sm:py-24 bg-white overflow-hidden">
@@ -19,7 +19,11 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                 <span>{t(TIMELINE_CONTENT.eyebrow)}</span>
               </div>
 
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900 tracking-tight leading-tight">
+              <h2
+                className={`text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900 tracking-tight ${
+                  isBn ? 'leading-[1.3]' : 'leading-tight'
+                }`}
+              >
                 {t(TIMELINE_CONTENT.pageCtaTitle)}
               </h2>
 

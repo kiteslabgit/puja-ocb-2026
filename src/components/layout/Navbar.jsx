@@ -81,7 +81,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 surface={scrolled ? 'light' : 'dark'}
                 size="md"
               />
-              <div className="leading-tight">
+              <div className={isBn ? 'leading-snug' : 'leading-tight'}>
                 <div
                   className={`text-sm sm:text-base font-bold tracking-tight whitespace-nowrap transition-colors ${
                     scrolled ? 'text-navy-900' : 'text-white'

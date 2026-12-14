@@ -136,7 +136,11 @@ export function PublicationsSection() {
                   </div>
 
                   <div className="relative my-auto py-2">
-                    <h3 className="text-2xl font-bold tracking-tight text-white leading-tight">
+                    <h3
+                      className={`text-2xl font-bold tracking-tight text-white ${
+                        isBn ? 'leading-[1.32]' : 'leading-tight'
+                      }`}
+                    >
                       {t(pub.title)}
                     </h3>
                     <p className="mt-1.5 text-xs font-medium text-navy-100/85 line-clamp-2">

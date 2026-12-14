@@ -78,7 +78,11 @@ export function ExecutiveCommitteePage({ onNavigate }) {
             <span>{t(COMMITTEE_CONTENT.eyebrow)}</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-[1.15]">
+          <h1
+            className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
+              isBn ? 'leading-[1.28]' : 'leading-[1.15]'
+            }`}
+          >
             {t(COMMITTEE_CONTENT.pageTitle)}
           </h1>
 

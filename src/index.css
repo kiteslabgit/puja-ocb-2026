@@ -3,6 +3,7 @@
 @theme {
   --font-en: "Google Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-bn: "Noto Serif Bengali", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-en);
 
   /* Brand Palette: Navy Blue, Lotus Pink, and White */
   --color-navy-950: #061229;
@@ -32,6 +33,19 @@
   }
 
   html[lang="bn"] {
+    --default-font-family: var(--font-bn);
+    --font-sans: var(--font-bn);
+    font-family: var(--font-bn);
+    font-optical-sizing: auto;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang="bn"] body,
+  html[lang="bn"] button,
+  html[lang="bn"] input,
+  html[lang="bn"] textarea,
+  html[lang="bn"] select {
     font-family: var(--font-bn);
   }
 
@@ -40,13 +54,24 @@
   }
 }
 
-/* Explicit typography helpers for mixed-script rendering */
-.font-en {
+/* Preserve continuous Bengali matra (মাত্রা) and conjunct shaping across all tracked labels & headings */
+html[lang="bn"] [class*="tracking-"] {
+  letter-spacing: 0 !important;
+}
+
+/* Explicit typography helpers for mixed-script & diacritical Sanskrit rendering */
+.font-en,
+html[lang="bn"] .font-en {
   font-family: var(--font-en);
+  letter-spacing: normal;
 }
 
 .font-bn {
   font-family: var(--font-bn);
+  letter-spacing: 0;
+  font-optical-sizing: auto;
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
 }
 
 /* Subtle ceremonial lotus-petal geometric pattern */

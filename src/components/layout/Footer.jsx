@@ -49,7 +49,11 @@ export function Footer({ onNavigate }) {
             <div className="flex items-center gap-3.5">
               <BrandCrest alt={t(SITE_META.brandSub)} surface="dark" size="lg" />
               <div>
-                <h2 className="text-lg font-bold text-white leading-tight">
+                <h2
+                  className={`text-lg font-bold text-white ${
+                    isBn ? 'leading-[1.32]' : 'leading-tight'
+                  }`}
+                >
                   {t(SITE_META.brandTitle)}
                 </h2>
                 <p className="text-xs font-semibold text-lotus-300 mt-0.5">
