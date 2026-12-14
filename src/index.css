@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@theme {
+  --font-en: "Google Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-bn: "Noto Serif Bengali", Georgia, Cambria, "Times New Roman", serif;
+
+  /* Brand Palette: Navy Blue, Lotus Pink, and White */
+  --color-navy-950: #061229;
+  --color-navy-900: #0B1F44;
+  --color-navy-800: #132C5E;
+  --color-navy-700: #1D3E7A;
+  --color-navy-600: #2C5398;
+  --color-navy-100: #E8EFFA;
+  --color-navy-50: #F4F7FC;
+
+  --color-lotus-700: #9E2356;
+  --color-lotus-600: #C2366F;
+  --color-lotus-500: #DF568C;
+  --color-lotus-400: #EC7CA9;
+  --color-lotus-300: #F5AECB;
+  --color-lotus-200: #FAD3E3;
+  --color-lotus-100: #FDEBF2;
+  --color-lotus-50: #FFF6FA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-en);
+    scroll-padding-top: 5.25rem;
+    background-color: #ffffff;
+    color: var(--color-navy-900);
+  }
+
+  html[lang="bn"] {
+    font-family: var(--font-bn);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Explicit typography helpers for mixed-script rendering */
+.font-en {
+  font-family: var(--font-en);
+}
+
+.font-bn {
+  font-family: var(--font-bn);
+}
+
+/* Subtle ceremonial lotus-petal geometric pattern */
+.bg-lotus-lattice {
+  background-image: radial-gradient(rgba(223, 86, 140, 0.12) 1px, transparent 1px),
+    radial-gradient(rgba(11, 31, 68, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.bg-navy-mesh {
+  background-color: #0B1F44;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(223, 86, 140, 0.22) 0px, transparent 52%),
+    radial-gradient(at 88% 12%, rgba(44, 83, 152, 0.42) 0px, transparent 48%),
+    radial-gradient(at 78% 88%, rgba(223, 86, 140, 0.16) 0px, transparent 50%);
+}
+
+/* Editorial hairlines */
+.lotus-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.lotus-divider::before,
+.lotus-divider::after {
+  content: "";
+  height: 1px;
+  width: 3.5rem;
+  background: linear-gradient(90deg, transparent, rgba(223, 86, 140, 0.55), transparent);
+}
+
+/* Refined custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f7fc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(11, 31, 68, 0.25);
+  border-radius: 9999px;
+  border: 2px solid #f4f7fc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(223, 86, 140, 0.65);
+}
+
+/* Soft fade-in utility */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.live-pulse::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background-color: #df568c;
+  animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}

@@ -1,0 +1,171 @@
+import { useEffect, useState } from 'react';
+import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
+import { useLanguage } from '../../context/LanguageContext';
+import { GALLERY_CONTENT } from '../../data/siteContent';
+import { formatDigits } from '../../utils/format';
+import { SectionHeader } from '../common/LotusMotif';
+import { ResilientImage } from '../common/ResilientImage';
+
+export function MediaGallerySection() {
+  const { lang, t, isBn } = useLanguage();
+  const [activeCategory, setActiveCategory] = useState('all');
+  const [lightboxIdx, setLightboxIdx] = useState(null);
+
+  const items =
+    activeCategory === 'all'
+      ? GALLERY_CONTENT.items
+      : GALLERY_CONTENT.items.filter((item) => item.category === activeCategory);
+
+  useEffect(() => {
+    if (lightboxIdx === null) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') setLightboxIdx(null);
+      if (e.key === 'ArrowRight') setLightboxIdx((i) => (i + 1) % items.length);
+      if (e.key === 'ArrowLeft') setLightboxIdx((i) => (i - 1 + items.length) % items.length);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [lightboxIdx, items.length]);
+
+  const activePhoto = lightboxIdx !== null ? items[lightboxIdx] : null;
+
+  return (
+    <section id="gallery" className="relative py-20 sm:py-24 bg-navy-50/65">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <SectionHeader
+          eyebrow={t(GALLERY_CONTENT.eyebrow)}
+          title={t(GALLERY_CONTENT.title)}
+          subtitle={t(GALLERY_CONTENT.subtitle)}
+        />
+
+        {/* Category Filter Tabs */}
+        <div className="mt-10 flex flex-wrap justify-center gap-2">
+          {GALLERY_CONTENT.categories.map((cat) => {
+            const active = activeCategory === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => {
+                  setActiveCategory(cat.id);
+                  setLightboxIdx(null);
+                }}
+                className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                  active
+                    ? 'bg-navy-900 text-white shadow-sm'
+                    : 'bg-white text-navy-800 ring-1 ring-navy-900/10 hover:bg-lotus-50 hover:text-lotus-700'
+                }`}
+              >
+                {t(cat.label)}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Balanced 3x2 Responsive Photography Grid */}
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {items.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => setLightboxIdx(idx)}
+              className="group cursor-pointer relative overflow-hidden rounded-3xl bg-navy-950 text-left shadow-md ring-1 ring-navy-900/10 aspect-[4/3] focus:outline-none focus:ring-2 focus:ring-lotus-500"
+            >
+              <ResilientImage
+                src={item.src}
+                fallback={item.fallback}
+                alt={t(item.title)}
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent opacity-90 group-hover:opacity-100 transition-opacity" />
+
+              {/* Industry-standard expand affordance revealed on hover/focus */}
+              <div className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full bg-navy-950/55 text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity backdrop-blur-sm">
+                <Expand className="w-4 h-4" />
+              </div>
+
+              <div className="absolute bottom-0 inset-x-0 p-5 sm:p-6">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-lotus-300 mb-1">
+                  {t(item.year)}
+                </p>
+                <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
+                  {t(item.title)}
+                </h3>
+                <p className="mt-1 text-xs sm:text-sm text-navy-100/80 line-clamp-2">
+                  {t(item.caption)}
+                </p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Lightbox Modal */}
+      {activePhoto && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={t(activePhoto.title)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-navy-950/92 backdrop-blur-md p-4 sm:p-6"
+          onClick={() => setLightboxIdx(null)}
+        >
+          <div
+            className="relative w-full max-w-5xl overflow-hidden rounded-3xl bg-navy-900 ring-1 ring-white/15 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between border-b border-white/10 px-5 py-3.5 text-white">
+              <span className="text-xs font-semibold text-lotus-200">
+                {formatDigits(lightboxIdx + 1, lang)} / {formatDigits(items.length, lang)} ·{' '}
+                {t(activePhoto.year)}
+              </span>
+              <button
+                type="button"
+                onClick={() => setLightboxIdx(null)}
+                aria-label={isBn ? 'বন্ধ করুন' : 'Close lightbox'}
+                className="cursor-pointer inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white hover:bg-lotus-500 transition-colors"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="relative bg-navy-950 flex items-center justify-center max-h-[68vh] overflow-hidden">
+              <ResilientImage
+                src={activePhoto.src}
+                fallback={activePhoto.fallback}
+                alt={t(activePhoto.title)}
+                className="max-h-[68vh] w-auto object-contain"
+              />
+              {items.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIdx((i) => (i - 1 + items.length) % items.length)}
+                    aria-label={isBn ? 'আগের ছবি' : 'Previous photo'}
+                    className="cursor-pointer absolute left-3 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-navy-950/75 text-white ring-1 ring-white/25 hover:bg-lotus-500 transition-colors"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIdx((i) => (i + 1) % items.length)}
+                    aria-label={isBn ? 'পরের ছবি' : 'Next photo'}
+                    className="cursor-pointer absolute right-3 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-navy-950/75 text-white ring-1 ring-white/25 hover:bg-lotus-500 transition-colors"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </>
+              )}
+            </div>
+
+            <div className="p-5 sm:p-6 bg-navy-900 text-white border-t border-white/10">
+              <h3 className="text-lg font-bold">{t(activePhoto.title)}</h3>
+              <p className="mt-1.5 text-sm text-navy-100/80 leading-relaxed">
+                {t(activePhoto.caption)}
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}

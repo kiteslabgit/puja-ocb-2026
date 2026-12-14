@@ -1,0 +1,344 @@
+import { useMemo, useState } from 'react';
+import { Search } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
+import { COMMITTEE_CONTENT, RESOURCES } from '../data/siteContent';
+import { CommitteeLeadCards } from '../components/common/CommitteeLeadCards';
+import { LotusIcon, LotusSectionWatermark, SectionHeader } from '../components/common/LotusMotif';
+import { ResilientImage } from '../components/common/ResilientImage';
+
+function PatronMonogram({ initials }) {
+  return (
+    <div
+      className="relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 ring-4 ring-lotus-200 text-white shadow-md"
+      aria-hidden="true"
+    >
+      <svg
+        viewBox="0 0 96 96"
+        className="absolute inset-0 h-full w-full opacity-20"
+        fill="none"
+      >
+        <circle cx="48" cy="34" r="16" fill="#F5AECB" />
+        <path d="M18 88C18 69 31 58 48 58C65 58 78 69 78 88" fill="#F5AECB" />
+      </svg>
+      <span className="relative text-lg font-bold tracking-wider">{initials}</span>
+    </div>
+  );
+}
+
+export function ExecutiveCommitteePage({ onNavigate }) {
+  const { t, isBn } = useLanguage();
+  const [groupFilter, setGroupFilter] = useState('all');
+  const [query, setQuery] = useState('');
+
+  const visibleRoster = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return COMMITTEE_CONTENT.fullRoster.filter((row) => {
+      if (groupFilter !== 'all' && row.group !== groupFilter) return false;
+      if (!q) return true;
+      const haystack = [
+        row.name.en,
+        row.name.bn,
+        row.designation.en,
+        row.designation.bn,
+        row.memberNo.en,
+        row.memberNo.bn,
+      ]
+        .join(' ')
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [groupFilter, query]);
+
+  return (
+    <div>
+      {/* Dedicated Page Hero Banner (Seamless under shared Navbar, centered content) */}
+      <section className="relative overflow-hidden bg-navy-950 pt-32 sm:pt-36 pb-20 sm:pb-24 text-white">
+        <div className="pointer-events-none absolute inset-0">
+          <ResilientImage
+            src={RESOURCES.heroArtFallback}
+            fallback={RESOURCES.heroArtFallback}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            className="h-full w-full object-cover object-center opacity-40"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'linear-gradient(115deg, rgba(6, 18, 41, 0.94) 0%, rgba(11, 31, 68, 0.86) 55%, rgba(44, 21, 56, 0.82) 100%)',
+            }}
+          />
+          <div className="absolute -top-20 left-1/2 -translate-x-1/2 h-72 w-96 rounded-full bg-lotus-500/20 blur-3xl" />
+        </div>
+
+        <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+          <div className="inline-flex items-center justify-center gap-2.5 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-lotus-200 ring-1 ring-white/20 backdrop-blur-sm mb-5">
+            <LotusIcon className="w-6 h-4 shrink-0" color="#EC7CA9" />
+            <span>{t(COMMITTEE_CONTENT.eyebrow)}</span>
+          </div>
+
+          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-[1.15]">
+            {t(COMMITTEE_CONTENT.pageTitle)}
+          </h1>
+
+          <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-navy-100/90 leading-relaxed">
+            {t(COMMITTEE_CONTENT.pageSubtitle)}
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="#committee-roster"
+              className="rounded-full bg-lotus-500 px-6 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-lotus-400 transition-colors shadow-md"
+            >
+              {isBn ? 'পূর্ণাঙ্গ সদস্য তালিকা (২১)' : 'Full Member Roster (21)'}
+            </a>
+            <a
+              href="#club-patrons"
+              className="rounded-full bg-white px-6 py-2.5 text-xs sm:text-sm font-bold text-navy-900 hover:bg-lotus-50 transition-colors"
+            >
+              {t(COMMITTEE_CONTENT.patronsLabel)}
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 1: Officers Club Dhaka Executive Patrons & Leadership Cards */}
+      <section
+        id="club-patrons"
+        className="relative py-20 sm:py-24 bg-gradient-to-b from-lotus-50/70 via-white to-lotus-50/65 overflow-hidden"
+      >
+        <LotusSectionWatermark />
+
+        <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            eyebrow={t(COMMITTEE_CONTENT.eyebrow)}
+            title={t(COMMITTEE_CONTENT.patronsLabel)}
+          />
+
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {COMMITTEE_CONTENT.clubExecutive.map((patron, idx) => (
+              <article
+                key={idx}
+                className="flex flex-col sm:flex-row items-center gap-5 rounded-3xl bg-gradient-to-br from-lotus-50/90 via-white to-lotus-100/50 p-7 text-center sm:text-left shadow-sm ring-1 ring-lotus-200/80 hover:ring-lotus-400 transition-all"
+              >
+                <PatronMonogram initials={t(patron.initials)} />
+                <div>
+                  <h3 className="text-xl font-bold text-navy-900 leading-snug">
+                    {t(patron.name)}
+                  </h3>
+                  <p className="mt-1 text-sm font-bold text-lotus-700">
+                    {t(patron.role)}
+                  </p>
+                  <p className="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {t(patron.org)}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          {/* Puja Udjapon Sub-Committee Leadership Portrait Cards (Lotus Pink + Subtle Lotus SVG) */}
+          <div className="mt-16 pt-14 border-t border-lotus-200/75">
+            <SectionHeader
+              eyebrow={t(COMMITTEE_CONTENT.eyebrow)}
+              title={t(COMMITTEE_CONTENT.leadershipLabel)}
+            />
+            <div className="mt-12">
+              <CommitteeLeadCards />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 2: Full 21-Member Puja Udjapon Sub-Committee (2024–2026) Directory */}
+      <section id="committee-roster" className="py-20 sm:py-24 bg-navy-50/75">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            eyebrow={t(COMMITTEE_CONTENT.eyebrow)}
+            title={t(COMMITTEE_CONTENT.rosterLabel)}
+          />
+
+          {/* Filter & Search Toolbar */}
+          <div className="mt-10 flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-2xl bg-white p-3.5 shadow-sm ring-1 ring-navy-900/10">
+            <div className="flex flex-wrap gap-1.5">
+              {COMMITTEE_CONTENT.rosterFilters.map((f) => {
+                const active = groupFilter === f.id;
+                return (
+                  <button
+                    key={f.id}
+                    type="button"
+                    onClick={() => setGroupFilter(f.id)}
+                    className={`cursor-pointer rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                      active
+                        ? 'bg-navy-900 text-white shadow-sm'
+                        : 'bg-navy-50/70 text-navy-800 hover:bg-lotus-50 hover:text-lotus-700'
+                    }`}
+                  >
+                    {t(f.label)}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="relative md:w-80">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder={t(COMMITTEE_CONTENT.rosterSearchPlaceholder)}
+                aria-label={t(COMMITTEE_CONTENT.rosterSearchPlaceholder)}
+                className="w-full rounded-xl bg-navy-50/60 py-2.5 pl-10 pr-4 text-sm text-navy-900 placeholder:text-slate-400 ring-1 ring-navy-900/12 focus:bg-white focus:outline-none focus:ring-2 focus:ring-lotus-500"
+              />
+            </div>
+          </div>
+
+          {/* Complete 21-Member Directory Table */}
+          <div className="mt-8 overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-navy-900/10">
+            {visibleRoster.length === 0 ? (
+              <div className="p-12 text-center">
+                <p className="text-base font-semibold text-navy-900">
+                  {isBn
+                    ? 'আপনার অনুসন্ধানের সাথে কোনো সদস্য মেলেনি।'
+                    : 'No committee members matched your search.'}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setGroupFilter('all');
+                    setQuery('');
+                  }}
+                  className="mt-4 cursor-pointer rounded-full bg-navy-900 px-5 py-2 text-xs font-bold text-white hover:bg-lotus-600 transition-colors"
+                >
+                  {isBn ? 'সকল সদস্য দেখুন' : 'Reset Filters'}
+                </button>
+              </div>
+            ) : (
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse">
+                  <thead>
+                    <tr className="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                      <th className="py-4 px-5 font-bold w-20">{isBn ? 'ক্রম' : 'No.'}</th>
+                      <th className="py-4 px-5 font-bold">{isBn ? 'নাম' : 'Name'}</th>
+                      <th className="py-4 px-5 font-bold">{isBn ? 'পদবি' : 'Position'}</th>
+                      <th className="py-4 px-5 font-bold text-right">
+                        {isBn ? 'সদস্য নং' : 'Member No.'}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-navy-900/8 text-sm">
+                    {visibleRoster.map((row) => {
+                      const isOfficeBearer = row.group === 'leadership';
+                      return (
+                        <tr
+                          key={row.sl.en}
+                          className={`transition-colors ${
+                            isOfficeBearer
+                              ? 'bg-lotus-50/45 hover:bg-lotus-50/80'
+                              : 'hover:bg-navy-50/50'
+                          }`}
+                        >
+                          <td className="py-4 px-5 font-bold text-lotus-700">
+                            {t(row.sl)}
+                          </td>
+                          <td className="py-4 px-5 font-bold text-navy-900">
+                            {t(row.name)}
+                          </td>
+                          <td
+                            className={`py-4 px-5 font-semibold ${
+                              isOfficeBearer ? 'text-lotus-700' : 'text-navy-800'
+                            }`}
+                          >
+                            {t(row.designation)}
+                          </td>
+                          <td className="py-4 px-5 font-semibold text-slate-600 text-right tabular-nums">
+                            {t(row.memberNo)}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Section 3: Functional Working Wings */}
+      <section id="working-wings" className="py-20 sm:py-24 bg-white">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            eyebrow={t(COMMITTEE_CONTENT.eyebrow)}
+            title={t(COMMITTEE_CONTENT.subcommitteesLabel)}
+          />
+
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {COMMITTEE_CONTENT.portfolios.map((wing, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl bg-navy-50/55 p-6 ring-1 ring-navy-900/8 border-t-2 border-lotus-400 hover:bg-white hover:shadow-md transition-all"
+              >
+                <p className="text-xs font-bold tracking-[0.18em] text-lotus-600">
+                  {t(wing.code)}
+                </p>
+                <h3 className="mt-2.5 text-base font-bold text-navy-900 leading-snug">
+                  {t(wing.title)}
+                </h3>
+                <p className="text-xs font-semibold text-lotus-700 mt-1">
+                  {t(wing.lead)}
+                </p>
+                <p className="mt-3 text-xs sm:text-sm leading-relaxed text-slate-600">
+                  {t(wing.scope)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Closing Cross-Navigation Strip */}
+      <section className="py-14 bg-navy-50/75 border-t border-navy-900/10">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-3xl bg-white p-7 sm:p-10 shadow-sm ring-1 ring-navy-900/10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-lotus-700">
+                {isBn ? 'আরও অন্বেষণ করুন' : 'Continue Exploring'}
+              </p>
+              <h2 className="mt-1.5 text-xl sm:text-2xl font-bold text-navy-900">
+                {isBn
+                  ? 'অনুষ্ঠানসূচি, ঐতিহ্য এবং মঙ্গলালোক স্মরণিকা দেখুন'
+                  : 'Explore the 2026 Schedule, Heritage Timeline & Publications'}
+              </h2>
+            </div>
+
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <button
+                type="button"
+                onClick={() => onNavigate({ id: 'schedule', type: 'section' })}
+                className="cursor-pointer rounded-full bg-navy-900 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-lotus-600 transition-colors"
+              >
+                {isBn ? 'অনুষ্ঠানসূচি' : '2026 Schedule'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate({ id: 'heritage-timeline', type: 'page' })}
+                className="cursor-pointer rounded-full bg-lotus-50 px-5 py-2.5 text-xs sm:text-sm font-bold text-lotus-700 ring-1 ring-lotus-200 hover:bg-lotus-500 hover:text-white transition-colors"
+              >
+                {isBn ? 'ঐতিহ্য ও ইতিহাস' : 'Heritage & Timeline'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate({ id: 'publications', type: 'section' })}
+                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-navy-900 ring-1 ring-navy-900/15 hover:bg-navy-50 transition-colors"
+              >
+                {isBn ? 'স্মরণিকা' : 'Publications'}
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
