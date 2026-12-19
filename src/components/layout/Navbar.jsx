@@ -91,7 +91,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 </div>
                 <div
                   className={`text-[11px] sm:text-xs font-medium whitespace-nowrap transition-colors ${
-                    scrolled ? 'text-lotus-700' : 'text-lotus-100'
+                    scrolled ? 'text-amber-800' : 'text-amber-200'
                   }`}
                 >
                   {t(SITE_META.brandSub)}
@@ -250,7 +250,7 @@ export function Navbar({ currentPage, onNavigate }) {
               aria-expanded={mobileOpen}
               className={`xl:hidden inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors cursor-pointer ${
                 scrolled
-                  ? 'bg-red-50 text-red-700 ring-1 ring-red-700/15 hover:bg-lotus-50 hover:text-lotus-700'
+                  ? 'bg-red-50 text-red-700 ring-1 ring-red-700/15 hover:bg-amber-50 hover:text-amber-800'
                   : 'bg-white/15 text-white ring-1 ring-white/25 hover:bg-white/25'
               }`}
             >
@@ -275,7 +275,7 @@ export function Navbar({ currentPage, onNavigate }) {
                     className={`rounded-xl px-4 py-2.5 text-sm font-semibold text-center transition-colors ${
                       isActivePage
                         ? 'bg-red-700 text-white'
-                        : 'text-red-900 bg-red-50/70 hover:bg-lotus-50 hover:text-red-700'
+                        : 'text-red-900 bg-red-50/70 hover:bg-amber-50 hover:text-amber-800'
                     }`}
                   >
                     {t(item.label)}
@@ -288,7 +288,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-semibold text-red-700 hover:text-lotus-600"
+                className="text-xs font-semibold text-red-700 hover:text-amber-700"
               >
                 {t(FOOTER_CONTENT.socialLabels.website)}
               </a>
@@ -297,7 +297,7 @@ export function Navbar({ currentPage, onNavigate }) {
                   href={RESOURCES.facebookPageUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-red-800 hover:text-lotus-600"
+                  className="text-red-800 hover:text-amber-700"
                 >
                   {t(FOOTER_CONTENT.socialLabels.facebook)}
                 </a>
@@ -306,7 +306,7 @@ export function Navbar({ currentPage, onNavigate }) {
                   href={RESOURCES.youtubeChannelUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-lotus-700 hover:text-red-700"
+                  className="text-amber-800 hover:text-red-700"
                 >
                   {t(FOOTER_CONTENT.socialLabels.youtube)}
                 </a>

@@ -4,16 +4,6 @@
   --font-en: "Google Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-bn: "Noto Serif Bengali", Georgia, Cambria, "Times New Roman", serif;
   --font-sans: var(--font-en);
-
-  /* Brand Palette: Tailwind Red-700 Crimson, Lotus Pink, and White */
-  --color-lotus-700: #9E2356;
-  --color-lotus-600: #C2366F;
-  --color-lotus-500: #DF568C;
-  --color-lotus-400: #EC7CA9;
-  --color-lotus-300: #F5AECB;
-  --color-lotus-200: #FAD3E3;
-  --color-lotus-100: #FDEBF2;
-  --color-lotus-50: #FFF6FA;
 }
 
 @layer base {
@@ -66,9 +56,9 @@ html[lang="bn"] .font-en {
   text-rendering: optimizeLegibility;
 }
 
-/* Subtle ceremonial lotus-petal geometric pattern */
+/* Subtle ceremonial golden lotus-petal geometric pattern */
 .bg-lotus-lattice {
-  background-image: radial-gradient(rgba(223, 86, 140, 0.13) 1px, transparent 1px),
+  background-image: radial-gradient(rgba(217, 119, 6, 0.14) 1px, transparent 1px),
     radial-gradient(rgba(185, 28, 28, 0.06) 1px, transparent 1px);
   background-size: 28px 28px;
   background-position: 0 0, 14px 14px;
@@ -77,8 +67,8 @@ html[lang="bn"] .font-en {
 .bg-crimson-mesh {
   background-color: var(--color-red-700);
   background-image:
-    radial-gradient(at 15% 20%, rgba(223, 86, 140, 0.28) 0px, transparent 52%),
-    radial-gradient(at 88% 12%, rgba(127, 29, 29, 0.55) 0px, transparent 52%),
+    radial-gradient(at 15% 20%, rgba(245, 158, 11, 0.22) 0px, transparent 52%),
+    radial-gradient(at 88% 12%, rgba(127, 29, 29, 0.56) 0px, transparent 52%),
     radial-gradient(at 78% 88%, rgba(153, 27, 27, 0.48) 0px, transparent 54%);
 }
 
@@ -95,7 +85,7 @@ html[lang="bn"] .font-en {
   content: "";
   height: 1px;
   width: 3.5rem;
-  background: linear-gradient(90deg, transparent, rgba(223, 86, 140, 0.55), transparent);
+  background: linear-gradient(90deg, transparent, rgba(217, 119, 6, 0.55), transparent);
 }
 
 /* Refined custom scrollbar */
@@ -105,17 +95,17 @@ html[lang="bn"] .font-en {
 }
 
 ::-webkit-scrollbar-track {
-  background: #fef2f2;
+  background: #fffbeb;
 }
 
 ::-webkit-scrollbar-thumb {
   background: rgba(185, 28, 28, 0.32);
   border-radius: 9999px;
-  border: 2px solid #fef2f2;
+  border: 2px solid #fffbeb;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(185, 28, 28, 0.65);
+  background: rgba(180, 83, 9, 0.72);
 }
 
 /* Soft fade-in utility */
@@ -152,6 +142,6 @@ html[lang="bn"] .font-en {
   position: absolute;
   inset: 0;
   border-radius: 9999px;
-  background-color: #df568c;
+  background-color: #d97706;
   animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
 }

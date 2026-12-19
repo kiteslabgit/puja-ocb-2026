@@ -128,7 +128,7 @@ export const PUBLICATIONS = [
     pagesLabel: { en: '84 Pages · PDF', bn: '৮৪ পৃষ্ঠা · পিডিএফ' },
     pdfUrl: '/publications/sharadiya-smaranika-1432-2025.pdf',
     coverPalette: {
-      bg: 'from-red-800 via-red-700 to-lotus-700',
+      bg: 'from-red-800 via-red-700 to-amber-800',
     },
     synopsis: {
       en: 'Autumn essays, Bengali poetry, Baily Road cultural memoirs, and photo retrospectives authored by club members and acclaimed guest writers.',
@@ -184,7 +184,7 @@ export const PUBLICATIONS = [
     pagesLabel: { en: '64 Pages · PDF', bn: '৬৪ পৃষ্ঠা · পিডিএফ' },
     pdfUrl: '/publications/mangalalok-1431-2025.pdf',
     coverPalette: {
-      bg: 'from-red-900 via-red-700 to-rose-800',
+      bg: 'from-red-900 via-red-700 to-amber-900',
     },
     synopsis: {
       en: 'Unveiled during the memorable February 2025 Bani Archana ceremony at Officers Club Dhaka, pairing devotional literature with community solidarity.',
@@ -240,7 +240,7 @@ export const PUBLICATIONS = [
     pagesLabel: { en: '60 Pages · PDF', bn: '৬০ পৃষ্ঠা · পিডিএফ' },
     pdfUrl: '/publications/mangalalok-1430-2024.pdf',
     coverPalette: {
-      bg: 'from-red-700 via-rose-800 to-lotus-700',
+      bg: 'from-red-700 via-amber-800 to-amber-900',
     },
     synopsis: {
       en: 'Published when Basant Panchami aligned with Pohela Falgun on 14 February 2024 — featuring essays on Raga Basant, spring poetry, and ethical leadership.',
@@ -282,7 +282,7 @@ export const PUBLICATIONS = [
     pagesLabel: { en: '76 Pages · PDF', bn: '৭৬ পৃষ্ঠা · পিডিএফ' },
     pdfUrl: '/publications/sharadiya-alok-1430-2023.pdf',
     coverPalette: {
-      bg: 'from-red-950 via-red-800 to-lotus-700',
+      bg: 'from-red-950 via-red-800 to-amber-800',
     },
     synopsis: {
       en: 'A treasured Sharadiya edition spotlighting Old Dhaka sculpture craftsmanship, travelogues, devotional hymns, and creative writing by club youth.',

@@ -110,7 +110,7 @@ export function VideoGallerySection() {
                   className={`cursor-pointer inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                     active
                       ? 'bg-red-700 text-white shadow-sm'
-                      : 'bg-white text-red-800 hover:bg-lotus-50 hover:text-lotus-700'
+                      : 'bg-white text-red-800 hover:bg-amber-50 hover:text-amber-800'
                   }`}
                 >
                   <span>{t(cat.label)}</span>
@@ -169,7 +169,7 @@ export function VideoGallerySection() {
                 setQuery('');
                 setShowAll(false);
               }}
-              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-lotus-600 transition-colors"
+              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-amber-700 transition-colors"
             >
               {isBn ? 'সকল ভিডিও দেখুন' : 'Reset Filters'}
             </button>
@@ -180,14 +180,14 @@ export function VideoGallerySection() {
               {visibleVideos.map((video, idx) => (
                 <article
                   key={video.id}
-                  className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-red-700/12 hover:shadow-xl hover:ring-lotus-400 transition-all duration-300"
+                  className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-red-700/12 hover:shadow-xl hover:ring-amber-400 transition-all duration-300"
                 >
                   {/* Lazy-Loaded 16:9 Thumbnail Stage */}
                   <button
                     type="button"
                     onClick={() => setActiveIdx(idx)}
                     aria-label={`${isBn ? 'চালান:' : 'Play:'} ${t(video.title)}`}
-                    className="relative aspect-video w-full cursor-pointer overflow-hidden bg-red-950 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-lotus-400"
+                    className="relative aspect-video w-full cursor-pointer overflow-hidden bg-red-950 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-amber-300"
                   >
                     <ResilientImage
                       src={video.thumbnail}
@@ -200,13 +200,13 @@ export function VideoGallerySection() {
 
                     {/* Centered Play Trigger */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-red-700/92 text-white ring-4 ring-white/30 shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:bg-lotus-600">
-                        <Play className="w-6 h-6 fill-white ml-0.5" />
+                      <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-red-700/92 text-white ring-4 ring-amber-300/45 shadow-lg transition-all duration-300 group-hover:scale-110 group-hover:bg-amber-300 group-hover:text-red-950">
+                        <Play className="w-6 h-6 fill-current ml-0.5" />
                       </span>
                     </div>
 
                     {/* Duration Pill */}
-                    <span className="absolute bottom-3 right-3 rounded-lg bg-red-950/85 px-2.5 py-1 text-[11px] font-bold text-white tabular-nums ring-1 ring-white/15 backdrop-blur-xs">
+                    <span className="absolute bottom-3 right-3 rounded-lg bg-red-950/85 px-2.5 py-1 text-[11px] font-bold text-amber-200 tabular-nums ring-1 ring-amber-300/25 backdrop-blur-xs">
                       {t(video.duration)}
                     </span>
                   </button>
@@ -214,7 +214,7 @@ export function VideoGallerySection() {
                   {/* Consistent Card Body */}
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex items-center justify-between gap-2 text-[11px] font-bold">
-                      <span className="uppercase tracking-wider text-lotus-700 truncate">
+                      <span className="uppercase tracking-wider text-amber-800 truncate">
                         {getCategoryLabel(video.category)}
                       </span>
                       <span className="shrink-0 font-semibold text-slate-500">
@@ -222,7 +222,7 @@ export function VideoGallerySection() {
                       </span>
                     </div>
 
-                    <h3 className="mt-2.5 text-base font-bold text-red-700 leading-snug line-clamp-2 min-h-[2.75rem] group-hover:text-lotus-700 transition-colors">
+                    <h3 className="mt-2.5 text-base font-bold text-red-700 leading-snug line-clamp-2 min-h-[2.75rem] group-hover:text-amber-800 transition-colors">
                       <button
                         type="button"
                         onClick={() => setActiveIdx(idx)}
@@ -232,11 +232,11 @@ export function VideoGallerySection() {
                       </button>
                     </h3>
 
-                    <div className="mt-4 pt-3.5 border-t border-red-700/10 flex items-center justify-between gap-3">
+                    <div className="mt-4 pt-3.5 border-t border-amber-200/80 flex items-center justify-between gap-3">
                       <button
                         type="button"
                         onClick={() => setActiveIdx(idx)}
-                        className="cursor-pointer inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-red-700 hover:text-lotus-600 transition-colors"
+                        className="cursor-pointer inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-red-700 hover:text-amber-800 transition-colors"
                       >
                         <Play className="w-3.5 h-3.5 fill-current" />
                         <span>{isBn ? 'ভিডিও দেখুন' : 'Watch Video'}</span>
@@ -264,7 +264,7 @@ export function VideoGallerySection() {
                   <button
                     type="button"
                     onClick={() => setShowAll(true)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-700 px-8 py-3.5 text-sm font-bold text-white shadow-lg hover:bg-lotus-600 transition-all hover:-translate-y-0.5"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-700 px-8 py-3.5 text-sm font-bold text-white shadow-lg hover:bg-amber-700 transition-all hover:-translate-y-0.5"
                   >
                     <span>
                       {isBn
@@ -276,7 +276,7 @@ export function VideoGallerySection() {
                   <button
                     type="button"
                     onClick={() => setShowAll(false)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-50 px-7 py-3 text-sm font-bold text-red-700 ring-1 ring-red-700/20 hover:bg-lotus-50 transition-colors"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-amber-50 px-7 py-3 text-sm font-bold text-amber-800 ring-1 ring-amber-300/90 hover:bg-amber-100 transition-colors"
                   >
                     <span>{isBn ? 'সংক্ষিপ্ত তালিকা দেখুন' : 'Show Fewer Videos'}</span>
                   </button>
@@ -302,7 +302,7 @@ export function VideoGallerySection() {
           >
             {/* Modal Header */}
             <div className="flex items-center justify-between gap-3 border-b border-white/15 px-5 py-3.5 text-white">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-lotus-100 min-w-0">
+              <div className="flex items-center gap-2.5 text-xs font-semibold text-amber-200 min-w-0">
                 <span className="shrink-0 tabular-nums">
                   {formatDigits(activeIdx + 1, lang)} / {formatDigits(filteredVideos.length, lang)}
                 </span>
@@ -379,7 +379,7 @@ export function VideoGallerySection() {
                   href={activeVideo.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-red-700 hover:bg-lotus-50 transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-amber-300 px-4 py-2 text-xs font-bold text-red-950 hover:bg-amber-200 transition-colors"
                 >
                   <span>{isBn ? 'ইউটিউবে দেখুন' : 'Watch on YouTube'}</span>
                   <ExternalLink className="w-3.5 h-3.5" />

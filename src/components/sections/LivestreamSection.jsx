@@ -30,7 +30,7 @@ export function LivestreamSection() {
               className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all ${
                 isYoutube
                   ? 'bg-red-700 text-white shadow-md'
-                  : 'text-red-800 hover:text-lotus-600'
+                  : 'text-red-800 hover:text-amber-800'
               }`}
             >
               {t(LIVESTREAM_CONTENT.tabLabels.youtube)}
@@ -41,7 +41,7 @@ export function LivestreamSection() {
               className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all ${
                 !isYoutube
                   ? 'bg-red-700 text-white shadow-md'
-                  : 'text-red-800 hover:text-lotus-600'
+                  : 'text-red-800 hover:text-amber-800'
               }`}
             >
               {t(LIVESTREAM_CONTENT.tabLabels.facebook)}
@@ -52,7 +52,7 @@ export function LivestreamSection() {
         {/* Main Broadcast Grid */}
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Interactive Broadcast Stage (7 cols) */}
-          <div className="lg:col-span-7 flex flex-col overflow-hidden rounded-3xl bg-red-900 text-white shadow-2xl ring-1 ring-red-700/25">
+          <div className="lg:col-span-7 flex flex-col overflow-hidden rounded-3xl bg-red-900 text-white shadow-2xl ring-1 ring-amber-300/25">
             <div className="relative aspect-video overflow-hidden">
               <ResilientImage
                 src={
@@ -72,15 +72,15 @@ export function LivestreamSection() {
                   href={current.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex h-20 w-20 items-center justify-center rounded-full bg-red-700 text-white ring-4 ring-white/30 shadow-[0_0_45px_rgba(185,28,28,0.65)] hover:scale-105 hover:bg-lotus-500 transition-all"
+                  className="group inline-flex h-20 w-20 items-center justify-center rounded-full bg-amber-300 text-red-950 ring-4 ring-white/30 shadow-[0_0_45px_rgba(245,158,11,0.55)] hover:scale-105 hover:bg-amber-200 transition-all"
                   aria-label={t(current.cta)}
                 >
-                  <Play className="w-8 h-8 fill-white ml-1" />
+                  <Play className="w-8 h-8 fill-red-950 ml-1" />
                 </a>
                 <h3 className="mt-5 text-xl sm:text-2xl font-bold text-white">
                   {t(current.name)}
                 </h3>
-                <p className="mt-1 text-xs sm:text-sm font-semibold text-lotus-100">
+                <p className="mt-1 text-xs sm:text-sm font-semibold text-amber-200">
                   {t(current.handle)}
                 </p>
               </div>
@@ -88,17 +88,17 @@ export function LivestreamSection() {
 
             {/* Stage Footer Bar */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 bg-red-700 border-t border-white/15 mt-auto">
-              <p className="text-sm text-red-50/90 leading-relaxed max-w-lg">
+              <p className="text-sm text-amber-50/90 leading-relaxed max-w-lg">
                 {t(current.description)}
               </p>
               <a
                 href={current.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-red-700 hover:bg-lotus-50 transition-colors"
+                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-amber-300 px-5 py-2.5 text-sm font-bold text-red-950 hover:bg-amber-200 transition-colors"
               >
                 <span>{t(current.cta)}</span>
-                <ExternalLink className="w-4 h-4 text-red-700" />
+                <ExternalLink className="w-4 h-4 text-red-900" />
               </a>
             </div>
           </div>
@@ -106,7 +106,7 @@ export function LivestreamSection() {
           {/* Right Column: Live Schedule + Direct Platform Links (5 cols) */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-5">
             <div className="rounded-3xl bg-white p-6 sm:p-7 ring-1 ring-red-700/12 shadow-sm">
-              <p className="text-xs font-bold uppercase tracking-wider text-lotus-700 mb-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-amber-800 mb-4">
                 {isBn ? 'লাইভ সম্প্রচার সূচি · ২৩ জানুয়ারি' : 'Live Broadcast Schedule · 23 January'}
               </p>
 
@@ -114,10 +114,10 @@ export function LivestreamSection() {
                 {LIVESTREAM_CONTENT.slots.map((slot, idx) => (
                   <div
                     key={idx}
-                    className="rounded-2xl bg-red-50/65 p-4 ring-1 ring-red-700/10"
+                    className="rounded-2xl bg-amber-50/65 p-4 ring-1 ring-amber-200/85"
                   >
                     <div className="flex items-center justify-between gap-2 text-xs font-bold">
-                      <span className="text-lotus-700">{t(slot.time)}</span>
+                      <span className="text-amber-800">{t(slot.time)}</span>
                       <span className="text-red-700">{t(slot.platform)}</span>
                     </div>
                     <h4 className="mt-1.5 text-sm sm:text-base font-bold text-red-700">
@@ -134,13 +134,13 @@ export function LivestreamSection() {
                 href={LIVESTREAM_CONTENT.youtube.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-2xl bg-white p-5 ring-1 ring-red-700/12 shadow-sm hover:ring-lotus-400 hover:shadow-md transition-all"
+                className="group rounded-2xl bg-white p-5 ring-1 ring-red-700/12 shadow-sm hover:ring-amber-400 hover:shadow-md transition-all"
               >
                 <div className="flex items-center justify-between">
-                  <p className="text-sm font-bold text-red-700 group-hover:text-lotus-700 transition-colors">
+                  <p className="text-sm font-bold text-red-700 group-hover:text-amber-800 transition-colors">
                     {t(LIVESTREAM_CONTENT.youtube.shortTitle)}
                   </p>
-                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0" />
+                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-amber-700 shrink-0" />
                 </div>
                 <p className="text-xs text-slate-500 mt-1.5">{t(LIVESTREAM_CONTENT.youtube.handle)}</p>
               </a>
@@ -149,13 +149,13 @@ export function LivestreamSection() {
                 href={LIVESTREAM_CONTENT.facebook.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-2xl bg-white p-5 ring-1 ring-red-700/12 shadow-sm hover:ring-lotus-400 hover:shadow-md transition-all"
+                className="group rounded-2xl bg-white p-5 ring-1 ring-red-700/12 shadow-sm hover:ring-amber-400 hover:shadow-md transition-all"
               >
                 <div className="flex items-center justify-between">
-                  <p className="text-sm font-bold text-red-700 group-hover:text-lotus-700 transition-colors">
+                  <p className="text-sm font-bold text-red-700 group-hover:text-amber-800 transition-colors">
                     {t(LIVESTREAM_CONTENT.facebook.shortTitle)}
                   </p>
-                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0" />
+                  <ExternalLink className="w-4 h-4 text-slate-400 group-hover:text-amber-700 shrink-0" />
                 </div>
                 <p className="text-xs text-slate-500 mt-1.5">{t(LIVESTREAM_CONTENT.facebook.handle)}</p>
               </a>

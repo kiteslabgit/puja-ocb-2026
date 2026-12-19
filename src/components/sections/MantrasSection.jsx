@@ -55,7 +55,7 @@ export function MantrasSection() {
 
   return (
     <section id="mantras" className="relative py-20 sm:py-24 bg-crimson-mesh text-white overflow-hidden">
-      <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-lotus-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-amber-400/18 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-red-900/45 blur-3xl" />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -94,8 +94,8 @@ export function MantrasSection() {
             onClick={() => setViewAll((v) => !v)}
             className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all ${
               viewAll
-                ? 'bg-white text-red-700 shadow-lg'
-                : 'bg-red-900/45 text-lotus-100 hover:bg-red-900/65 ring-1 ring-lotus-200/40'
+                ? 'bg-amber-300 text-red-950 shadow-lg'
+                : 'bg-red-900/45 text-amber-200 hover:bg-red-900/65 ring-1 ring-amber-300/40'
             }`}
           >
             {isBn ? 'সকল মন্ত্র একসাথে' : 'View All Mantras'}
@@ -153,7 +153,7 @@ export function MantrasSection() {
                   <h3 className="text-base font-bold text-red-700">
                     {t(mantra.tabLabel)}
                   </h3>
-                  <p className="text-xs font-semibold text-lotus-700 mt-0.5">
+                  <p className="text-xs font-semibold text-amber-800 mt-0.5">
                     {t(mantra.subtitle)}
                   </p>
                 </div>
@@ -178,11 +178,11 @@ export function MantrasSection() {
               </div>
 
               {/* Original Sanskrit displayed accurately in both Bengali script & Roman diacritics */}
-              <div className="p-6 sm:p-9 bg-gradient-to-b from-white via-lotus-50/20 to-white">
+              <div className="p-6 sm:p-9 bg-gradient-to-b from-white via-amber-50/30 to-white">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   {/* Original Sanskrit in Bengali Script */}
-                  <div className="rounded-2xl bg-lotus-50/55 p-6 ring-1 ring-lotus-200/80 flex flex-col justify-center text-center">
-                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-lotus-700 mb-4">
+                  <div className="rounded-2xl bg-amber-50/75 p-6 ring-1 ring-amber-200/90 flex flex-col justify-center text-center">
+                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-amber-800 mb-4">
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · বাংলা লিপি' : 'Original Sanskrit · Bengali Script'}
                     </p>
                     <div
@@ -219,7 +219,7 @@ export function MantrasSection() {
 
                 {/* Devotional Meaning */}
                 <div className="mt-6 rounded-2xl bg-red-50/50 px-6 py-5 ring-1 ring-red-700/10">
-                  <p className="text-xs font-bold uppercase tracking-wider text-lotus-700 mb-2">
+                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800 mb-2">
                     {isBn ? 'ভাবার্থ' : 'Devotional Meaning'}
                   </p>
                   <p className="text-sm sm:text-[15px] leading-relaxed text-slate-700">

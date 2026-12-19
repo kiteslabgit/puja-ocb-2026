@@ -18,11 +18,11 @@ export function InvitationSection() {
 
         {/* Formal Ceremonial Invitation Card */}
         <div className="mt-12 relative rounded-[2rem] bg-white p-2 sm:p-3 shadow-[0_24px_70px_rgba(185,28,28,0.10)] ring-1 ring-red-700/12">
-          <div className="relative rounded-[1.5rem] border border-lotus-300/60 bg-gradient-to-b from-lotus-50/40 via-white to-red-50/40 px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
-            <span className="pointer-events-none absolute top-4 left-4 h-7 w-7 border-t-2 border-l-2 border-lotus-400/70 rounded-tl-lg" />
-            <span className="pointer-events-none absolute top-4 right-4 h-7 w-7 border-t-2 border-r-2 border-lotus-400/70 rounded-tr-lg" />
-            <span className="pointer-events-none absolute bottom-4 left-4 h-7 w-7 border-b-2 border-l-2 border-lotus-400/70 rounded-bl-lg" />
-            <span className="pointer-events-none absolute bottom-4 right-4 h-7 w-7 border-b-2 border-r-2 border-lotus-400/70 rounded-br-lg" />
+          <div className="relative rounded-[1.5rem] border border-amber-300/75 bg-gradient-to-b from-amber-50/50 via-white to-red-50/35 px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
+            <span className="pointer-events-none absolute top-4 left-4 h-7 w-7 border-t-2 border-l-2 border-amber-500/70 rounded-tl-lg" />
+            <span className="pointer-events-none absolute top-4 right-4 h-7 w-7 border-t-2 border-r-2 border-amber-500/70 rounded-tr-lg" />
+            <span className="pointer-events-none absolute bottom-4 left-4 h-7 w-7 border-b-2 border-l-2 border-amber-500/70 rounded-bl-lg" />
+            <span className="pointer-events-none absolute bottom-4 right-4 h-7 w-7 border-b-2 border-r-2 border-amber-500/70 rounded-br-lg" />
 
             {/* Top Emblem (Borderless) + Strictly Localized Invocation */}
             <div className="flex flex-col items-center text-center">
@@ -31,11 +31,11 @@ export function InvitationSection() {
                 alt={isBn ? 'অফিসার্স ক্লাব ঢাকা প্রতীক' : 'Officers Club Dhaka Emblem'}
                 className="h-16 sm:h-20 w-auto object-contain mb-5"
               />
-              <p className="text-lg sm:text-xl font-bold text-lotus-700 tracking-wide">
+              <p className="text-lg sm:text-xl font-bold text-amber-800 tracking-wide">
                 {t(INVITATION_CONTENT.invocation)}
               </p>
               <div className="mt-4 lotus-divider">
-                <LotusIcon className="w-10 h-7 shrink-0" color="#DF568C" />
+                <LotusIcon className="w-10 h-7 shrink-0" color="#D97706" />
               </div>
             </div>
 
@@ -60,20 +60,20 @@ export function InvitationSection() {
               </div>
             </div>
 
-            <div className="my-10 h-px w-full bg-gradient-to-r from-transparent via-red-700/18 to-transparent" />
+            <div className="my-10 h-px w-full bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
 
             {/* Organizers */}
             <div>
-              <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-lotus-700 mb-7">
+              <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-amber-800 mb-7">
                 {t(INVITATION_CONTENT.hostsHeading)}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 {INVITATION_CONTENT.hosts.map((host, idx) => (
                   <div
                     key={idx}
-                    className="rounded-2xl bg-white/95 p-5 text-center ring-1 ring-red-700/10 shadow-sm hover:shadow-md hover:ring-lotus-300/80 transition-all"
+                    className="rounded-2xl bg-white/95 p-5 text-center ring-1 ring-amber-200/90 shadow-sm hover:shadow-md hover:ring-amber-400 transition-all"
                   >
-                    <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-gradient-to-r from-red-700 to-lotus-500" />
+                    <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-gradient-to-r from-red-700 to-amber-500" />
                     <h3 className="text-base font-bold text-red-700 leading-snug">
                       {t(host.name)}
                     </h3>

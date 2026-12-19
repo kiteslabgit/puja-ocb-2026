@@ -9,15 +9,15 @@ export function SignificanceSection() {
   const paragraphs = SIGNIFICANCE_CONTENT.storyParagraphs[lang];
 
   return (
-    <section id="significance" className="relative py-20 sm:py-24 bg-lotus-50/45 overflow-hidden">
+    <section id="significance" className="relative py-20 sm:py-24 bg-amber-50/55 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Editorial Visual Story Image (5 cols) */}
           <div className="lg:col-span-5">
             <div className="relative">
-              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-lotus-300/35 to-red-700/20 blur-xl" />
-              <div className="relative overflow-hidden rounded-[1.75rem] bg-white p-2.5 shadow-xl ring-1 ring-red-700/12">
-                <div className="overflow-hidden rounded-[1.25rem] bg-lotus-50/40">
+              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-amber-300/40 to-red-700/18 blur-xl" />
+              <div className="relative overflow-hidden rounded-[1.75rem] bg-white p-2.5 shadow-xl ring-1 ring-amber-300/60">
+                <div className="overflow-hidden rounded-[1.25rem] bg-amber-50/45">
                   <ResilientImage
                     src={RESOURCES.flickrPhotos.ceremonySix}
                     fallback={RESOURCES.significanceArt}
@@ -30,7 +30,7 @@ export function SignificanceSection() {
                   />
                 </div>
                 <div className="px-4 py-4">
-                  <p className="text-xs font-bold uppercase tracking-wider text-lotus-700">
+                  <p className="text-xs font-bold uppercase tracking-wider text-amber-800">
                     {isBn ? 'মাঘ শুক্লাপঞ্চমী' : 'Magh Shukla Panchami'}
                   </p>
                   <p className="text-sm font-semibold text-red-700 mt-0.5">
@@ -68,9 +68,9 @@ export function SignificanceSection() {
           {SIGNIFICANCE_CONTENT.symbols.map((sym, idx) => (
             <div
               key={sym.key}
-              className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-red-700/10 border-t-2 border-lotus-400 hover:shadow-md transition-all"
+              className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-amber-200/80 border-t-2 border-amber-500 hover:shadow-md transition-all"
             >
-              <p className="text-xs font-bold tracking-[0.2em] text-lotus-600">
+              <p className="text-xs font-bold tracking-[0.2em] text-amber-700">
                 {formatDigits(String(idx + 1).padStart(2, '0'), lang)}
               </p>
               <h3 className="mt-3 text-lg font-bold text-red-700">
