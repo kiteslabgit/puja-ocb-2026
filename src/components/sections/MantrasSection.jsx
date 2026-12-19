@@ -75,10 +75,10 @@ export function MantrasSection() {
                   setViewAll(false);
                   setActiveId(item.id);
                 }}
-                className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all ${
+                className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
                   active
-                    ? 'bg-white text-red-700 shadow-md'
-                    : 'bg-red-800/65 text-white/90 hover:bg-red-800 ring-1 ring-white/20'
+                    ? 'bg-white text-red-700 border-white shadow-md'
+                    : 'bg-red-800/65 text-white/90 border-white/25 hover:bg-red-800'
                 }`}
               >
                 {t(item.tabLabel)}
@@ -89,10 +89,10 @@ export function MantrasSection() {
           <button
             type="button"
             onClick={() => setViewAll((v) => !v)}
-            className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all ${
+            className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
               viewAll
-                ? 'bg-white text-red-700 shadow-md'
-                : 'bg-red-800/65 text-white/90 hover:bg-red-800 ring-1 ring-white/25'
+                ? 'bg-white text-red-700 border-white shadow-md'
+                : 'bg-red-800/65 text-white/90 border-white/25 hover:bg-red-800'
             }`}
           >
             {isBn ? 'সকল মন্ত্র একসাথে' : 'View All Mantras'}
@@ -104,22 +104,22 @@ export function MantrasSection() {
           <button
             type="button"
             onClick={() => setShowSimpleGuide((v) => !v)}
-            className={`cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ring-1 ${
+            className={`cursor-pointer rounded-full px-4 py-2 text-xs font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
               showSimpleGuide
-                ? 'bg-white text-red-700 ring-white'
-                : 'bg-red-800/60 text-white/95 ring-white/25 hover:bg-red-800'
+                ? 'bg-white text-red-700 border-white shadow-xs'
+                : 'bg-red-800/60 text-white/95 border-white/25 hover:bg-red-800'
             }`}
           >
             {isBn ? 'সহজ উচ্চারণ সহায়িকা' : 'Plain Phonetic Guide'}
           </button>
 
-          <div className="inline-flex items-center rounded-full bg-red-800/65 ring-1 ring-white/25 p-0.5">
+          <div className="inline-flex items-center rounded-full bg-red-800/65 border border-white/25 p-1">
             <button
               type="button"
               onClick={() => setScaleIdx((i) => Math.max(0, i - 1))}
               disabled={scaleIdx === 0}
               aria-label={isBn ? 'অক্ষর ছোট করুন' : 'Decrease mantra font size'}
-              className="cursor-pointer rounded-full p-1.5 text-white hover:bg-white/15 disabled:opacity-35"
+              className="cursor-pointer inline-flex h-7 w-7 aspect-square items-center justify-center rounded-full text-white hover:bg-white/15 active:scale-95 transition-all duration-200 disabled:opacity-35"
             >
               <Minus className="w-3.5 h-3.5" />
             </button>
@@ -131,7 +131,7 @@ export function MantrasSection() {
               onClick={() => setScaleIdx((i) => Math.min(FONT_SCALES.length - 1, i + 1))}
               disabled={scaleIdx === FONT_SCALES.length - 1}
               aria-label={isBn ? 'অক্ষর বড় করুন' : 'Increase mantra font size'}
-              className="cursor-pointer rounded-full p-1.5 text-white hover:bg-white/15 disabled:opacity-35"
+              className="cursor-pointer inline-flex h-7 w-7 aspect-square items-center justify-center rounded-full text-white hover:bg-white/15 active:scale-95 transition-all duration-200 disabled:opacity-35"
             >
               <Plus className="w-3.5 h-3.5" />
             </button>
@@ -158,7 +158,7 @@ export function MantrasSection() {
                 <button
                   type="button"
                   onClick={() => handleCopy(mantra)}
-                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-red-700 ring-1 ring-red-700/25 hover:bg-red-700 hover:text-white hover:ring-red-700 transition-colors"
+                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out"
                 >
                   {copiedId === mantra.id ? (
                     <>

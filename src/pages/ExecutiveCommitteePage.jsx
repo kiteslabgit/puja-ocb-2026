@@ -99,13 +99,13 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#committee-roster"
-              className="rounded-full bg-white px-6 py-2.5 text-xs sm:text-sm font-bold text-red-700 hover:bg-red-50 transition-colors shadow-md"
+              className="rounded-full bg-white px-6 py-2.5 text-xs sm:text-sm font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 shadow-md"
             >
               {isBn ? 'পূর্ণাঙ্গ সদস্য তালিকা (২১)' : 'Full Member Roster (21)'}
             </a>
             <a
               href="#club-patrons"
-              className="rounded-full bg-red-800/75 px-6 py-2.5 text-xs sm:text-sm font-bold text-white ring-1 ring-white/30 hover:bg-red-800 transition-colors"
+              className="rounded-full bg-red-800/75 px-6 py-2.5 text-xs sm:text-sm font-bold text-white border border-white/30 hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
             >
               {t(COMMITTEE_CONTENT.patronsLabel)}
             </a>
@@ -170,8 +170,8 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           />
 
           {/* Filter & Search Toolbar */}
-          <div className="mt-10 flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-2xl bg-white p-3.5 shadow-xs ring-1 ring-slate-200">
-            <div className="flex flex-wrap gap-1.5">
+          <div className="mt-10 flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-3xl bg-white p-3.5 shadow-xs border border-slate-200">
+            <div className="flex flex-wrap gap-2">
               {COMMITTEE_CONTENT.rosterFilters.map((f) => {
                 const active = groupFilter === f.id;
                 return (
@@ -179,10 +179,10 @@ export function ExecutiveCommitteePage({ onNavigate }) {
                     key={f.id}
                     type="button"
                     onClick={() => setGroupFilter(f.id)}
-                    className={`cursor-pointer rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                    className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                       active
-                        ? 'bg-red-700 text-white shadow-sm'
-                        : 'bg-slate-50 text-slate-700 hover:bg-red-50 hover:text-red-700'
+                        ? 'bg-red-700 text-white border-red-700 shadow-sm'
+                        : 'bg-slate-50 text-slate-700 border-slate-200/80 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
                     }`}
                   >
                     {t(f.label)}
@@ -192,14 +192,14 @@ export function ExecutiveCommitteePage({ onNavigate }) {
             </div>
 
             <div className="relative md:w-80">
-              <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+              <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={t(COMMITTEE_CONTENT.rosterSearchPlaceholder)}
                 aria-label={t(COMMITTEE_CONTENT.rosterSearchPlaceholder)}
-                className="w-full rounded-xl bg-slate-50 py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 ring-1 ring-slate-200 focus:bg-white focus:outline-none focus:ring-2 focus:ring-red-700"
+                className="w-full rounded-full bg-slate-50 py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 border border-slate-200 focus:bg-white focus:outline-none focus:border-red-700 focus:ring-2 focus:ring-red-700/20 transition-all"
               />
             </div>
           </div>
@@ -327,21 +327,21 @@ export function ExecutiveCommitteePage({ onNavigate }) {
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'schedule', type: 'section' })}
-                className="cursor-pointer rounded-full bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-red-800 transition-colors"
+                className="cursor-pointer rounded-full bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'অনুষ্ঠানসূচি' : '2026 Schedule'}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'heritage-timeline', type: 'page' })}
-                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-red-700 ring-1 ring-red-700/25 hover:bg-red-50 transition-colors"
+                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'ঐতিহ্য ও ইতিহাস' : 'Heritage & Timeline'}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'publications', type: 'section' })}
-                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-slate-700 ring-1 ring-slate-200 hover:bg-red-50 hover:text-red-700 transition-colors"
+                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-slate-700 border border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'স্মরণিকা' : 'Publications'}
               </button>

@@ -88,11 +88,11 @@ export function VideoGallerySection() {
         />
 
         {/* Unified Category Filter, Search & Official Channel Bar */}
-        <div className="mt-12 flex flex-col lg:flex-row lg:items-center justify-between gap-4 rounded-2xl bg-slate-50 p-3.5 sm:p-4 ring-1 ring-slate-200">
+        <div className="mt-12 flex flex-col lg:flex-row lg:items-center justify-between gap-4 rounded-3xl bg-slate-50 p-3.5 sm:p-4 border border-slate-200">
           <div
             role="tablist"
             aria-label={isBn ? 'ভিডিও বিভাগ নির্বাচন' : 'Filter videos by category'}
-            className="flex flex-wrap gap-1.5"
+            className="flex flex-wrap gap-2"
           >
             {VIDEO_GALLERY_META.categories.map((cat) => {
               const active = activeCategory === cat.id;
@@ -107,10 +107,10 @@ export function VideoGallerySection() {
                     setShowAll(false);
                     setActiveIdx(null);
                   }}
-                  className={`cursor-pointer inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                  className={`cursor-pointer inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                     active
-                      ? 'bg-red-700 text-white shadow-sm'
-                      : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-red-50 hover:text-red-700'
+                      ? 'bg-red-700 text-white border-red-700 shadow-sm'
+                      : 'bg-white text-slate-700 border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
                   }`}
                 >
                   <span>{t(cat.label)}</span>
@@ -128,7 +128,7 @@ export function VideoGallerySection() {
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 lg:shrink-0">
             <div className="relative sm:w-64">
-              <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+              <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
               <input
                 type="search"
                 value={query}
@@ -138,7 +138,7 @@ export function VideoGallerySection() {
                 }}
                 placeholder={t(VIDEO_GALLERY_META.searchPlaceholder)}
                 aria-label={t(VIDEO_GALLERY_META.searchPlaceholder)}
-                className="w-full rounded-xl bg-white py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 ring-1 ring-slate-200 focus:outline-none focus:ring-2 focus:ring-red-700"
+                className="w-full rounded-full bg-white py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 border border-slate-200 focus:outline-none focus:border-red-700 focus:ring-2 focus:ring-red-700/20 transition-all"
               />
             </div>
 
@@ -146,7 +146,7 @@ export function VideoGallerySection() {
               href={VIDEO_GALLERY_META.channel.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-red-700 ring-1 ring-red-700/25 hover:bg-red-700 hover:text-white transition-colors whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out whitespace-nowrap"
             >
               <span>{isBn ? 'ইউটিউব চ্যানেল' : 'YouTube Channel'}</span>
               <ExternalLink className="w-3.5 h-3.5 shrink-0" />
@@ -206,7 +206,7 @@ export function VideoGallerySection() {
                     </div>
 
                     {/* Duration Pill */}
-                    <span className="absolute bottom-3 right-3 rounded-lg bg-slate-900/85 px-2.5 py-1 text-[11px] font-bold text-white tabular-nums ring-1 ring-white/15 backdrop-blur-xs">
+                    <span className="absolute bottom-3 right-3 rounded-full bg-slate-900/85 px-2.5 py-1 text-[11px] font-bold text-white tabular-nums border border-white/15 backdrop-blur-xs">
                       {t(video.duration)}
                     </span>
                   </button>
@@ -264,7 +264,7 @@ export function VideoGallerySection() {
                   <button
                     type="button"
                     onClick={() => setShowAll(true)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-700 px-8 py-3.5 text-sm font-bold text-white shadow-md hover:bg-red-800 transition-all hover:-translate-y-0.5"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-700 px-8 py-3.5 text-sm font-bold text-white shadow-md hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98]"
                   >
                     <span>
                       {isBn
@@ -276,7 +276,7 @@ export function VideoGallerySection() {
                   <button
                     type="button"
                     onClick={() => setShowAll(false)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-bold text-red-700 ring-1 ring-red-700/25 hover:bg-red-50 transition-colors"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
                   >
                     <span>{isBn ? 'সংক্ষিপ্ত তালিকা দেখুন' : 'Show Fewer Videos'}</span>
                   </button>

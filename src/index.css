@@ -9,9 +9,21 @@
 @layer base {
   html {
     font-family: var(--font-en);
+    font-optical-sizing: auto;
     scroll-padding-top: 5.25rem;
     background-color: #ffffff;
     color: var(--color-slate-900);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang="en"] body,
+  html[lang="en"] button,
+  html[lang="en"] input,
+  html[lang="en"] textarea,
+  html[lang="en"] select {
+    font-family: var(--font-en);
   }
 
   html[lang="bn"] {
@@ -29,6 +41,11 @@
   html[lang="bn"] textarea,
   html[lang="bn"] select {
     font-family: var(--font-bn);
+  }
+
+  button,
+  [role="button"] {
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
@@ -50,14 +67,18 @@ html[lang="bn"] .hero-eyebrow-tracking {
   letter-spacing: 0.1em !important;
 }
 
-/* Explicit typography helpers for mixed-script & diacritical Sanskrit rendering */
+/* Explicit typography helpers for native-script labels & diacritical Sanskrit rendering */
 .font-en,
-html[lang="bn"] .font-en {
+html[lang="bn"] .font-en,
+html[lang="bn"] button.font-en {
   font-family: var(--font-en);
   letter-spacing: normal;
+  font-optical-sizing: auto;
 }
 
-.font-bn {
+.font-bn,
+html[lang="en"] .font-bn,
+html[lang="en"] button.font-bn {
   font-family: var(--font-bn);
   letter-spacing: 0;
   font-optical-sizing: auto;

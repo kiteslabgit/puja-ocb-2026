@@ -57,7 +57,7 @@ export function ScheduleSection() {
                 <button
                   type="button"
                   onClick={downloadPujaCalendar}
-                  className="mt-6 w-full cursor-pointer inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-bold text-red-700 shadow-md hover:bg-red-50 transition-colors"
+                  className="mt-6 w-full cursor-pointer inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-bold text-red-700 shadow-md hover:bg-red-50 transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
                 >
                   {t(SCHEDULE_CONTENT.addToCalendar)}
                 </button>
@@ -87,7 +87,7 @@ export function ScheduleSection() {
               <div
                 role="tablist"
                 aria-label={isBn ? 'অনুষ্ঠানসূচি দিন অনুযায়ী দেখুন' : 'Filter Puja Schedule by Day'}
-                className="inline-flex flex-wrap gap-1.5 rounded-2xl bg-white p-1.5 shadow-xs ring-1 ring-slate-200"
+                className="inline-flex flex-wrap gap-1.5 rounded-3xl sm:rounded-full bg-white p-1.5 shadow-xs border border-slate-200"
               >
                 {SCHEDULE_CONTENT.filters.map((f) => {
                   const active = dayFilter === f.id;
@@ -98,7 +98,7 @@ export function ScheduleSection() {
                       role="tab"
                       aria-selected={active}
                       onClick={() => setDayFilter(f.id)}
-                      className={`cursor-pointer rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                      className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                         active
                           ? 'bg-red-700 text-white shadow-sm'
                           : 'text-slate-700 hover:bg-red-50 hover:text-red-700'
@@ -126,10 +126,10 @@ export function ScheduleSection() {
                     {/* Time & Stacked Date Column */}
                     <div className="sm:w-44 shrink-0">
                       <div
-                        className={`inline-block rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold ${
+                        className={`inline-block rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-bold ${
                           ev.highlight
                             ? 'bg-red-700 text-white shadow-sm'
-                            : 'bg-red-50 text-red-700 ring-1 ring-red-700/20'
+                            : 'bg-red-50 text-red-700 border border-red-700/20'
                         }`}
                       >
                         {t(ev.time)}

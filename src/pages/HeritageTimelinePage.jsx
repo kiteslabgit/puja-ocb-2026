@@ -58,13 +58,13 @@ export function HeritageTimelinePage({ onNavigate }) {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#significance"
-              className="rounded-full bg-white px-6 py-2.5 text-xs sm:text-sm font-bold text-red-700 hover:bg-red-50 transition-colors shadow-md"
+              className="rounded-full bg-white px-6 py-2.5 text-xs sm:text-sm font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 shadow-md"
             >
               {isBn ? 'ঐতিহাসিক ও আধ্যাত্মিক তাৎপর্য' : 'Heritage & Philosophy'}
             </a>
             <a
               href="#timeline"
-              className="rounded-full bg-red-800/75 px-6 py-2.5 text-xs sm:text-sm font-bold text-white ring-1 ring-white/30 hover:bg-red-800 transition-colors"
+              className="rounded-full bg-red-800/75 px-6 py-2.5 text-xs sm:text-sm font-bold text-white border border-white/30 hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
             >
               {isBn ? 'বর্ষভিত্তিক বাণী অর্চনা ইতিহাস' : 'Annual Bani Archana Timeline'}
             </a>
@@ -97,21 +97,21 @@ export function HeritageTimelinePage({ onNavigate }) {
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'schedule', type: 'section' })}
-                className="cursor-pointer rounded-full bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-red-800 transition-colors"
+                className="cursor-pointer rounded-full bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'অনুষ্ঠানসূচি' : '2026 Schedule'}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'publications', type: 'section' })}
-                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-red-700 ring-1 ring-red-700/25 hover:bg-red-50 transition-colors"
+                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'স্মরণিকা আর্কাইভ' : 'Publications'}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate({ id: 'video-gallery', type: 'section' })}
-                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-slate-700 ring-1 ring-slate-200 hover:bg-red-50 hover:text-red-700 transition-colors"
+                className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-slate-700 border border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'ভিডিও গ্যালারি' : 'Video Gallery'}
               </button>

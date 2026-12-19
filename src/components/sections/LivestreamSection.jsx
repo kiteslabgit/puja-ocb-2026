@@ -23,11 +23,11 @@ export function LivestreamSection() {
 
         {/* Platform Switcher */}
         <div className="mt-10 flex justify-center">
-          <div className="inline-flex rounded-full bg-white p-1.5 shadow-xs ring-1 ring-slate-200">
+          <div className="inline-flex items-center gap-1 rounded-full bg-white p-1.5 shadow-xs border border-slate-200">
             <button
               type="button"
               onClick={() => setPlatform('youtube')}
-              className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all ${
+              className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                 isYoutube
                   ? 'bg-red-700 text-white shadow-sm'
                   : 'text-slate-700 hover:bg-red-50 hover:text-red-700'
@@ -38,7 +38,7 @@ export function LivestreamSection() {
             <button
               type="button"
               onClick={() => setPlatform('facebook')}
-              className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all ${
+              className={`cursor-pointer rounded-full px-6 py-2.5 text-sm font-bold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                 !isYoutube
                   ? 'bg-red-700 text-white shadow-sm'
                   : 'text-slate-700 hover:bg-red-50 hover:text-red-700'
@@ -72,7 +72,7 @@ export function LivestreamSection() {
                   href={current.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex h-20 w-20 items-center justify-center rounded-full bg-red-700 text-white ring-4 ring-white/35 shadow-xl hover:scale-105 hover:bg-red-800 transition-all"
+                  className="group inline-flex h-20 w-20 aspect-square shrink-0 items-center justify-center rounded-full bg-red-700 text-white ring-4 ring-white/35 shadow-xl hover:scale-105 hover:bg-red-800 active:scale-95 transition-all duration-200 ease-out"
                   aria-label={t(current.cta)}
                 >
                   <Play className="w-8 h-8 fill-white ml-1" />
@@ -95,7 +95,7 @@ export function LivestreamSection() {
                 href={current.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-red-700 hover:bg-red-50 transition-colors"
+                className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-red-700 hover:bg-red-50 transition-all duration-200 ease-out active:scale-[0.98]"
               >
                 <span>{t(current.cta)}</span>
                 <ExternalLink className="w-4 h-4 text-red-700" />

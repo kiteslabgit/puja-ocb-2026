@@ -50,10 +50,10 @@ export function MediaGallerySection() {
                   setActiveCategory(cat.id);
                   setLightboxIdx(null);
                 }}
-                className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
+                className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                   active
-                    ? 'bg-red-700 text-white shadow-sm'
-                    : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-red-50 hover:text-red-700'
+                    ? 'bg-red-700 text-white border-red-700 shadow-sm'
+                    : 'bg-white text-slate-700 border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
                 }`}
               >
                 {t(cat.label)}
@@ -122,7 +122,7 @@ export function MediaGallerySection() {
                 type="button"
                 onClick={() => setLightboxIdx(null)}
                 aria-label={isBn ? 'বন্ধ করুন' : 'Close lightbox'}
-                className="cursor-pointer inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white hover:text-red-700 transition-colors"
+                className="cursor-pointer inline-flex h-9 w-9 aspect-square items-center justify-center rounded-full bg-white/15 text-white hover:bg-white hover:text-red-700 active:scale-95 transition-all duration-200"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -141,7 +141,7 @@ export function MediaGallerySection() {
                     type="button"
                     onClick={() => setLightboxIdx((i) => (i - 1 + items.length) % items.length)}
                     aria-label={isBn ? 'আগের ছবি' : 'Previous photo'}
-                    className="cursor-pointer absolute left-3 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-red-800/85 text-white ring-1 ring-white/25 hover:bg-red-700 transition-colors"
+                    className="cursor-pointer absolute left-3 top-1/2 -translate-y-1/2 flex h-11 w-11 aspect-square items-center justify-center rounded-full bg-red-800/85 text-white border border-white/25 hover:bg-red-700 active:scale-95 transition-all duration-200"
                   >
                     <ChevronLeft className="w-5 h-5" />
                   </button>
@@ -149,7 +149,7 @@ export function MediaGallerySection() {
                     type="button"
                     onClick={() => setLightboxIdx((i) => (i + 1) % items.length)}
                     aria-label={isBn ? 'পরের ছবি' : 'Next photo'}
-                    className="cursor-pointer absolute right-3 top-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full bg-red-800/85 text-white ring-1 ring-white/25 hover:bg-red-700 transition-colors"
+                    className="cursor-pointer absolute right-3 top-1/2 -translate-y-1/2 flex h-11 w-11 aspect-square items-center justify-center rounded-full bg-red-800/85 text-white border border-white/25 hover:bg-red-700 active:scale-95 transition-all duration-200"
                   >
                     <ChevronRight className="w-5 h-5" />
                   </button>

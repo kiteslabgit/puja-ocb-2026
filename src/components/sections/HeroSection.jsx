@@ -70,14 +70,14 @@ export function HeroSection() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#schedule"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-red-700 shadow-lg hover:bg-red-50 transition-all hover:-translate-y-0.5"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-red-700 shadow-lg hover:bg-red-50 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2 focus-visible:ring-offset-red-800"
               >
                 <Sparkles className="w-4 h-4 text-red-700 shrink-0" />
                 <span>{t(HERO_CONTENT.ctaPrimary)}</span>
               </a>
               <a
                 href="#livestream"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-red-800/75 px-7 py-3.5 text-sm sm:text-base font-semibold text-white ring-1 ring-white/35 shadow-lg hover:bg-red-800 transition-all hover:-translate-y-0.5 backdrop-blur-sm"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-red-800/75 px-7 py-3.5 text-sm sm:text-base font-semibold text-white border border-white/35 shadow-lg hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] backdrop-blur-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2 focus-visible:ring-offset-red-800"
               >
                 <PlayCircle className="w-4 h-4 text-white shrink-0" />
                 <span>{t(HERO_CONTENT.ctaSecondary)}</span>

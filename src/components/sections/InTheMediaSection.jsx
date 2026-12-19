@@ -113,7 +113,7 @@ export function InTheMediaSection() {
                 type="button"
                 onClick={() => setSelectedArticle(null)}
                 aria-label={isBn ? 'বন্ধ করুন' : 'Close press summary'}
-                className="cursor-pointer inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15 hover:bg-white hover:text-red-700 transition-colors"
+                className="cursor-pointer inline-flex h-8 w-8 aspect-square shrink-0 items-center justify-center rounded-full bg-white/15 hover:bg-white hover:text-red-700 active:scale-95 transition-all duration-200"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -141,7 +141,7 @@ export function InTheMediaSection() {
                 <button
                   type="button"
                   onClick={() => setSelectedArticle(null)}
-                  className="cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-red-800 transition-colors"
+                  className="cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
                 >
                   {isBn ? 'বন্ধ করুন' : 'Close'}
                 </button>

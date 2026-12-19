@@ -31,7 +31,7 @@ export function CommitteeSection({ onOpenCommitteePage }) {
           <button
             type="button"
             onClick={onOpenCommitteePage}
-            className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-md hover:bg-red-800 transition-all hover:-translate-y-0.5"
+            className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-md hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 focus-visible:ring-offset-2"
           >
             <span>{t(COMMITTEE_CONTENT.viewFullCta)}</span>
             <ArrowRight className="w-4 h-4" />

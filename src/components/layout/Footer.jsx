@@ -180,7 +180,7 @@ export function Footer({ onNavigate }) {
                   href={RESOURCES.venueCoords.mapsDirectionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
                 >
                   <span>{t(FOOTER_CONTENT.directionsCta)}</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -204,7 +204,7 @@ export function Footer({ onNavigate }) {
               type="button"
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               aria-label={isBn ? 'উপরে ফিরে যান' : 'Back to top'}
-              className="cursor-pointer inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 text-white ring-1 ring-white/25 hover:bg-white hover:text-red-700 transition-colors"
+              className="cursor-pointer inline-flex h-9 w-9 aspect-square items-center justify-center rounded-full bg-white/15 text-white border border-white/25 hover:bg-white hover:text-red-700 hover:border-white active:scale-95 transition-all duration-200"
             >
               <ArrowUp className="w-4 h-4" />
             </button>
