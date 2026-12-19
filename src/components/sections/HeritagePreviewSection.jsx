@@ -10,7 +10,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
   return (
     <section className="relative py-20 sm:py-24 bg-white overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-lotus-50/75 via-white to-navy-50/90 p-7 sm:p-10 lg:p-12 shadow-[0_20px_60px_rgba(11,31,68,0.08)] ring-1 ring-navy-900/10">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-lotus-50/75 via-white to-red-50/75 p-7 sm:p-10 lg:p-12 shadow-[0_20px_60px_rgba(185,28,28,0.09)] ring-1 ring-red-700/12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Editorial Summary & CTA (7 cols) */}
             <div className="lg:col-span-7">
@@ -20,7 +20,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
               </div>
 
               <h2
-                className={`text-2xl sm:text-3xl lg:text-4xl font-bold text-navy-900 tracking-tight ${
+                className={`text-2xl sm:text-3xl lg:text-4xl font-bold text-red-700 tracking-tight ${
                   isBn ? 'leading-[1.3]' : 'leading-tight'
                 }`}
               >
@@ -35,7 +35,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                 <button
                   type="button"
                   onClick={onOpenHeritagePage}
-                  className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-navy-900 px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg hover:bg-lotus-600 transition-all hover:-translate-y-0.5"
+                  className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg hover:bg-lotus-600 transition-all hover:-translate-y-0.5"
                 >
                   <span>{t(TIMELINE_CONTENT.pageCtaButton)}</span>
                   <ArrowRight className="w-4 h-4" />
@@ -45,7 +45,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
 
             {/* Dual Framed Preview Imagery (5 cols) */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-md ring-1 ring-navy-900/10">
+              <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-md ring-1 ring-red-700/12">
                 <div className="aspect-[4/5] overflow-hidden rounded-xl">
                   <ResilientImage
                     src={RESOURCES.flickrPhotos.ceremonySix}
@@ -55,7 +55,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                   />
                 </div>
               </div>
-              <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-md ring-1 ring-navy-900/10 mt-6">
+              <div className="overflow-hidden rounded-2xl bg-white p-1.5 shadow-md ring-1 ring-red-700/12 mt-6">
                 <div className="aspect-[4/5] overflow-hidden rounded-xl">
                   <ResilientImage
                     src={RESOURCES.flickrPhotos.ceremonyFive}

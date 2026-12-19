@@ -10,6 +10,7 @@ import { LivestreamSection } from './components/sections/LivestreamSection';
 import { MantrasSection } from './components/sections/MantrasSection';
 import { HeritagePreviewSection } from './components/sections/HeritagePreviewSection';
 import { MediaGallerySection } from './components/sections/MediaGallerySection';
+import { VideoGallerySection } from './components/sections/VideoGallerySection';
 import { PublicationsSection } from './components/sections/PublicationsSection';
 import { CommitteeSection } from './components/sections/CommitteeSection';
 import { InTheMediaSection } from './components/sections/InTheMediaSection';
@@ -84,7 +85,7 @@ export default function App() {
 
   return (
     <LanguageProvider>
-      <div className="min-h-screen flex flex-col bg-white text-navy-900">
+      <div className="min-h-screen flex flex-col bg-white text-red-950">
         <Navbar currentPage={currentPage} onNavigate={handleNavigate} />
 
         <main className="flex-1">
@@ -106,6 +107,7 @@ export default function App() {
                 }
               />
               <MediaGallerySection />
+              <VideoGallerySection />
               <PublicationsSection />
               <CommitteeSection
                 onOpenCommitteePage={() =>

@@ -17,8 +17,8 @@ export function InvitationSection() {
         />
 
         {/* Formal Ceremonial Invitation Card */}
-        <div className="mt-12 relative rounded-[2rem] bg-white p-2 sm:p-3 shadow-[0_24px_70px_rgba(11,31,68,0.09)] ring-1 ring-navy-900/10">
-          <div className="relative rounded-[1.5rem] border border-lotus-300/60 bg-gradient-to-b from-lotus-50/40 via-white to-navy-50/35 px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
+        <div className="mt-12 relative rounded-[2rem] bg-white p-2 sm:p-3 shadow-[0_24px_70px_rgba(185,28,28,0.10)] ring-1 ring-red-700/12">
+          <div className="relative rounded-[1.5rem] border border-lotus-300/60 bg-gradient-to-b from-lotus-50/40 via-white to-red-50/40 px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
             <span className="pointer-events-none absolute top-4 left-4 h-7 w-7 border-t-2 border-l-2 border-lotus-400/70 rounded-tl-lg" />
             <span className="pointer-events-none absolute top-4 right-4 h-7 w-7 border-t-2 border-r-2 border-lotus-400/70 rounded-tr-lg" />
             <span className="pointer-events-none absolute bottom-4 left-4 h-7 w-7 border-b-2 border-l-2 border-lotus-400/70 rounded-bl-lg" />
@@ -41,7 +41,7 @@ export function InvitationSection() {
 
             {/* Body Message */}
             <div className="mx-auto mt-8 max-w-3xl text-center">
-              <p className="text-lg sm:text-xl font-bold text-navy-900 mb-4">
+              <p className="text-lg sm:text-xl font-bold text-red-700 mb-4">
                 {t(INVITATION_CONTENT.salutation)}
               </p>
               <div className="space-y-4">
@@ -50,7 +50,7 @@ export function InvitationSection() {
                     key={index}
                     className={`text-base sm:text-lg leading-relaxed ${
                       index === paragraphs.length - 1
-                        ? 'font-semibold text-navy-900'
+                        ? 'font-semibold text-red-700'
                         : 'text-slate-700'
                     }`}
                   >
@@ -60,7 +60,7 @@ export function InvitationSection() {
               </div>
             </div>
 
-            <div className="my-10 h-px w-full bg-gradient-to-r from-transparent via-navy-900/15 to-transparent" />
+            <div className="my-10 h-px w-full bg-gradient-to-r from-transparent via-red-700/18 to-transparent" />
 
             {/* Organizers */}
             <div>
@@ -71,10 +71,10 @@ export function InvitationSection() {
                 {INVITATION_CONTENT.hosts.map((host, idx) => (
                   <div
                     key={idx}
-                    className="rounded-2xl bg-white/95 p-5 text-center ring-1 ring-navy-900/8 shadow-sm hover:shadow-md hover:ring-lotus-300/80 transition-all"
+                    className="rounded-2xl bg-white/95 p-5 text-center ring-1 ring-red-700/10 shadow-sm hover:shadow-md hover:ring-lotus-300/80 transition-all"
                   >
-                    <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-gradient-to-r from-navy-800 to-lotus-500" />
-                    <h3 className="text-base font-bold text-navy-900 leading-snug">
+                    <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-gradient-to-r from-red-700 to-lotus-500" />
+                    <h3 className="text-base font-bold text-red-700 leading-snug">
                       {t(host.name)}
                     </h3>
                     <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-slate-600">

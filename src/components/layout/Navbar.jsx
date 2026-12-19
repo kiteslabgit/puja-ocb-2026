@@ -62,8 +62,8 @@ export function Navbar({ currentPage, onNavigate }) {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-[0_8px_30px_rgba(11,31,68,0.08)] border-b border-navy-900/10'
-          : 'bg-navy-950/75 backdrop-blur-md border-b border-white/10'
+          ? 'bg-white/95 backdrop-blur-md shadow-[0_8px_30px_rgba(185,28,28,0.10)] border-b border-red-700/12'
+          : 'bg-red-700/90 backdrop-blur-md border-b border-white/15'
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -84,14 +84,14 @@ export function Navbar({ currentPage, onNavigate }) {
               <div className={isBn ? 'leading-snug' : 'leading-tight'}>
                 <div
                   className={`text-sm sm:text-base font-bold tracking-tight whitespace-nowrap transition-colors ${
-                    scrolled ? 'text-navy-900' : 'text-white'
+                    scrolled ? 'text-red-700' : 'text-white'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
                   className={`text-[11px] sm:text-xs font-medium whitespace-nowrap transition-colors ${
-                    scrolled ? 'text-lotus-700' : 'text-lotus-200'
+                    scrolled ? 'text-lotus-700' : 'text-lotus-100'
                   }`}
                 >
                   {t(SITE_META.brandSub)}
@@ -115,11 +115,11 @@ export function Navbar({ currentPage, onNavigate }) {
                   className={`whitespace-nowrap px-3 2xl:px-3.5 py-2 text-[13px] font-semibold rounded-full transition-colors ${
                     isActivePage
                       ? scrolled
-                        ? 'text-lotus-700 bg-lotus-50 ring-1 ring-lotus-200/80'
-                        : 'text-white bg-white/15 ring-1 ring-white/25'
+                        ? 'text-red-700 bg-red-50 ring-1 ring-red-200/90'
+                        : 'text-white bg-white/18 ring-1 ring-white/30'
                       : scrolled
-                        ? 'text-navy-900/85 hover:text-lotus-600 hover:bg-lotus-50/70'
-                        : 'text-white/90 hover:text-white hover:bg-white/10'
+                        ? 'text-red-900/85 hover:text-red-700 hover:bg-red-50/80'
+                        : 'text-white/90 hover:text-white hover:bg-white/12'
                   }`}
                 >
                   {t(item.label)}
@@ -136,8 +136,8 @@ export function Navbar({ currentPage, onNavigate }) {
                 aria-haspopup="menu"
                 className={`cursor-pointer whitespace-nowrap inline-flex items-center gap-1 px-3 2xl:px-3.5 py-2 text-[13px] font-semibold rounded-full transition-colors ${
                   scrolled
-                    ? 'text-navy-900/85 hover:text-lotus-600 hover:bg-lotus-50/70'
-                    : 'text-white/90 hover:text-white hover:bg-white/10'
+                    ? 'text-red-900/85 hover:text-red-700 hover:bg-red-50/80'
+                    : 'text-white/90 hover:text-white hover:bg-white/12'
                 }`}
               >
                 <span>{isBn ? 'আরও' : 'More'}</span>
@@ -151,7 +151,7 @@ export function Navbar({ currentPage, onNavigate }) {
               {moreOpen && (
                 <div
                   role="menu"
-                  className="absolute right-0 mt-2.5 w-56 rounded-2xl bg-white p-2 shadow-2xl ring-1 ring-navy-900/12"
+                  className="absolute right-0 mt-2.5 w-56 rounded-2xl bg-white p-2 shadow-2xl ring-1 ring-red-700/15"
                 >
                   {secondaryDesktopItems.map((item) => {
                     const isActivePage = item.type === 'page' && currentPage === item.id;
@@ -163,15 +163,15 @@ export function Navbar({ currentPage, onNavigate }) {
                         onClick={(e) => handleLinkClick(e, item)}
                         className={`block rounded-xl px-3.5 py-2.5 text-sm font-semibold transition-colors ${
                           isActivePage
-                            ? 'bg-lotus-50 text-lotus-700'
-                            : 'text-navy-900 hover:bg-lotus-50 hover:text-lotus-700'
+                            ? 'bg-red-50 text-red-700'
+                            : 'text-red-900 hover:bg-red-50 hover:text-red-700'
                         }`}
                       >
                         {t(item.label)}
                       </a>
                     );
                   })}
-                  <div className="my-1.5 h-px bg-navy-900/8" />
+                  <div className="my-1.5 h-px bg-red-700/10" />
                   <a
                     role="menuitem"
                     href="#footer-map"
@@ -180,7 +180,7 @@ export function Navbar({ currentPage, onNavigate }) {
                       setMoreOpen(false);
                       document.getElementById('footer-map')?.scrollIntoView({ behavior: 'smooth' });
                     }}
-                    className="block rounded-xl px-3.5 py-2 text-xs font-bold text-lotus-700 hover:bg-lotus-50 transition-colors"
+                    className="block rounded-xl px-3.5 py-2 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
                   >
                     {isBn ? 'অবস্থান ও মানচিত্র' : 'Venue & Map'}
                   </a>
@@ -196,8 +196,8 @@ export function Navbar({ currentPage, onNavigate }) {
               aria-label={isBn ? 'ভাষা নির্বাচন' : 'Language Switcher'}
               className={`inline-flex items-center rounded-full p-0.5 text-xs font-semibold ${
                 scrolled
-                  ? 'bg-navy-50 ring-1 ring-navy-900/15'
-                  : 'bg-white/12 ring-1 ring-white/25 backdrop-blur-sm'
+                  ? 'bg-red-50 ring-1 ring-red-700/18'
+                  : 'bg-red-900/45 ring-1 ring-white/25 backdrop-blur-sm'
               }`}
             >
               <button
@@ -205,9 +205,11 @@ export function Navbar({ currentPage, onNavigate }) {
                 onClick={() => setLang('en')}
                 className={`cursor-pointer rounded-full px-3.5 py-1.5 transition-all ${
                   lang === 'en'
-                    ? 'bg-navy-900 text-white shadow-sm'
+                    ? scrolled
+                      ? 'bg-red-700 text-white shadow-sm'
+                      : 'bg-white text-red-700 shadow-sm'
                     : scrolled
-                      ? 'text-navy-800 hover:text-navy-950'
+                      ? 'text-red-800 hover:text-red-950'
                       : 'text-white/85 hover:text-white'
                 }`}
                 aria-pressed={lang === 'en'}
@@ -219,9 +221,11 @@ export function Navbar({ currentPage, onNavigate }) {
                 onClick={() => setLang('bn')}
                 className={`cursor-pointer rounded-full px-3.5 py-1.5 transition-all ${
                   lang === 'bn'
-                    ? 'bg-lotus-500 text-white shadow-sm'
+                    ? scrolled
+                      ? 'bg-red-700 text-white shadow-sm'
+                      : 'bg-white text-red-700 shadow-sm'
                     : scrolled
-                      ? 'text-navy-800 hover:text-navy-950'
+                      ? 'text-red-800 hover:text-red-950'
                       : 'text-white/85 hover:text-white'
                 }`}
                 aria-pressed={lang === 'bn'}
@@ -246,8 +250,8 @@ export function Navbar({ currentPage, onNavigate }) {
               aria-expanded={mobileOpen}
               className={`xl:hidden inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors cursor-pointer ${
                 scrolled
-                  ? 'bg-navy-50 text-navy-900 ring-1 ring-navy-900/10 hover:bg-lotus-50 hover:text-lotus-700'
-                  : 'bg-white/12 text-white ring-1 ring-white/20 hover:bg-white/20'
+                  ? 'bg-red-50 text-red-700 ring-1 ring-red-700/15 hover:bg-lotus-50 hover:text-lotus-700'
+                  : 'bg-white/15 text-white ring-1 ring-white/25 hover:bg-white/25'
               }`}
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -258,7 +262,7 @@ export function Navbar({ currentPage, onNavigate }) {
 
       {/* Mobile & Tablet Drawer */}
       {mobileOpen && (
-        <div className="xl:hidden bg-white border-t border-navy-900/10 shadow-2xl">
+        <div className="xl:hidden bg-white border-t border-red-700/12 shadow-2xl">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 py-5">
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
               {allNavItems.map((item) => {
@@ -270,8 +274,8 @@ export function Navbar({ currentPage, onNavigate }) {
                     onClick={(e) => handleLinkClick(e, item)}
                     className={`rounded-xl px-4 py-2.5 text-sm font-semibold text-center transition-colors ${
                       isActivePage
-                        ? 'bg-lotus-500 text-white'
-                        : 'text-navy-900 bg-navy-50/70 hover:bg-lotus-50 hover:text-lotus-700'
+                        ? 'bg-red-700 text-white'
+                        : 'text-red-900 bg-red-50/70 hover:bg-lotus-50 hover:text-red-700'
                     }`}
                   >
                     {t(item.label)}
@@ -279,12 +283,12 @@ export function Navbar({ currentPage, onNavigate }) {
                 );
               })}
             </div>
-            <div className="mt-4 pt-4 border-t border-navy-900/10 flex flex-wrap items-center justify-between gap-3">
+            <div className="mt-4 pt-4 border-t border-red-700/10 flex flex-wrap items-center justify-between gap-3">
               <a
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-semibold text-navy-700 hover:text-lotus-600"
+                className="text-xs font-semibold text-red-700 hover:text-lotus-600"
               >
                 {t(FOOTER_CONTENT.socialLabels.website)}
               </a>
@@ -293,16 +297,16 @@ export function Navbar({ currentPage, onNavigate }) {
                   href={RESOURCES.facebookPageUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-navy-800 hover:text-lotus-600"
+                  className="text-red-800 hover:text-lotus-600"
                 >
                   {t(FOOTER_CONTENT.socialLabels.facebook)}
                 </a>
-                <span className="text-navy-900/20">|</span>
+                <span className="text-red-700/25">|</span>
                 <a
                   href={RESOURCES.youtubeChannelUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-lotus-700 hover:text-navy-900"
+                  className="text-lotus-700 hover:text-red-700"
                 >
                   {t(FOOTER_CONTENT.socialLabels.youtube)}
                 </a>

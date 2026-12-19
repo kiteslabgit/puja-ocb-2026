@@ -16,7 +16,7 @@ export function TimelineSection() {
         />
 
         {/* Quick Year Navigation Strip */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-y border-navy-900/10 py-3">
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-y border-red-700/12 py-3">
           {TIMELINE_CONTENT.milestones.map((m) => (
             <a
               key={m.yearEn}
@@ -24,7 +24,7 @@ export function TimelineSection() {
               className={`text-xs sm:text-sm font-bold transition-colors ${
                 m.isCurrent
                   ? 'text-lotus-600'
-                  : 'text-navy-800 hover:text-lotus-600'
+                  : 'text-red-700 hover:text-lotus-600'
               }`}
             >
               {isBn ? m.yearBn : m.yearEn}
@@ -76,12 +76,12 @@ export function TimelineSection() {
                     <article
                       className={`overflow-hidden rounded-3xl transition-all ring-1 ${
                         item.isCurrent
-                          ? 'bg-navy-mesh text-white ring-navy-800 shadow-xl'
-                          : 'bg-white text-navy-900 ring-navy-900/10 shadow-sm hover:ring-lotus-300 hover:shadow-md'
+                          ? 'bg-crimson-mesh text-white ring-red-800 shadow-xl'
+                          : 'bg-white text-red-950 ring-red-700/12 shadow-sm hover:ring-lotus-300 hover:shadow-md'
                       }`}
                     >
                       {item.photo && (
-                        <div className="relative h-44 w-full overflow-hidden bg-navy-950">
+                        <div className="relative h-44 w-full overflow-hidden bg-red-950">
                           <ResilientImage
                             src={item.photo}
                             fallback={RESOURCES.heroArtFallback}
@@ -91,8 +91,8 @@ export function TimelineSection() {
                           <div
                             className={`absolute inset-0 ${
                               item.isCurrent
-                                ? 'bg-gradient-to-t from-navy-950/75 via-transparent to-transparent'
-                                : 'bg-gradient-to-t from-navy-950/35 via-transparent to-transparent'
+                                ? 'bg-gradient-to-t from-red-950/75 via-transparent to-transparent'
+                                : 'bg-gradient-to-t from-red-950/35 via-transparent to-transparent'
                             }`}
                           />
                         </div>
@@ -101,7 +101,7 @@ export function TimelineSection() {
                       <div className="p-6 sm:p-7">
                         <p
                           className={`text-xs font-bold uppercase tracking-[0.16em] ${
-                            item.isCurrent ? 'text-lotus-300' : 'text-lotus-700'
+                            item.isCurrent ? 'text-lotus-200' : 'text-lotus-700'
                           }`}
                         >
                           {isBn ? item.yearBn : item.yearEn} · {t(item.tag)}
@@ -109,7 +109,7 @@ export function TimelineSection() {
 
                         <h3
                           className={`mt-2.5 text-lg sm:text-xl font-bold leading-snug ${
-                            item.isCurrent ? 'text-white' : 'text-navy-900'
+                            item.isCurrent ? 'text-white' : 'text-red-700'
                           }`}
                         >
                           {t(item.title)}
@@ -117,7 +117,7 @@ export function TimelineSection() {
 
                         <p
                           className={`mt-2.5 text-sm sm:text-[15px] leading-relaxed ${
-                            item.isCurrent ? 'text-navy-100/85' : 'text-slate-600'
+                            item.isCurrent ? 'text-red-50/90' : 'text-slate-600'
                           }`}
                         >
                           {t(item.description)}

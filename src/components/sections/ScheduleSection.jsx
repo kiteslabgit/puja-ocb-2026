@@ -15,7 +15,7 @@ export function ScheduleSection() {
       : SCHEDULE_CONTENT.events.filter((ev) => ev.day === dayFilter);
 
   return (
-    <section id="schedule" className="relative py-20 sm:py-24 bg-navy-50/70">
+    <section id="schedule" className="relative py-20 sm:py-24 bg-red-50/55">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow={t(SCHEDULE_CONTENT.eyebrow)}
@@ -27,9 +27,9 @@ export function ScheduleSection() {
           {/* Left Sticky Column: Shukla Panchami Tithi + Special Coupon Notice */}
           <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
             {/* Shukla Panchami Tithi Almanac Card */}
-            <div className="overflow-hidden rounded-3xl bg-navy-mesh text-white shadow-xl ring-1 ring-navy-800">
+            <div className="overflow-hidden rounded-3xl bg-crimson-mesh text-white shadow-xl ring-1 ring-red-800">
               <div className="p-6 sm:p-8">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-lotus-300">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-lotus-200">
                   {t(SCHEDULE_CONTENT.tithiCard.heading)}
                 </p>
 
@@ -37,18 +37,18 @@ export function ScheduleSection() {
                   <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
                     {t(SCHEDULE_CONTENT.tithiCard.bengaliDate)}
                   </p>
-                  <p className="mt-1 text-sm sm:text-base font-medium text-lotus-200">
+                  <p className="mt-1 text-sm sm:text-base font-medium text-lotus-100">
                     {t(SCHEDULE_CONTENT.tithiCard.gregorianDate)}
                   </p>
                 </div>
 
-                <dl className="mt-6 space-y-3 border-t border-white/15 pt-5">
+                <dl className="mt-6 space-y-3 border-t border-white/20 pt-5">
                   {SCHEDULE_CONTENT.tithiCard.details.map((row, idx) => (
                     <div
                       key={idx}
-                      className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 rounded-xl bg-white/8 px-4 py-2.5"
+                      className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 rounded-xl bg-red-900/40 px-4 py-2.5 ring-1 ring-white/10"
                     >
-                      <dt className="text-xs font-medium text-navy-100/80">{t(row.label)}</dt>
+                      <dt className="text-xs font-medium text-red-50/85">{t(row.label)}</dt>
                       <dd className="text-xs sm:text-sm font-bold text-white">{t(row.value)}</dd>
                     </div>
                   ))}
@@ -57,7 +57,7 @@ export function ScheduleSection() {
                 <button
                   type="button"
                   onClick={downloadPujaCalendar}
-                  className="mt-6 w-full cursor-pointer inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-bold text-navy-900 shadow-md hover:bg-lotus-50 transition-colors"
+                  className="mt-6 w-full cursor-pointer inline-flex items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-bold text-red-700 shadow-md hover:bg-lotus-50 transition-colors"
                 >
                   {t(SCHEDULE_CONTENT.addToCalendar)}
                 </button>
@@ -69,10 +69,10 @@ export function ScheduleSection() {
               <p className="text-xs font-bold uppercase tracking-wider text-lotus-700">
                 {t(SCHEDULE_CONTENT.specialNotice.label)}
               </p>
-              <h3 className="mt-1.5 text-lg font-bold text-navy-900">
+              <h3 className="mt-1.5 text-lg font-bold text-red-700">
                 {t(SCHEDULE_CONTENT.specialNotice.title)}
               </h3>
-              <p className="mt-3.5 text-sm sm:text-[15px] leading-relaxed text-navy-900/85 font-medium">
+              <p className="mt-3.5 text-sm sm:text-[15px] leading-relaxed text-red-950/85 font-medium">
                 {t(SCHEDULE_CONTENT.specialNotice.text)}
               </p>
               <p className="mt-4 pt-3 border-t border-lotus-200/80 text-xs font-bold text-lotus-700">
@@ -87,7 +87,7 @@ export function ScheduleSection() {
               <div
                 role="tablist"
                 aria-label={isBn ? 'অনুষ্ঠানসূচি দিন অনুযায়ী দেখুন' : 'Filter Puja Schedule by Day'}
-                className="inline-flex flex-wrap gap-1.5 rounded-2xl bg-white p-1.5 shadow-sm ring-1 ring-navy-900/10"
+                className="inline-flex flex-wrap gap-1.5 rounded-2xl bg-white p-1.5 shadow-sm ring-1 ring-red-700/12"
               >
                 {SCHEDULE_CONTENT.filters.map((f) => {
                   const active = dayFilter === f.id;
@@ -100,8 +100,8 @@ export function ScheduleSection() {
                       onClick={() => setDayFilter(f.id)}
                       className={`cursor-pointer rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                         active
-                          ? 'bg-navy-900 text-white shadow-sm'
-                          : 'text-navy-800 hover:bg-lotus-50 hover:text-lotus-700'
+                          ? 'bg-red-700 text-white shadow-sm'
+                          : 'text-red-800 hover:bg-lotus-50 hover:text-lotus-700'
                       }`}
                     >
                       {t(f.label)}
@@ -118,8 +118,8 @@ export function ScheduleSection() {
                   key={ev.id}
                   className={`group relative rounded-2xl bg-white p-5 sm:p-6 transition-all duration-200 ring-1 ${
                     ev.highlight
-                      ? 'ring-lotus-300/90 shadow-[0_10px_30px_rgba(223,86,140,0.09)]'
-                      : 'ring-navy-900/8 shadow-sm hover:ring-lotus-300/70 hover:shadow-md'
+                      ? 'ring-lotus-300/90 shadow-[0_10px_30px_rgba(223,86,140,0.10)]'
+                      : 'ring-red-700/10 shadow-sm hover:ring-lotus-300/80 hover:shadow-md'
                   }`}
                 >
                   <div className="flex flex-col sm:flex-row sm:items-start gap-4">
@@ -129,7 +129,7 @@ export function ScheduleSection() {
                         className={`inline-block rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold ${
                           ev.highlight
                             ? 'bg-lotus-500 text-white shadow-sm'
-                            : 'bg-navy-900 text-white'
+                            : 'bg-red-700 text-white'
                         }`}
                       >
                         {t(ev.time)}
@@ -143,7 +143,7 @@ export function ScheduleSection() {
                     {/* Ceremony Details */}
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold mb-1">
-                        <span className="text-navy-700 uppercase tracking-wider">
+                        <span className="text-red-700 uppercase tracking-wider">
                           {formatDigits(String(idx + 1).padStart(2, '0'), lang)} · {t(ev.category)}
                         </span>
                         {ev.couponRequired && (
@@ -152,7 +152,7 @@ export function ScheduleSection() {
                           </span>
                         )}
                       </div>
-                      <h3 className="text-lg sm:text-xl font-bold text-navy-900 group-hover:text-lotus-700 transition-colors">
+                      <h3 className="text-lg sm:text-xl font-bold text-red-700 group-hover:text-lotus-700 transition-colors">
                         {t(ev.title)}
                       </h3>
                       <p className="mt-1.5 text-sm leading-relaxed text-slate-600">

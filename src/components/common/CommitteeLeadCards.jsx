@@ -36,8 +36,8 @@ export function CommitteeLeadCards() {
 
           {/* Symmetrical Card Footer Typography */}
           <div className="flex flex-1 flex-col items-center justify-center p-6 text-center bg-white border-t border-lotus-200/70">
-            <div className="h-1 w-10 rounded-full bg-gradient-to-r from-navy-900 to-lotus-500 mb-4" />
-            <h3 className="text-lg font-bold text-navy-900 leading-snug">
+            <div className="h-1 w-10 rounded-full bg-gradient-to-r from-red-700 to-lotus-500 mb-4" />
+            <h3 className="text-lg font-bold text-red-700 leading-snug">
               {t(member.name)}
             </h3>
             <p className="mt-1.5 text-xs sm:text-sm font-bold text-lotus-700 leading-relaxed">

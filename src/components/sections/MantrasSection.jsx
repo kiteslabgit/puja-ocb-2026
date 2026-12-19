@@ -54,9 +54,9 @@ export function MantrasSection() {
   };
 
   return (
-    <section id="mantras" className="relative py-20 sm:py-24 bg-navy-mesh text-white overflow-hidden">
-      <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-lotus-500/15 blur-3xl" />
-      <div className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-navy-600/30 blur-3xl" />
+    <section id="mantras" className="relative py-20 sm:py-24 bg-crimson-mesh text-white overflow-hidden">
+      <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-lotus-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-red-900/45 blur-3xl" />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -80,8 +80,8 @@ export function MantrasSection() {
                 }}
                 className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all ${
                   active
-                    ? 'bg-lotus-500 text-white shadow-[0_8px_24px_rgba(223,86,140,0.45)]'
-                    : 'bg-white/10 text-navy-100 hover:bg-white/18 ring-1 ring-white/15'
+                    ? 'bg-white text-red-700 shadow-lg'
+                    : 'bg-red-900/45 text-red-50 hover:bg-red-900/65 ring-1 ring-white/20'
                 }`}
               >
                 {t(item.tabLabel)}
@@ -94,8 +94,8 @@ export function MantrasSection() {
             onClick={() => setViewAll((v) => !v)}
             className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-semibold transition-all ${
               viewAll
-                ? 'bg-white text-navy-900 shadow-md'
-                : 'bg-white/10 text-lotus-200 hover:bg-white/18 ring-1 ring-lotus-300/35'
+                ? 'bg-white text-red-700 shadow-lg'
+                : 'bg-red-900/45 text-lotus-100 hover:bg-red-900/65 ring-1 ring-lotus-200/40'
             }`}
           >
             {isBn ? 'সকল মন্ত্র একসাথে' : 'View All Mantras'}
@@ -109,14 +109,14 @@ export function MantrasSection() {
             onClick={() => setShowSimpleGuide((v) => !v)}
             className={`cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ring-1 ${
               showSimpleGuide
-                ? 'bg-lotus-500 text-white ring-lotus-400'
-                : 'bg-white/10 text-white/90 ring-white/20 hover:bg-white/20'
+                ? 'bg-white text-red-700 ring-white'
+                : 'bg-red-900/40 text-white/95 ring-white/25 hover:bg-red-900/65'
             }`}
           >
             {isBn ? 'সহজ উচ্চারণ সহায়িকা' : 'Plain Phonetic Guide'}
           </button>
 
-          <div className="inline-flex items-center rounded-full bg-white/12 ring-1 ring-white/20 p-0.5">
+          <div className="inline-flex items-center rounded-full bg-red-900/45 ring-1 ring-white/25 p-0.5">
             <button
               type="button"
               onClick={() => setScaleIdx((i) => Math.max(0, i - 1))}
@@ -146,11 +146,11 @@ export function MantrasSection() {
           {visibleItems.map((mantra) => (
             <article
               key={mantra.id}
-              className="rounded-[2rem] bg-white text-navy-900 shadow-2xl ring-1 ring-white/25 overflow-hidden"
+              className="rounded-[2rem] bg-white text-red-950 shadow-2xl ring-1 ring-white/25 overflow-hidden"
             >
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-navy-900/10 bg-navy-50/70 px-6 py-4">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-red-700/12 bg-red-50/65 px-6 py-4">
                 <div>
-                  <h3 className="text-base font-bold text-navy-900">
+                  <h3 className="text-base font-bold text-red-700">
                     {t(mantra.tabLabel)}
                   </h3>
                   <p className="text-xs font-semibold text-lotus-700 mt-0.5">
@@ -161,7 +161,7 @@ export function MantrasSection() {
                 <button
                   type="button"
                   onClick={() => handleCopy(mantra)}
-                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-navy-900 ring-1 ring-navy-900/15 hover:bg-lotus-500 hover:text-white hover:ring-lotus-500 transition-colors"
+                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-red-700 ring-1 ring-red-700/20 hover:bg-red-700 hover:text-white hover:ring-red-700 transition-colors"
                 >
                   {copiedId === mantra.id ? (
                     <>
@@ -186,7 +186,7 @@ export function MantrasSection() {
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · বাংলা লিপি' : 'Original Sanskrit · Bengali Script'}
                     </p>
                     <div
-                      className={`font-bn font-bold text-navy-950 space-y-2 ${FONT_SCALES[scaleIdx].bnClass}`}
+                      className={`font-bn font-bold text-red-900 space-y-2 ${FONT_SCALES[scaleIdx].bnClass}`}
                     >
                       {mantra.sanskritBengaliLines.map((line, i) => (
                         <p key={i}>{line}</p>
@@ -195,12 +195,12 @@ export function MantrasSection() {
                   </div>
 
                   {/* Original Sanskrit in Standard Roman Diacritics */}
-                  <div className="rounded-2xl bg-navy-50/75 p-6 ring-1 ring-navy-900/10 flex flex-col justify-center text-center">
-                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-navy-700 mb-4">
+                  <div className="rounded-2xl bg-red-50/60 p-6 ring-1 ring-red-700/12 flex flex-col justify-center text-center">
+                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-red-700 mb-4">
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · প্রমিত রোমান লিপি' : 'Original Sanskrit · Diacritical Roman'}
                     </p>
                     <div
-                      className={`font-en font-semibold text-navy-900 space-y-2 ${FONT_SCALES[scaleIdx].enClass}`}
+                      className={`font-en font-semibold text-red-900 space-y-2 ${FONT_SCALES[scaleIdx].enClass}`}
                     >
                       {mantra.sanskritEnglishLines.map((line, i) => (
                         <p key={i}>{line}</p>
@@ -208,7 +208,7 @@ export function MantrasSection() {
                     </div>
 
                     {showSimpleGuide && (
-                      <div className="mt-4 pt-4 border-t border-navy-900/10 font-en italic text-xs sm:text-sm text-slate-600 space-y-1">
+                      <div className="mt-4 pt-4 border-t border-red-700/12 font-en italic text-xs sm:text-sm text-slate-600 space-y-1">
                         {mantra.simplePronunciationLines.map((line, i) => (
                           <p key={i}>{line}</p>
                         ))}
@@ -218,7 +218,7 @@ export function MantrasSection() {
                 </div>
 
                 {/* Devotional Meaning */}
-                <div className="mt-6 rounded-2xl bg-navy-50/60 px-6 py-5 ring-1 ring-navy-900/8">
+                <div className="mt-6 rounded-2xl bg-red-50/50 px-6 py-5 ring-1 ring-red-700/10">
                   <p className="text-xs font-bold uppercase tracking-wider text-lotus-700 mb-2">
                     {isBn ? 'ভাবার্থ' : 'Devotional Meaning'}
                   </p>

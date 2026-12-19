@@ -104,11 +104,11 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
         <div
           className={`inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${
             light
-              ? 'bg-white/10 text-lotus-200 ring-1 ring-white/20'
+              ? 'bg-white/12 text-lotus-100 ring-1 ring-white/25'
               : 'bg-lotus-50 text-lotus-700 ring-1 ring-lotus-200/85'
           }`}
         >
-          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#EC7CA9' : '#DF568C'} />
+          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FAD3E3' : '#DF568C'} />
           <span>{eyebrow}</span>
         </div>
       )}
@@ -116,21 +116,21 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       <h2
         className={`text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
           isBn ? 'leading-[1.28]' : 'leading-[1.18]'
-        } ${light ? 'text-white' : 'text-navy-900'}`}
+        } ${light ? 'text-white' : 'text-red-700'}`}
       >
         {title}
       </h2>
 
       <div className={`mt-5 flex items-center gap-3.5 ${isLeft ? 'justify-start' : 'justify-center'}`}>
-        <span className="h-[1.5px] w-14 rounded-full bg-gradient-to-r from-transparent to-lotus-500" />
-        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#EC7CA9' : '#DF568C'} />
-        <span className="h-[1.5px] w-14 rounded-full bg-gradient-to-l from-transparent to-lotus-500" />
+        <span className="h-[1.5px] w-14 rounded-full bg-gradient-to-r from-transparent to-lotus-400" />
+        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#FAD3E3' : '#DF568C'} />
+        <span className="h-[1.5px] w-14 rounded-full bg-gradient-to-l from-transparent to-lotus-400" />
       </div>
 
       {subtitle && (
         <p
           className={`mt-4 text-base sm:text-lg leading-relaxed ${
-            light ? 'text-navy-100/85' : 'text-slate-600'
+            light ? 'text-red-50/90' : 'text-slate-600'
           }`}
         >
           {subtitle}

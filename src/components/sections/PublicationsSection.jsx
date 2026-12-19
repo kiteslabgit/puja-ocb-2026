@@ -54,7 +54,7 @@ export function PublicationsSection() {
   };
 
   return (
-    <section id="publications" className="relative py-20 sm:py-24 bg-white">
+    <section id="publications" className="relative py-20 sm:py-24 bg-red-50/45">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow={t(PUBLICATIONS_META.eyebrow)}
@@ -63,7 +63,7 @@ export function PublicationsSection() {
         />
 
         {/* Browse Controls: Category Tabs + Search Input */}
-        <div className="mt-12 flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-2xl bg-navy-50/80 p-3 sm:p-4 ring-1 ring-navy-900/10">
+        <div className="mt-12 flex flex-col md:flex-row md:items-center justify-between gap-4 rounded-2xl bg-red-50/70 p-3 sm:p-4 ring-1 ring-red-700/12">
           <div className="flex flex-wrap gap-1.5">
             {PUBLICATIONS_META.categories.map((cat) => {
               const active = category === cat.id;
@@ -74,8 +74,8 @@ export function PublicationsSection() {
                   onClick={() => setCategory(cat.id)}
                   className={`cursor-pointer rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold transition-all ${
                     active
-                      ? 'bg-navy-900 text-white shadow-sm'
-                      : 'bg-white text-navy-800 hover:bg-lotus-50 hover:text-lotus-700'
+                      ? 'bg-red-700 text-white shadow-sm'
+                      : 'bg-white text-red-800 hover:bg-lotus-50 hover:text-lotus-700'
                   }`}
                 >
                   {t(cat.label)}
@@ -92,15 +92,15 @@ export function PublicationsSection() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t(PUBLICATIONS_META.searchPlaceholder)}
               aria-label={t(PUBLICATIONS_META.searchPlaceholder)}
-              className="w-full rounded-xl bg-white py-2.5 pl-10 pr-4 text-sm text-navy-900 placeholder:text-slate-400 ring-1 ring-navy-900/12 focus:outline-none focus:ring-2 focus:ring-lotus-500"
+              className="w-full rounded-xl bg-white py-2.5 pl-10 pr-4 text-sm text-red-950 placeholder:text-slate-400 ring-1 ring-red-700/15 focus:outline-none focus:ring-2 focus:ring-red-700"
             />
           </div>
         </div>
 
         {/* Publications Grid */}
         {filtered.length === 0 ? (
-          <div className="mt-10 rounded-3xl bg-navy-50/50 p-12 text-center ring-1 ring-navy-900/8">
-            <p className="text-base font-semibold text-navy-900">
+          <div className="mt-10 rounded-3xl bg-red-50/50 p-12 text-center ring-1 ring-red-700/10">
+            <p className="text-base font-semibold text-red-700">
               {isBn
                 ? 'আপনার অনুসন্ধানের সাথে কোনো স্মরণিকা মেলেনি।'
                 : 'No souvenir editions matched your search.'}
@@ -111,7 +111,7 @@ export function PublicationsSection() {
                 setCategory('all');
                 setQuery('');
               }}
-              className="mt-4 cursor-pointer rounded-full bg-navy-900 px-5 py-2 text-xs font-bold text-white hover:bg-lotus-600 transition-colors"
+              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-lotus-600 transition-colors"
             >
               {isBn ? 'সকল প্রকাশনা দেখুন' : 'Reset Filters'}
             </button>
@@ -121,18 +121,18 @@ export function PublicationsSection() {
             {filtered.map((pub) => (
               <article
                 key={pub.id}
-                className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-navy-900/10 hover:shadow-xl hover:ring-lotus-300 transition-all"
+                className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-red-700/12 hover:shadow-xl hover:ring-lotus-300 transition-all"
               >
                 {/* Clean Editorial Book Cover */}
                 <div
                   className={`relative h-56 bg-gradient-to-br ${pub.coverPalette.bg} p-6 text-white flex flex-col justify-between overflow-hidden`}
                 >
                   <div className="pointer-events-none absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/35 via-white/15 to-transparent" />
-                  <div className="pointer-events-none absolute -right-10 -bottom-10 h-40 w-40 rounded-full bg-lotus-500/20 blur-2xl" />
+                  <div className="pointer-events-none absolute -right-10 -bottom-10 h-40 w-40 rounded-full bg-lotus-400/20 blur-2xl" />
 
                   <div className="relative flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider">
-                    <span className="text-lotus-200">{t(pub.issueTag)}</span>
-                    <span className="text-white/85">{t(pub.coverSeal)}</span>
+                    <span className="text-lotus-100">{t(pub.issueTag)}</span>
+                    <span className="text-white/90">{t(pub.coverSeal)}</span>
                   </div>
 
                   <div className="relative my-auto py-2">
@@ -143,12 +143,12 @@ export function PublicationsSection() {
                     >
                       {t(pub.title)}
                     </h3>
-                    <p className="mt-1.5 text-xs font-medium text-navy-100/85 line-clamp-2">
+                    <p className="mt-1.5 text-xs font-medium text-red-50/90 line-clamp-2">
                       {t(pub.subtitle)}
                     </p>
                   </div>
 
-                  <div className="relative flex items-center justify-between text-[11px] font-semibold text-white/75 border-t border-white/15 pt-2.5">
+                  <div className="relative flex items-center justify-between text-[11px] font-semibold text-white/80 border-t border-white/15 pt-2.5">
                     <span>{t(pub.yearLabel)}</span>
                     <span>{t(pub.pagesLabel)}</span>
                   </div>
@@ -161,11 +161,11 @@ export function PublicationsSection() {
                     {t(pub.synopsis)}
                   </p>
 
-                  <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-navy-900/8">
+                  <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-red-700/10">
                     <button
                       type="button"
                       onClick={() => openReader(pub)}
-                      className="cursor-pointer inline-flex items-center justify-center rounded-xl bg-navy-900 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-lotus-600 transition-colors"
+                      className="cursor-pointer inline-flex items-center justify-center rounded-xl bg-red-700 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-lotus-600 transition-colors"
                     >
                       {isBn ? 'অনলাইনে পড়ুন' : 'Read Online'}
                     </button>
@@ -191,7 +191,7 @@ export function PublicationsSection() {
           role="dialog"
           aria-modal="true"
           aria-label={t(readingPub.title)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-navy-950/88 backdrop-blur-md p-3 sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-red-950/88 backdrop-blur-md p-3 sm:p-6"
           onClick={() => setReadingPub(null)}
         >
           <div
@@ -199,12 +199,12 @@ export function PublicationsSection() {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Reader Header */}
-            <div className="flex items-center justify-between gap-4 bg-navy-900 px-6 py-4 text-white">
+            <div className="flex items-center justify-between gap-4 bg-red-700 px-6 py-4 text-white">
               <div className="min-w-0">
                 <h3 className="text-base sm:text-lg font-bold truncate">
                   {t(readingPub.title)}
                 </h3>
-                <p className="text-xs text-lotus-200 truncate">
+                <p className="text-xs text-lotus-100 truncate">
                   {t(readingPub.subtitle)} · {t(readingPub.yearLabel)}
                 </p>
               </div>
@@ -213,7 +213,7 @@ export function PublicationsSection() {
                 <a
                   href={readingPub.pdfUrl}
                   download
-                  className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-lotus-500 px-4 py-1.5 text-xs font-bold text-white hover:bg-lotus-400 transition-colors"
+                  className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-lotus-50 transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>{isBn ? 'পিডিএফ ডাউনলোড' : 'Download PDF'}</span>
@@ -222,7 +222,7 @@ export function PublicationsSection() {
                   type="button"
                   onClick={() => setReadingPub(null)}
                   aria-label={isBn ? 'বন্ধ করুন' : 'Close souvenir reader'}
-                  className="cursor-pointer inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white hover:bg-lotus-500 transition-colors"
+                  className="cursor-pointer inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white hover:text-red-700 transition-colors"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -230,7 +230,7 @@ export function PublicationsSection() {
             </div>
 
             {/* Chapter Navigation Strip */}
-            <div className="flex items-center gap-2 overflow-x-auto border-b border-navy-900/10 bg-navy-50/75 px-6 py-2.5">
+            <div className="flex items-center gap-2 overflow-x-auto border-b border-red-700/12 bg-red-50/70 px-6 py-2.5">
               {readingPub.readerPages.map((pg, idx) => (
                 <button
                   key={idx}
@@ -238,8 +238,8 @@ export function PublicationsSection() {
                   onClick={() => setPageIdx(idx)}
                   className={`cursor-pointer shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                     pageIdx === idx
-                      ? 'bg-navy-900 text-white'
-                      : 'bg-white text-navy-800 ring-1 ring-navy-900/10 hover:bg-lotus-50'
+                      ? 'bg-red-700 text-white'
+                      : 'bg-white text-red-800 ring-1 ring-red-700/12 hover:bg-lotus-50'
                   }`}
                 >
                   {formatDigits(idx + 1, lang)}. {t(pg.heading)}
@@ -260,10 +260,10 @@ export function PublicationsSection() {
                         : `Section ${pageIdx + 1}`}{' '}
                       · {t(pg.author)}
                     </p>
-                    <h4 className="mt-3 text-2xl sm:text-3xl font-bold text-navy-900 leading-snug">
+                    <h4 className="mt-3 text-2xl sm:text-3xl font-bold text-red-700 leading-snug">
                       {t(pg.heading)}
                     </h4>
-                    <div className="mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-navy-900 to-lotus-500" />
+                    <div className="mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-red-700 to-lotus-500" />
                     <div className="mt-6 space-y-5 text-base sm:text-lg leading-[1.85] text-slate-700">
                       {bodyLines.map((paragraph, i) => (
                         <p key={i}>{paragraph}</p>
@@ -275,12 +275,12 @@ export function PublicationsSection() {
             </div>
 
             {/* Reader Footer Pagination */}
-            <div className="flex items-center justify-between border-t border-navy-900/10 bg-white px-6 py-3.5">
+            <div className="flex items-center justify-between border-t border-red-700/12 bg-white px-6 py-3.5">
               <button
                 type="button"
                 disabled={pageIdx === 0}
                 onClick={() => setPageIdx((i) => Math.max(0, i - 1))}
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-xl bg-navy-50 px-4 py-2 text-xs sm:text-sm font-bold text-navy-900 hover:bg-lotus-50 disabled:opacity-40"
+                className="cursor-pointer inline-flex items-center gap-1.5 rounded-xl bg-red-50 px-4 py-2 text-xs sm:text-sm font-bold text-red-700 hover:bg-lotus-50 disabled:opacity-40"
               >
                 <ChevronLeft className="w-4 h-4" />
                 <span>{isBn ? 'পূর্ববর্তী' : 'Previous'}</span>
@@ -297,7 +297,7 @@ export function PublicationsSection() {
                 onClick={() =>
                   setPageIdx((i) => Math.min(readingPub.readerPages.length - 1, i + 1))
                 }
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-xl bg-navy-900 px-4 py-2 text-xs sm:text-sm font-bold text-white hover:bg-lotus-600 disabled:opacity-40"
+                className="cursor-pointer inline-flex items-center gap-1.5 rounded-xl bg-red-700 px-4 py-2 text-xs sm:text-sm font-bold text-white hover:bg-lotus-600 disabled:opacity-40"
               >
                 <span>{isBn ? 'পরবর্তী' : 'Next'}</span>
                 <ChevronRight className="w-4 h-4" />
