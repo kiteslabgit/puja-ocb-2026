@@ -8,7 +8,6 @@ const PRIMARY_DESKTOP_IDS = new Set([
   'invitation',
   'schedule',
   'livestream',
-  'mantras',
   'heritage-timeline',
   'publications',
 ]);
@@ -67,13 +66,13 @@ export function Navbar({ currentPage, onNavigate }) {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between gap-4 xl:gap-6">
+        <div className="flex h-[5.25rem] items-center justify-between gap-4 xl:gap-6">
           {/* Left Zone: Brand Crest & Identity */}
           <div className="flex items-center justify-start shrink-0">
             <a
               href="/"
               onClick={(e) => handleLinkClick(e, { id: 'top', type: 'section' })}
-              className="flex items-center gap-3 group shrink-0 focus:outline-none"
+              className="flex items-center gap-3.5 group shrink-0 focus:outline-none"
               aria-label={t(SITE_META.brandTitle)}
             >
               <BrandCrest
@@ -83,15 +82,15 @@ export function Navbar({ currentPage, onNavigate }) {
               />
               <div className={isBn ? 'leading-snug' : 'leading-tight'}>
                 <div
-                  className={`text-sm sm:text-base font-bold tracking-tight whitespace-nowrap transition-colors ${
+                  className={`text-base sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
                     scrolled ? 'text-red-700' : 'text-white'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
-                  className={`text-[11px] sm:text-xs font-medium whitespace-nowrap transition-colors ${
-                    scrolled ? 'text-slate-600' : 'text-red-50/90'
+                  className={`text-sm sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
+                    scrolled ? 'text-slate-700' : 'text-red-50'
                   }`}
                 >
                   {t(SITE_META.brandSub)}
@@ -102,7 +101,7 @@ export function Navbar({ currentPage, onNavigate }) {
 
           {/* Center Zone: Symmetrically Centered Desktop Navigation */}
           <nav
-            className="hidden xl:flex items-center justify-center gap-1"
+            className="hidden xl:flex items-center justify-center gap-1.5"
             aria-label="Primary Navigation"
           >
             {primaryDesktopItems.map((item) => {
@@ -112,7 +111,7 @@ export function Navbar({ currentPage, onNavigate }) {
                   key={item.id}
                   href={item.type === 'page' ? `/${item.id}` : `#${item.id}`}
                   onClick={(e) => handleLinkClick(e, item)}
-                  className={`whitespace-nowrap px-3 2xl:px-3.5 py-2 text-[13px] font-semibold rounded-full transition-colors ${
+                  className={`whitespace-nowrap px-3 2xl:px-3.5 py-2 text-sm font-semibold rounded-full transition-colors ${
                     isActivePage
                       ? scrolled
                         ? 'text-red-700 bg-red-50 ring-1 ring-red-700/20'
@@ -134,7 +133,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 onClick={() => setMoreOpen((v) => !v)}
                 aria-expanded={moreOpen}
                 aria-haspopup="menu"
-                className={`cursor-pointer whitespace-nowrap inline-flex items-center gap-1 px-3 2xl:px-3.5 py-2 text-[13px] font-semibold rounded-full transition-colors ${
+                className={`cursor-pointer whitespace-nowrap inline-flex items-center gap-1 px-3 2xl:px-3.5 py-2 text-sm font-semibold rounded-full transition-colors ${
                   scrolled
                     ? 'text-slate-700 hover:text-red-700 hover:bg-red-50'
                     : 'text-white/90 hover:text-white hover:bg-white/12'

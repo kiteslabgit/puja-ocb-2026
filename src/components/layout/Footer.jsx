@@ -55,13 +55,13 @@ export function Footer({ onNavigate }) {
               <BrandCrest alt={t(SITE_META.brandSub)} surface="dark" size="lg" />
               <div>
                 <h2
-                  className={`text-lg font-bold text-white ${
+                  className={`text-xl font-bold text-white ${
                     isBn ? 'leading-[1.32]' : 'leading-tight'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </h2>
-                <p className="text-xs font-semibold text-red-50/90 mt-0.5">
+                <p className="text-sm sm:text-base font-semibold text-red-50 mt-0.5">
                   {t(SITE_META.brandSub)}
                 </p>
               </div>
@@ -77,7 +77,7 @@ export function Footer({ onNavigate }) {
               </p>
               <address className="not-italic text-sm text-white/90 space-y-0.5">
                 {addressLines.map((line, i) => (
-                  <p key={i} className={i === 0 ? 'font-bold text-white' : ''}>
+                  <p key={i} className={i === 0 ? 'text-base font-bold text-white' : ''}>
                     {line}
                   </p>
                 ))}
@@ -119,13 +119,13 @@ export function Footer({ onNavigate }) {
               <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-red-50/85 mb-4">
                 {t(FOOTER_CONTENT.quickLinksTitle)}
               </h3>
-              <ul className="grid grid-cols-2 lg:grid-cols-1 gap-2 text-sm">
-                {SITE_META.navItems.slice(0, 9).map((item) => (
+              <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm font-medium">
+                {SITE_META.navItems.map((item) => (
                   <li key={item.id}>
                     <a
                       href={item.type === 'page' ? `/${item.id}` : `#${item.id}`}
                       onClick={(e) => handleNavClick(e, item)}
-                      className="text-white/85 hover:text-white transition-colors"
+                      className="text-white/90 hover:text-white transition-colors"
                     >
                       {t(item.label)}
                     </a>

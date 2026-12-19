@@ -1,4 +1,4 @@
-import { Calendar, ChevronDown, MapPin, PlayCircle, Sparkles } from 'lucide-react';
+import { ChevronDown, PlayCircle, Sparkles } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { HERO_CONTENT, RESOURCES } from '../../data/siteContent';
 import { LotusIcon } from '../common/LotusMotif';
@@ -50,7 +50,7 @@ export function HeroSection() {
               </span>
             </div>
 
-            <p className="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-red-50/90 mb-3">
+            <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.18em] text-red-50/90 mb-3">
               {t(HERO_CONTENT.eyebrow)}
             </p>
 
@@ -74,21 +74,6 @@ export function HeroSection() {
             <p className="mt-6 max-w-2xl text-base sm:text-lg text-white/90 leading-relaxed">
               {t(HERO_CONTENT.subheadline)}
             </p>
-
-            {/* Date & Venue Badges with Icons */}
-            <div className="mt-7 flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 rounded-xl bg-white/12 px-4 py-2.5 text-sm font-semibold text-white ring-1 ring-white/25 backdrop-blur-sm">
-                <Calendar className="w-4 h-4 text-red-50 shrink-0" />
-                <span>{t(HERO_CONTENT.dateLabel)}</span>
-              </div>
-              <a
-                href="#footer-map"
-                className="inline-flex items-center gap-2 rounded-xl bg-red-950/45 px-4 py-2.5 text-sm font-medium text-white/95 ring-1 ring-white/20 hover:bg-red-950/65 transition-colors backdrop-blur-sm"
-              >
-                <MapPin className="w-4 h-4 text-red-50 shrink-0" />
-                <span>{t(HERO_CONTENT.venueLabel)}</span>
-              </a>
-            </div>
 
             {/* Dual Icon CTAs */}
             <div className="mt-8 flex flex-wrap items-center gap-4">
