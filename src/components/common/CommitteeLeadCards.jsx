@@ -2,7 +2,7 @@ import { useLanguage } from '../../context/LanguageContext';
 import { COMMITTEE_CONTENT } from '../../data/siteContent';
 
 /**
- * Shared 3-card leadership portrait grid featuring a clean, warm light amber
+ * Shared 3-card leadership portrait grid featuring a clean, light crimson-tinted
  * studio background with zero distracting motifs behind the portraits.
  */
 export function CommitteeLeadCards() {
@@ -15,14 +15,14 @@ export function CommitteeLeadCards() {
           key={member.id}
           className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 hover:ring-red-700/30 hover:shadow-lg transition-all duration-300"
         >
-          {/* Clean Light Warm Ivory Studio Portrait Stage */}
-          <div className="relative aspect-square w-full overflow-hidden bg-amber-50">
+          {/* Clean Light Studio Portrait Stage */}
+          <div className="relative aspect-square w-full overflow-hidden bg-red-50">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0"
               style={{
                 background:
-                  'radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 251, 235, 0.45) 60%, rgba(180, 83, 9, 0.08) 100%)',
+                  'radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.88) 0%, rgba(254, 242, 242, 0.55) 60%, rgba(185, 28, 28, 0.06) 100%)',
               }}
             />
 
@@ -40,7 +40,7 @@ export function CommitteeLeadCards() {
             <h3 className="text-lg font-bold text-slate-900 leading-snug">
               {t(member.name)}
             </h3>
-            <p className="mt-1.5 text-xs sm:text-sm font-semibold text-amber-700 leading-relaxed">
+            <p className="mt-1.5 text-xs sm:text-sm font-semibold text-red-700 leading-relaxed">
               {t(member.role)}
             </p>
             <p className="mt-1 text-xs text-slate-500">

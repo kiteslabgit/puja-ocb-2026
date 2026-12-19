@@ -54,7 +54,7 @@ export function InTheMediaSection() {
                     </div>
                   </div>
 
-                  <span className="shrink-0 text-xs font-semibold text-amber-700 text-right">
+                  <span className="shrink-0 text-xs font-semibold text-red-700 text-right">
                     {t(article.category)}
                   </span>
                 </div>
@@ -105,7 +105,7 @@ export function InTheMediaSection() {
                     className="max-h-full max-w-[110px] object-contain"
                   />
                 </div>
-                <span className="text-xs font-bold text-amber-300 truncate">
+                <span className="text-xs font-bold text-red-100 truncate">
                   {t(selectedArticle.outlet)}
                 </span>
               </div>
@@ -119,7 +119,7 @@ export function InTheMediaSection() {
               </button>
             </div>
             <div className="p-6 sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                 {t(selectedArticle.date)} · {t(selectedArticle.category)}
               </p>
               <h3 className="mt-3 text-xl sm:text-2xl font-bold text-slate-900 leading-snug">

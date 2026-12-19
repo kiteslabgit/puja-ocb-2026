@@ -18,11 +18,11 @@ export function InvitationSection() {
 
         {/* Formal Ceremonial Invitation Card */}
         <div className="mt-12 relative rounded-[2rem] bg-white p-2 sm:p-3 shadow-[0_24px_70px_rgba(15,23,42,0.07)] ring-1 ring-slate-200">
-          <div className="relative rounded-[1.5rem] border border-amber-700/20 bg-gradient-to-b from-amber-50/70 via-white to-white px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
-            <span className="pointer-events-none absolute top-4 left-4 h-7 w-7 border-t-2 border-l-2 border-amber-700/40 rounded-tl-lg" />
-            <span className="pointer-events-none absolute top-4 right-4 h-7 w-7 border-t-2 border-r-2 border-amber-700/40 rounded-tr-lg" />
-            <span className="pointer-events-none absolute bottom-4 left-4 h-7 w-7 border-b-2 border-l-2 border-amber-700/40 rounded-bl-lg" />
-            <span className="pointer-events-none absolute bottom-4 right-4 h-7 w-7 border-b-2 border-r-2 border-amber-700/40 rounded-br-lg" />
+          <div className="relative rounded-[1.5rem] border border-red-700/20 bg-gradient-to-b from-red-50/75 via-white to-white px-6 py-10 sm:px-12 sm:py-14 lg:px-16">
+            <span className="pointer-events-none absolute top-4 left-4 h-7 w-7 border-t-2 border-l-2 border-red-700/35 rounded-tl-lg" />
+            <span className="pointer-events-none absolute top-4 right-4 h-7 w-7 border-t-2 border-r-2 border-red-700/35 rounded-tr-lg" />
+            <span className="pointer-events-none absolute bottom-4 left-4 h-7 w-7 border-b-2 border-l-2 border-red-700/35 rounded-bl-lg" />
+            <span className="pointer-events-none absolute bottom-4 right-4 h-7 w-7 border-b-2 border-r-2 border-red-700/35 rounded-br-lg" />
 
             {/* Top Emblem (Borderless) + Strictly Localized Invocation */}
             <div className="flex flex-col items-center text-center">
@@ -31,11 +31,11 @@ export function InvitationSection() {
                 alt={isBn ? 'অফিসার্স ক্লাব ঢাকা প্রতীক' : 'Officers Club Dhaka Emblem'}
                 className="h-16 sm:h-20 w-auto object-contain mb-5"
               />
-              <p className="text-lg sm:text-xl font-bold text-amber-700 tracking-wide">
+              <p className="text-lg sm:text-xl font-bold text-red-700 tracking-wide">
                 {t(INVITATION_CONTENT.invocation)}
               </p>
               <div className="mt-4 lotus-divider">
-                <LotusIcon className="w-10 h-7 shrink-0" color="#B45309" />
+                <LotusIcon className="w-10 h-7 shrink-0" color="#B91C1C" />
               </div>
             </div>
 
@@ -64,7 +64,7 @@ export function InvitationSection() {
 
             {/* Organizers */}
             <div>
-              <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-amber-700 mb-7">
+              <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-red-700 mb-7">
                 {t(INVITATION_CONTENT.hostsHeading)}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

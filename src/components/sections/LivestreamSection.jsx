@@ -80,7 +80,7 @@ export function LivestreamSection() {
                 <h3 className="mt-5 text-xl sm:text-2xl font-bold text-white">
                   {t(current.name)}
                 </h3>
-                <p className="mt-1 text-xs sm:text-sm font-semibold text-amber-300">
+                <p className="mt-1 text-xs sm:text-sm font-semibold text-red-100">
                   {t(current.handle)}
                 </p>
               </div>
@@ -106,7 +106,7 @@ export function LivestreamSection() {
           {/* Right Column: Live Schedule + Direct Platform Links (5 cols) */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-5">
             <div className="rounded-3xl bg-white p-6 sm:p-7 ring-1 ring-slate-200 shadow-xs">
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-700 mb-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-700 mb-4">
                 {isBn ? 'লাইভ সম্প্রচার সূচি · ২৩ জানুয়ারি' : 'Live Broadcast Schedule · 23 January'}
               </p>
 
@@ -117,8 +117,8 @@ export function LivestreamSection() {
                     className="rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/80"
                   >
                     <div className="flex items-center justify-between gap-2 text-xs font-bold">
-                      <span className="text-amber-700">{t(slot.time)}</span>
-                      <span className="text-red-700">{t(slot.platform)}</span>
+                      <span className="text-red-700">{t(slot.time)}</span>
+                      <span className="text-slate-600">{t(slot.platform)}</span>
                     </div>
                     <h4 className="mt-1.5 text-sm sm:text-base font-bold text-slate-900">
                       {t(slot.title)}

@@ -36,9 +36,18 @@
   }
 }
 
-/* Preserve continuous Bengali matra (মাত্রা) and conjunct shaping across all tracked labels & headings */
+/* Preserve continuous Bengali matra (মাত্রা) and conjunct shaping across tracked labels */
 html[lang="bn"] [class*="tracking-"] {
   letter-spacing: 0 !important;
+}
+
+/* Explicit deliberate letter spacing for the Hero presenter eyebrow in both English and Bengali */
+.hero-eyebrow-tracking {
+  letter-spacing: 0.18em;
+}
+
+html[lang="bn"] .hero-eyebrow-tracking {
+  letter-spacing: 0.1em !important;
 }
 
 /* Explicit typography helpers for mixed-script & diacritical Sanskrit rendering */
@@ -58,8 +67,8 @@ html[lang="bn"] .font-en {
 
 /* Subtle ceremonial lotus-petal geometric pattern */
 .bg-lotus-lattice {
-  background-image: radial-gradient(rgba(180, 83, 9, 0.11) 1px, transparent 1px),
-    radial-gradient(rgba(185, 28, 28, 0.05) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(185, 28, 28, 0.10) 1px, transparent 1px),
+    radial-gradient(rgba(153, 27, 27, 0.05) 1px, transparent 1px);
   background-size: 28px 28px;
   background-position: 0 0, 14px 14px;
 }
@@ -85,7 +94,7 @@ html[lang="bn"] .font-en {
   content: "";
   height: 1px;
   width: 3.5rem;
-  background: linear-gradient(90deg, transparent, rgba(180, 83, 9, 0.45), transparent);
+  background: linear-gradient(90deg, transparent, rgba(185, 28, 28, 0.45), transparent);
 }
 
 /* Refined custom scrollbar */
@@ -142,6 +151,6 @@ html[lang="bn"] .font-en {
   position: absolute;
   inset: 0;
   border-radius: 9999px;
-  background-color: #d97706;
+  background-color: #b91c1c;
   animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
 }

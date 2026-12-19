@@ -150,7 +150,7 @@ export function MantrasSection() {
                   <h3 className="text-base font-bold text-slate-900">
                     {t(mantra.tabLabel)}
                   </h3>
-                  <p className="text-xs font-semibold text-amber-700 mt-0.5">
+                  <p className="text-xs font-semibold text-red-700 mt-0.5">
                     {t(mantra.subtitle)}
                   </p>
                 </div>
@@ -178,8 +178,8 @@ export function MantrasSection() {
               <div className="p-6 sm:p-9 bg-white">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   {/* Original Sanskrit in Bengali Script */}
-                  <div className="rounded-2xl bg-amber-50 p-6 ring-1 ring-amber-700/20 flex flex-col justify-center text-center">
-                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-amber-700 mb-4">
+                  <div className="rounded-2xl bg-red-50 p-6 ring-1 ring-red-700/15 flex flex-col justify-center text-center">
+                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-red-700 mb-4">
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · বাংলা লিপি' : 'Original Sanskrit · Bengali Script'}
                     </p>
                     <div
@@ -216,7 +216,7 @@ export function MantrasSection() {
 
                 {/* Devotional Meaning */}
                 <div className="mt-6 rounded-2xl bg-slate-50 px-6 py-5 ring-1 ring-slate-200">
-                  <p className="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">
+                  <p className="text-xs font-bold uppercase tracking-wider text-red-700 mb-2">
                     {isBn ? 'ভাবার্থ' : 'Devotional Meaning'}
                   </p>
                   <p className="text-sm sm:text-[15px] leading-relaxed text-slate-700">

@@ -17,7 +17,7 @@ export function DiscussionSection() {
         {/* Tier 1: Chief Guest & Presided By (Consistent Background & Foreground) */}
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="relative overflow-hidden rounded-3xl bg-crimson-mesh p-7 sm:p-8 text-white shadow-lg ring-1 ring-red-800">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-100">
               {t(DISCUSSION_CONTENT.chiefGuest.roleLabel)}
             </p>
             <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-white">
@@ -29,7 +29,7 @@ export function DiscussionSection() {
           </div>
 
           <div className="relative overflow-hidden rounded-3xl bg-crimson-mesh p-7 sm:p-8 text-white shadow-lg ring-1 ring-red-800">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-100">
               {t(DISCUSSION_CONTENT.chairperson.roleLabel)}
             </p>
             <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-white">
@@ -110,7 +110,7 @@ export function DiscussionSection() {
                 key={idx}
                 className="rounded-2xl border-l-4 border-red-700 bg-white p-5 sm:p-6 shadow-xs ring-1 ring-slate-200"
               >
-                <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+                <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                   {t(speaker.role)}
                 </p>
                 <h4 className="mt-2 text-base sm:text-lg font-bold text-slate-900">

@@ -62,7 +62,7 @@ export function Navbar({ currentPage, onNavigate }) {
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
           ? 'bg-white/95 backdrop-blur-md shadow-[0_8px_30px_rgba(15,23,42,0.06)] border-b border-slate-200'
-          : 'bg-gradient-to-r from-red-800/95 via-red-700/95 to-red-800/95 backdrop-blur-md border-b border-white/15'
+          : 'bg-transparent border-b border-transparent'
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

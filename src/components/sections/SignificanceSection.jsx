@@ -9,7 +9,7 @@ export function SignificanceSection() {
   const paragraphs = SIGNIFICANCE_CONTENT.storyParagraphs[lang];
 
   return (
-    <section id="significance" className="relative py-20 sm:py-24 bg-gradient-to-b from-amber-50 via-white to-amber-50 overflow-hidden">
+    <section id="significance" className="relative py-20 sm:py-24 bg-gradient-to-b from-red-50 via-white to-red-50 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Editorial Visual Story Image (5 cols) */}
@@ -28,7 +28,7 @@ export function SignificanceSection() {
                 />
               </div>
               <div className="px-4 py-4">
-                <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+                <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                   {isBn ? 'মাঘ শুক্লাপঞ্চমী' : 'Magh Shukla Panchami'}
                 </p>
                 <p className="text-sm font-semibold text-slate-900 mt-0.5">
@@ -67,7 +67,7 @@ export function SignificanceSection() {
               key={sym.key}
               className="rounded-2xl bg-white p-6 shadow-xs ring-1 ring-slate-200 border-t-2 border-red-700 hover:shadow-md transition-all"
             >
-              <p className="text-xs font-bold tracking-[0.2em] text-amber-700">
+              <p className="text-xs font-bold tracking-[0.2em] text-red-700">
                 {formatDigits(String(idx + 1).padStart(2, '0'), lang)}
               </p>
               <h3 className="mt-3 text-lg font-bold text-slate-900">

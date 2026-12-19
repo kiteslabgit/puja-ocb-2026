@@ -12,7 +12,7 @@ export function HeroSection() {
       id="top"
       className="relative min-h-screen min-h-[100svh] flex flex-col justify-between overflow-hidden bg-gradient-to-br from-red-800 via-red-700 to-red-950 pt-24 pb-8"
     >
-      {/* Background Photographic Canvas + Layered Crimson Editorial Gradient */}
+      {/* Background Photographic Canvas + Seamless Navbar-to-Hero Crimson Gradient */}
       <div className="absolute inset-0">
         <ResilientImage
           src={RESOURCES.heroArtFallback}
@@ -25,14 +25,14 @@ export function HeroSection() {
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(125deg, rgba(69, 10, 10, 0.90) 0%, rgba(185, 28, 28, 0.82) 48%, rgba(153, 27, 27, 0.92) 100%)',
+              'linear-gradient(180deg, rgba(127, 29, 29, 0.72) 0%, rgba(153, 27, 27, 0.25) 18%, rgba(153, 27, 27, 0) 36%), linear-gradient(125deg, rgba(127, 29, 29, 0.90) 0%, rgba(185, 28, 28, 0.78) 48%, rgba(69, 10, 10, 0.88) 100%)',
           }}
         />
         <div
           className="pointer-events-none absolute inset-0"
           style={{
             background:
-              'radial-gradient(circle at 82% 22%, rgba(255, 255, 255, 0.14) 0%, transparent 46%), radial-gradient(circle at 14% 84%, rgba(69, 10, 10, 0.45) 0%, transparent 52%)',
+              'radial-gradient(circle at 82% 24%, rgba(255, 255, 255, 0.13) 0%, transparent 46%), radial-gradient(circle at 14% 84%, rgba(69, 10, 10, 0.42) 0%, transparent 52%)',
           }}
         />
       </div>
@@ -40,7 +40,7 @@ export function HeroSection() {
       {/* Main Content Split: Centered Vertically for Full-Height Scaling on Larger Monitors */}
       <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
-          {/* Left 7 Columns — Sacred Invocation Badge, Headlines, Badges & Icon CTAs */}
+          {/* Left 7 Columns — Sacred Invocation Badge, Headlines & Icon CTAs */}
           <div className="lg:col-span-7 text-left">
             {/* Sacred Invocation Badge with Larger White Lotus */}
             <div className="inline-flex items-center gap-2.5 rounded-full bg-white/12 px-4 py-2 backdrop-blur-md ring-1 ring-white/25 mb-6">
@@ -50,7 +50,7 @@ export function HeroSection() {
               </span>
             </div>
 
-            <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.18em] text-red-50/90 mb-3">
+            <p className="hero-eyebrow-tracking text-sm sm:text-base font-semibold uppercase text-red-50/95 mb-4">
               {t(HERO_CONTENT.eyebrow)}
             </p>
 
@@ -60,15 +60,6 @@ export function HeroSection() {
               }`}
             >
               {t(HERO_CONTENT.headline)}
-              <span
-                className={`block ${
-                  isBn ? 'mt-3' : 'mt-2'
-                } text-2xl sm:text-3xl lg:text-[2.1rem] font-medium text-red-50`}
-              >
-                {isBn
-                  ? 'বাণী অর্চনা ১৪৩২ — অফিসার্স ক্লাব ঢাকা'
-                  : 'Bani Archana 1432 · Officers Club Dhaka'}
-              </span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base sm:text-lg text-white/90 leading-relaxed">

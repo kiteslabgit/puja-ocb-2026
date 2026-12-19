@@ -214,7 +214,7 @@ export function VideoGallerySection() {
                   {/* Consistent Card Body */}
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex items-center justify-between gap-2 text-[11px] font-bold">
-                      <span className="uppercase tracking-wider text-amber-700 truncate">
+                      <span className="uppercase tracking-wider text-red-700 truncate">
                         {getCategoryLabel(video.category)}
                       </span>
                       <span className="shrink-0 font-semibold text-slate-500">
@@ -302,7 +302,7 @@ export function VideoGallerySection() {
           >
             {/* Modal Header */}
             <div className="flex items-center justify-between gap-3 border-b border-white/15 px-5 py-3.5 text-white">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-amber-300 min-w-0">
+              <div className="flex items-center gap-2.5 text-xs font-semibold text-red-100 min-w-0">
                 <span className="shrink-0 tabular-nums">
                   {formatDigits(activeIdx + 1, lang)} / {formatDigits(filteredVideos.length, lang)}
                 </span>

@@ -25,7 +25,7 @@ export function HeritageTimelinePage({ onNavigate }) {
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(125deg, rgba(69, 10, 10, 0.92) 0%, rgba(185, 28, 28, 0.85) 50%, rgba(153, 27, 27, 0.94) 100%)',
+                'linear-gradient(180deg, rgba(127, 29, 29, 0.72) 0%, rgba(153, 27, 27, 0.25) 22%, rgba(153, 27, 27, 0) 42%), linear-gradient(125deg, rgba(127, 29, 29, 0.90) 0%, rgba(185, 28, 28, 0.80) 50%, rgba(69, 10, 10, 0.90) 100%)',
             }}
           />
           <div
@@ -83,7 +83,7 @@ export function HeritageTimelinePage({ onNavigate }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-white p-7 sm:p-10 shadow-xs ring-1 ring-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                 {isBn ? 'আরও অন্বেষণ করুন' : 'Continue Exploring'}
               </p>
               <h2 className="mt-1.5 text-xl sm:text-2xl font-bold text-slate-900">

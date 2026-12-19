@@ -9,7 +9,7 @@ import { ResilientImage } from '../components/common/ResilientImage';
 function PatronMonogram({ initials }) {
   return (
     <div
-      className="relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-full bg-red-700 ring-4 ring-amber-300/50 text-white shadow-sm"
+      className="relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-full bg-red-700 ring-4 ring-red-200 text-white shadow-sm"
       aria-hidden="true"
     >
       <svg
@@ -17,8 +17,8 @@ function PatronMonogram({ initials }) {
         className="absolute inset-0 h-full w-full opacity-20"
         fill="none"
       >
-        <circle cx="48" cy="34" r="16" fill="#FCD34D" />
-        <path d="M18 88C18 69 31 58 48 58C65 58 78 69 78 88" fill="#FCD34D" />
+        <circle cx="48" cy="34" r="16" fill="#FEE2E2" />
+        <path d="M18 88C18 69 31 58 48 58C65 58 78 69 78 88" fill="#FEE2E2" />
       </svg>
       <span className="relative text-lg font-bold tracking-wider">{initials}</span>
     </div>
@@ -66,7 +66,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(125deg, rgba(69, 10, 10, 0.92) 0%, rgba(185, 28, 28, 0.85) 50%, rgba(153, 27, 27, 0.94) 100%)',
+                'linear-gradient(180deg, rgba(127, 29, 29, 0.72) 0%, rgba(153, 27, 27, 0.25) 22%, rgba(153, 27, 27, 0) 42%), linear-gradient(125deg, rgba(127, 29, 29, 0.90) 0%, rgba(185, 28, 28, 0.80) 50%, rgba(69, 10, 10, 0.90) 100%)',
             }}
           />
           <div
@@ -116,7 +116,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
       {/* Section 1: Officers Club Dhaka Executive Patrons & Leadership Cards */}
       <section
         id="club-patrons"
-        className="relative py-20 sm:py-24 bg-amber-50 overflow-hidden"
+        className="relative py-20 sm:py-24 bg-gradient-to-b from-red-50 via-white to-red-50 overflow-hidden"
       >
         <LotusSectionWatermark />
 
@@ -137,7 +137,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
                   <h3 className="text-xl font-bold text-slate-900 leading-snug">
                     {t(patron.name)}
                   </h3>
-                  <p className="mt-1 text-sm font-semibold text-amber-700">
+                  <p className="mt-1 text-sm font-semibold text-red-700">
                     {t(patron.role)}
                   </p>
                   <p className="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -149,7 +149,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           </div>
 
           {/* Puja Udjapon Sub-Committee Leadership Portrait Cards */}
-          <div className="mt-16 pt-14 border-t border-amber-700/15">
+          <div className="mt-16 pt-14 border-t border-red-700/15">
             <SectionHeader
               eyebrow={t(COMMITTEE_CONTENT.eyebrow)}
               title={t(COMMITTEE_CONTENT.leadershipLabel)}
@@ -245,11 +245,11 @@ export function ExecutiveCommitteePage({ onNavigate }) {
                           key={row.sl.en}
                           className={`transition-colors ${
                             isOfficeBearer
-                              ? 'bg-amber-50 hover:bg-red-50/50'
+                              ? 'bg-red-50/75 hover:bg-red-50'
                               : 'hover:bg-slate-50'
                           }`}
                         >
-                          <td className="py-4 px-5 font-bold text-amber-700">
+                          <td className="py-4 px-5 font-bold text-red-700">
                             {t(row.sl)}
                           </td>
                           <td className="py-4 px-5 font-bold text-slate-900">
@@ -290,7 +290,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
                 key={idx}
                 className="rounded-2xl bg-slate-50 p-6 ring-1 ring-slate-200 border-t-2 border-red-700 hover:bg-white hover:shadow-md transition-all"
               >
-                <p className="text-xs font-bold tracking-[0.18em] text-amber-700">
+                <p className="text-xs font-bold tracking-[0.18em] text-red-700">
                   {t(wing.code)}
                 </p>
                 <h3 className="mt-2.5 text-base font-bold text-slate-900 leading-snug">
@@ -313,7 +313,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-white p-7 sm:p-10 shadow-xs ring-1 ring-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                 {isBn ? 'আরও অন্বেষণ করুন' : 'Continue Exploring'}
               </p>
               <h2 className="mt-1.5 text-xl sm:text-2xl font-bold text-slate-900">

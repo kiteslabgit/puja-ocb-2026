@@ -10,12 +10,12 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
   return (
     <section className="relative py-20 sm:py-24 bg-white overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[2rem] bg-amber-50 p-7 sm:p-10 lg:p-12 shadow-sm ring-1 ring-amber-700/20">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-red-50 via-white to-red-50/70 p-7 sm:p-10 lg:p-12 shadow-sm ring-1 ring-red-700/15">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Editorial Summary & CTA (7 cols) */}
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-700 ring-1 ring-amber-700/20 mb-4">
-                <LotusIcon className="w-6 h-4 shrink-0" color="#B45309" />
+              <div className="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-red-700 ring-1 ring-red-700/15 mb-4">
+                <LotusIcon className="w-6 h-4 shrink-0" color="#B91C1C" />
                 <span>{t(TIMELINE_CONTENT.eyebrow)}</span>
               </div>
 

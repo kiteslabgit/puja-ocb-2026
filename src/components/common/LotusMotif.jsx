@@ -1,6 +1,6 @@
 import { useLanguage } from '../../context/LanguageContext';
 
-export function LotusIcon({ className = 'w-8 h-6', color = '#B45309' }) {
+export function LotusIcon({ className = 'w-8 h-6', color = '#B91C1C' }) {
   return (
     <svg
       viewBox="0 0 64 44"
@@ -46,7 +46,7 @@ export function LotusIcon({ className = 'w-8 h-6', color = '#B45309' }) {
 }
 
 /**
- * Subtle, symmetrical golden lotus-petal architectural SVG watermark accents for warm Amber canvases.
+ * Subtle, symmetrical crimson lotus-petal architectural SVG watermark accents for light ceremonial canvases.
  */
 export function LotusSectionWatermark() {
   return (
@@ -56,15 +56,15 @@ export function LotusSectionWatermark() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="pointer-events-none absolute -top-20 -left-20 h-96 w-96 opacity-[0.09]"
+        className="pointer-events-none absolute -top-20 -left-20 h-96 w-96 opacity-[0.08]"
       >
-        <g transform="translate(160 160)" stroke="#B45309" strokeWidth="1.25">
+        <g transform="translate(160 160)" stroke="#B91C1C" strokeWidth="1.25">
           {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
             <path
               key={deg}
               d="M0 -138 C30 -88 30 -34 0 -6 C-30 -34 -30 -88 0 -138 Z"
-              fill="#B45309"
-              fillOpacity="0.20"
+              fill="#B91C1C"
+              fillOpacity="0.18"
               transform={`rotate(${deg})`}
             />
           ))}
@@ -76,15 +76,15 @@ export function LotusSectionWatermark() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-20 -right-20 h-96 w-96 opacity-[0.09]"
+        className="pointer-events-none absolute -bottom-20 -right-20 h-96 w-96 opacity-[0.08]"
       >
-        <g transform="translate(160 160)" stroke="#B45309" strokeWidth="1.25">
+        <g transform="translate(160 160)" stroke="#B91C1C" strokeWidth="1.25">
           {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
             <path
               key={deg}
               d="M0 -138 C30 -88 30 -34 0 -6 C-30 -34 -30 -88 0 -138 Z"
-              fill="#B45309"
-              fillOpacity="0.20"
+              fill="#B91C1C"
+              fillOpacity="0.18"
               transform={`rotate(${deg})`}
             />
           ))}
@@ -104,11 +104,11 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
         <div
           className={`inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${
             light
-              ? 'bg-white/12 text-amber-300 ring-1 ring-amber-300/35'
-              : 'bg-amber-50 text-amber-700 ring-1 ring-amber-700/20'
+              ? 'bg-white/12 text-red-50 ring-1 ring-white/25'
+              : 'bg-red-50 text-red-700 ring-1 ring-red-700/15'
           }`}
         >
-          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FCD34D' : '#B45309'} />
+          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
           <span>{eyebrow}</span>
         </div>
       )}
@@ -124,13 +124,13 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       <div className={`mt-5 flex items-center gap-3.5 ${isLeft ? 'justify-start' : 'justify-center'}`}>
         <span
           className={`h-[1.5px] w-14 rounded-full bg-gradient-to-r from-transparent ${
-            light ? 'to-amber-300' : 'to-amber-700/60'
+            light ? 'to-white/65' : 'to-red-700/50'
           }`}
         />
-        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#FCD34D' : '#B45309'} />
+        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
         <span
           className={`h-[1.5px] w-14 rounded-full bg-gradient-to-l from-transparent ${
-            light ? 'to-amber-300' : 'to-amber-700/60'
+            light ? 'to-white/65' : 'to-red-700/50'
           }`}
         />
       </div>

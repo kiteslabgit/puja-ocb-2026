@@ -37,7 +37,7 @@ export function TimelineSection() {
           {/* Vertical Spine */}
           <div
             aria-hidden="true"
-            className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 md:-translate-x-1/2 bg-gradient-to-b from-red-700 via-amber-700/40 to-slate-200"
+            className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 md:-translate-x-1/2 bg-gradient-to-b from-red-700 via-red-700/35 to-slate-200"
           />
 
           <ol className="space-y-12 md:space-y-14">
@@ -50,18 +50,18 @@ export function TimelineSection() {
                   id={anchorId}
                   className="relative flex flex-col md:flex-row md:items-center scroll-mt-28"
                 >
-                  {/* Large Symmetrical Golden Lotus Pointer */}
+                  {/* Large Symmetrical Crimson Lotus Pointer */}
                   <div
                     aria-hidden="true"
                     className={`absolute left-6 md:left-1/2 -translate-x-1/2 top-6 md:top-1/2 md:-translate-y-1/2 z-10 flex h-12 w-12 items-center justify-center rounded-full shadow-md transition-transform ${
                       item.isCurrent
-                        ? 'bg-red-700 ring-4 ring-amber-300/60'
-                        : 'bg-amber-50 ring-2 ring-amber-700/40'
+                        ? 'bg-red-700 ring-4 ring-red-200'
+                        : 'bg-red-50 ring-2 ring-red-700/35'
                     }`}
                   >
                     <LotusIcon
                       className="w-8 h-6"
-                      color={item.isCurrent ? '#FCD34D' : '#B45309'}
+                      color={item.isCurrent ? '#FFFFFF' : '#B91C1C'}
                     />
                   </div>
 
@@ -101,7 +101,7 @@ export function TimelineSection() {
                       <div className="p-6 sm:p-7">
                         <p
                           className={`text-xs font-bold uppercase tracking-[0.16em] ${
-                            item.isCurrent ? 'text-amber-300' : 'text-amber-700'
+                            item.isCurrent ? 'text-red-100' : 'text-red-700'
                           }`}
                         >
                           {isBn ? item.yearBn : item.yearEn} · {t(item.tag)}

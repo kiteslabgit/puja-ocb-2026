@@ -29,7 +29,7 @@ export function ScheduleSection() {
             {/* Shukla Panchami Tithi Almanac Card */}
             <div className="overflow-hidden rounded-3xl bg-crimson-mesh text-white shadow-xl ring-1 ring-red-800">
               <div className="p-6 sm:p-8">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-red-100">
                   {t(SCHEDULE_CONTENT.tithiCard.heading)}
                 </p>
 
@@ -37,7 +37,7 @@ export function ScheduleSection() {
                   <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
                     {t(SCHEDULE_CONTENT.tithiCard.bengaliDate)}
                   </p>
-                  <p className="mt-1 text-sm sm:text-base font-medium text-amber-300">
+                  <p className="mt-1 text-sm sm:text-base font-medium text-red-100">
                     {t(SCHEDULE_CONTENT.tithiCard.gregorianDate)}
                   </p>
                 </div>
@@ -65,8 +65,8 @@ export function ScheduleSection() {
             </div>
 
             {/* Special Coupon Notice Card */}
-            <div className="rounded-3xl bg-amber-50 p-6 sm:p-7 ring-1 ring-amber-700/20 shadow-xs">
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+            <div className="rounded-3xl bg-red-50 p-6 sm:p-7 ring-1 ring-red-700/15 shadow-xs">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                 {t(SCHEDULE_CONTENT.specialNotice.label)}
               </p>
               <h3 className="mt-1.5 text-lg font-bold text-slate-900">
@@ -75,7 +75,7 @@ export function ScheduleSection() {
               <p className="mt-3.5 text-sm sm:text-[15px] leading-relaxed text-slate-700 font-medium">
                 {t(SCHEDULE_CONTENT.specialNotice.text)}
               </p>
-              <p className="mt-4 pt-3 border-t border-amber-700/15 text-xs font-bold text-amber-700">
+              <p className="mt-4 pt-3 border-t border-red-700/15 text-xs font-bold text-red-700">
                 {t(SCHEDULE_CONTENT.specialNotice.windowNote)}
               </p>
             </div>
@@ -136,7 +136,7 @@ export function ScheduleSection() {
                       </div>
                       <div className="mt-2 space-y-0.5 text-xs font-semibold text-slate-500 leading-snug">
                         <p>{t(ev.gregorianDate)}</p>
-                        <p className="text-amber-700">{t(ev.bengaliDate)}</p>
+                        <p className="text-red-700">{t(ev.bengaliDate)}</p>
                       </div>
                     </div>
 
@@ -147,7 +147,7 @@ export function ScheduleSection() {
                           {formatDigits(String(idx + 1).padStart(2, '0'), lang)} · {t(ev.category)}
                         </span>
                         {ev.couponRequired && (
-                          <span className="text-amber-700 font-bold">
+                          <span className="text-red-700 font-bold">
                             — {isBn ? 'সৌজন্য কুপন প্রযোজ্য' : 'Coupon Required'}
                           </span>
                         )}

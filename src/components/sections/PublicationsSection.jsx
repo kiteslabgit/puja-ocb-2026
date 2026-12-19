@@ -130,7 +130,7 @@ export function PublicationsSection() {
                   <div className="pointer-events-none absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/30 via-white/10 to-transparent" />
 
                   <div className="relative flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider">
-                    <span className="text-amber-300">{t(pub.issueTag)}</span>
+                    <span className="text-red-100">{t(pub.issueTag)}</span>
                     <span className="text-white/90">{t(pub.coverSeal)}</span>
                   </div>
 
@@ -155,7 +155,7 @@ export function PublicationsSection() {
 
                 {/* Card Details & Actions */}
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-xs font-semibold text-amber-700">{t(pub.editor)}</p>
+                  <p className="text-xs font-semibold text-red-700">{t(pub.editor)}</p>
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600 flex-1">
                     {t(pub.synopsis)}
                   </p>
@@ -203,7 +203,7 @@ export function PublicationsSection() {
                 <h3 className="text-base sm:text-lg font-bold truncate">
                   {t(readingPub.title)}
                 </h3>
-                <p className="text-xs text-amber-300 truncate">
+                <p className="text-xs text-red-100 truncate">
                   {t(readingPub.subtitle)} · {t(readingPub.yearLabel)}
                 </p>
               </div>
@@ -253,7 +253,7 @@ export function PublicationsSection() {
                 const bodyLines = pg.body[lang] ?? pg.body.en;
                 return (
                   <div className="mx-auto max-w-2xl">
-                    <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
+                    <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                       {isBn
                         ? `অধ্যায় ${formatDigits(pageIdx + 1, lang)}`
                         : `Section ${pageIdx + 1}`}{' '}
