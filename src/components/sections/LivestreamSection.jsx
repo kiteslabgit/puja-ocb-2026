@@ -13,7 +13,7 @@ export function LivestreamSection() {
   const current = isYoutube ? LIVESTREAM_CONTENT.youtube : LIVESTREAM_CONTENT.facebook;
 
   return (
-    <section id="livestream" className="relative py-20 sm:py-24 bg-slate-50">
+    <section id="livestream" className="relative py-20 sm:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow={t(LIVESTREAM_CONTENT.eyebrow)}

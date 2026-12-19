@@ -19,9 +19,9 @@ export function Footer({ onNavigate }) {
   return (
     <footer
       id="footer-map"
-      className="relative bg-red-700 text-white border-t-4 border-amber-300 overflow-hidden"
+      className="relative bg-gradient-to-br from-red-800 via-red-700 to-red-950 text-white border-t-4 border-red-800 overflow-hidden"
     >
-      {/* Consistent Lotus-Themed Background */}
+      {/* Consistent Lotus-Themed Background with Layered Crimson Gradient */}
       <div className="pointer-events-none absolute inset-0">
         <ResilientImage
           src={RESOURCES.heroArtFallback}
@@ -34,7 +34,14 @@ export function Footer({ onNavigate }) {
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(125deg, rgba(153, 27, 27, 0.94) 0%, rgba(185, 28, 28, 0.90) 52%, rgba(153, 27, 27, 0.94) 100%)',
+              'linear-gradient(135deg, rgba(69, 10, 10, 0.94) 0%, rgba(185, 28, 28, 0.88) 48%, rgba(153, 27, 27, 0.96) 100%)',
+          }}
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(circle at 22% 15%, rgba(255, 255, 255, 0.11) 0%, transparent 45%), radial-gradient(circle at 84% 85%, rgba(69, 10, 10, 0.45) 0%, transparent 50%)',
           }}
         />
       </div>
@@ -54,7 +61,7 @@ export function Footer({ onNavigate }) {
                 >
                   {t(SITE_META.brandTitle)}
                 </h2>
-                <p className="text-xs font-semibold text-amber-300 mt-0.5">
+                <p className="text-xs font-semibold text-red-50/90 mt-0.5">
                   {t(SITE_META.brandSub)}
                 </p>
               </div>
@@ -64,8 +71,8 @@ export function Footer({ onNavigate }) {
               {t(FOOTER_CONTENT.about)}
             </p>
 
-            <div className="rounded-2xl bg-red-800/70 backdrop-blur-sm p-4 ring-1 ring-white/15">
-              <p className="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">
+            <div className="rounded-2xl bg-red-950/55 backdrop-blur-sm p-4 ring-1 ring-white/15">
+              <p className="text-xs font-bold uppercase tracking-wider text-red-50/85 mb-2">
                 {t(FOOTER_CONTENT.venueTitle)}
               </p>
               <address className="not-italic text-sm text-white/90 space-y-0.5">
@@ -83,7 +90,7 @@ export function Footer({ onNavigate }) {
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-amber-300 transition-colors underline underline-offset-4 decoration-white/35"
+                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
                 {t(FOOTER_CONTENT.socialLabels.website)}
               </a>
@@ -91,7 +98,7 @@ export function Footer({ onNavigate }) {
                 href={RESOURCES.youtubeChannelUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-amber-300 transition-colors underline underline-offset-4 decoration-white/35"
+                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
                 {t(FOOTER_CONTENT.socialLabels.youtube)}
               </a>
@@ -99,7 +106,7 @@ export function Footer({ onNavigate }) {
                 href={RESOURCES.facebookPageUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-amber-300 transition-colors underline underline-offset-4 decoration-white/35"
+                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
                 {t(FOOTER_CONTENT.socialLabels.facebook)}
               </a>
@@ -109,7 +116,7 @@ export function Footer({ onNavigate }) {
           {/* Middle Column (3 cols): Quick Links & Devotee Notes */}
           <div className="lg:col-span-3 space-y-6">
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300 mb-4">
+              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-red-50/85 mb-4">
                 {t(FOOTER_CONTENT.quickLinksTitle)}
               </h3>
               <ul className="grid grid-cols-2 lg:grid-cols-1 gap-2 text-sm">
@@ -118,7 +125,7 @@ export function Footer({ onNavigate }) {
                     <a
                       href={item.type === 'page' ? `/${item.id}` : `#${item.id}`}
                       onClick={(e) => handleNavClick(e, item)}
-                      className="text-white/85 hover:text-amber-300 transition-colors"
+                      className="text-white/85 hover:text-white transition-colors"
                     >
                       {t(item.label)}
                     </a>
@@ -128,13 +135,13 @@ export function Footer({ onNavigate }) {
             </div>
 
             <div className="pt-4 border-t border-white/15">
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300 mb-3">
+              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-red-50/85 mb-3">
                 {t(FOOTER_CONTENT.visitorNoteTitle)}
               </h3>
               <ul className="space-y-2 text-xs leading-relaxed text-white/85">
                 {visitorNotes.map((note, idx) => (
                   <li key={idx} className="flex items-start gap-2">
-                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-amber-300 shrink-0" />
+                    <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-white/75 shrink-0" />
                     <span>{note}</span>
                   </li>
                 ))}
@@ -144,12 +151,12 @@ export function Footer({ onNavigate }) {
 
           {/* Right Column (5 cols): Interactive Map Aligned to Right Column */}
           <div className="lg:col-span-5 lg:justify-self-end w-full">
-            <div className="overflow-hidden rounded-3xl bg-red-800/80 backdrop-blur-md ring-1 ring-white/20 shadow-2xl">
+            <div className="overflow-hidden rounded-3xl bg-red-950/65 backdrop-blur-md ring-1 ring-white/20 shadow-2xl">
               <div className="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-white/15">
                 <h3 className="text-sm font-bold text-white">
                   {t(FOOTER_CONTENT.mapTitle)}
                 </h3>
-                <span className="text-[11px] font-semibold text-amber-300">
+                <span className="text-[11px] font-semibold text-red-50/85">
                   {t(FOOTER_CONTENT.coordinates)}
                 </span>
               </div>
@@ -165,7 +172,7 @@ export function Footer({ onNavigate }) {
                 />
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 bg-red-800/90">
+              <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 bg-red-950/75">
                 <span className="text-xs text-white/85">
                   {isBn ? '২৬ বেইলি রোড, রমনা, ঢাকা-১০০০' : '26 Baily Road, Ramna, Dhaka-1000'}
                 </span>
@@ -190,7 +197,7 @@ export function Footer({ onNavigate }) {
           </p>
 
           <div className="flex items-center gap-4">
-            <span className="text-xs font-semibold text-amber-300">
+            <span className="text-xs font-semibold text-red-50/90">
               {t(FOOTER_CONTENT.invocation)}
             </span>
             <button

@@ -11,7 +11,7 @@ export function HeritageTimelinePage({ onNavigate }) {
   return (
     <div>
       {/* Dedicated Page Hero Banner (Seamless under shared Navbar, centered content) */}
-      <section className="relative overflow-hidden bg-red-700 pt-32 sm:pt-36 pb-20 sm:pb-24 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-br from-red-800 via-red-700 to-red-950 pt-32 sm:pt-36 pb-20 sm:pb-24 text-white">
         <div className="pointer-events-none absolute inset-0">
           <ResilientImage
             src={RESOURCES.heroArtFallback}
@@ -25,14 +25,21 @@ export function HeritageTimelinePage({ onNavigate }) {
             className="absolute inset-0"
             style={{
               background:
-                'linear-gradient(115deg, rgba(153, 27, 27, 0.94) 0%, rgba(185, 28, 28, 0.88) 55%, rgba(153, 27, 27, 0.92) 100%)',
+                'linear-gradient(125deg, rgba(69, 10, 10, 0.92) 0%, rgba(185, 28, 28, 0.85) 50%, rgba(153, 27, 27, 0.94) 100%)',
+            }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'radial-gradient(circle at 50% 18%, rgba(255, 255, 255, 0.13) 0%, transparent 48%)',
             }}
           />
         </div>
 
         <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center justify-center gap-2.5 rounded-full bg-white/12 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300 ring-1 ring-amber-300/35 backdrop-blur-sm mb-5">
-            <LotusIcon className="w-6 h-4 shrink-0" color="#FCD34D" />
+          <div className="inline-flex items-center justify-center gap-2.5 rounded-full bg-white/12 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white ring-1 ring-white/25 backdrop-blur-sm mb-5">
+            <LotusIcon className="w-6 h-4 shrink-0" color="#FFFFFF" />
             <span>{t(TIMELINE_CONTENT.eyebrow)}</span>
           </div>
 

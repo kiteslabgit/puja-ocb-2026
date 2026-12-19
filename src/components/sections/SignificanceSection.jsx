@@ -9,7 +9,7 @@ export function SignificanceSection() {
   const paragraphs = SIGNIFICANCE_CONTENT.storyParagraphs[lang];
 
   return (
-    <section id="significance" className="relative py-20 sm:py-24 bg-amber-50 overflow-hidden">
+    <section id="significance" className="relative py-20 sm:py-24 bg-gradient-to-b from-amber-50 via-white to-amber-50 overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Editorial Visual Story Image (5 cols) */}

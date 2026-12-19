@@ -10,7 +10,7 @@ export function CommitteeSection({ onOpenCommitteePage }) {
   return (
     <section
       id="committee"
-      className="relative py-20 sm:py-24 bg-amber-50 overflow-hidden"
+      className="relative py-20 sm:py-24 bg-gradient-to-b from-amber-50 via-white to-amber-50 overflow-hidden"
     >
       <LotusSectionWatermark />
 

@@ -14,7 +14,7 @@ export function DiscussionSection() {
           subtitle={t(DISCUSSION_CONTENT.subtitle)}
         />
 
-        {/* Tier 1: Chief Guest & Presided By */}
+        {/* Tier 1: Chief Guest & Presided By (Consistent Background & Foreground) */}
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="relative overflow-hidden rounded-3xl bg-crimson-mesh p-7 sm:p-8 text-white shadow-lg ring-1 ring-red-800">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">
@@ -28,14 +28,14 @@ export function DiscussionSection() {
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-3xl bg-amber-50 p-7 sm:p-8 shadow-xs ring-1 ring-amber-700/20">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-700">
+          <div className="relative overflow-hidden rounded-3xl bg-crimson-mesh p-7 sm:p-8 text-white shadow-lg ring-1 ring-red-800">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">
               {t(DISCUSSION_CONTENT.chairperson.roleLabel)}
             </p>
-            <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-slate-900">
+            <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-white">
               {t(DISCUSSION_CONTENT.chairperson.name)}
             </h3>
-            <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="mt-2 text-sm sm:text-base text-white/85 leading-relaxed">
               {t(DISCUSSION_CONTENT.chairperson.designation)}
             </p>
           </div>

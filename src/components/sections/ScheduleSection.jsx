@@ -15,7 +15,7 @@ export function ScheduleSection() {
       : SCHEDULE_CONTENT.events.filter((ev) => ev.day === dayFilter);
 
   return (
-    <section id="schedule" className="relative py-20 sm:py-24 bg-slate-50">
+    <section id="schedule" className="relative py-20 sm:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow={t(SCHEDULE_CONTENT.eyebrow)}
