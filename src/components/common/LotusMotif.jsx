@@ -1,6 +1,6 @@
 import { useLanguage } from '../../context/LanguageContext';
 
-export function LotusIcon({ className = 'w-8 h-6', color = '#D97706' }) {
+export function LotusIcon({ className = 'w-8 h-6', color = '#B45309' }) {
   return (
     <svg
       viewBox="0 0 64 44"
@@ -56,15 +56,15 @@ export function LotusSectionWatermark() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="pointer-events-none absolute -top-20 -left-20 h-96 w-96 opacity-[0.11]"
+        className="pointer-events-none absolute -top-20 -left-20 h-96 w-96 opacity-[0.09]"
       >
-        <g transform="translate(160 160)" stroke="#D97706" strokeWidth="1.25">
+        <g transform="translate(160 160)" stroke="#B45309" strokeWidth="1.25">
           {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
             <path
               key={deg}
               d="M0 -138 C30 -88 30 -34 0 -6 C-30 -34 -30 -88 0 -138 Z"
-              fill="#F59E0B"
-              fillOpacity="0.24"
+              fill="#B45309"
+              fillOpacity="0.20"
               transform={`rotate(${deg})`}
             />
           ))}
@@ -76,15 +76,15 @@ export function LotusSectionWatermark() {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-20 -right-20 h-96 w-96 opacity-[0.11]"
+        className="pointer-events-none absolute -bottom-20 -right-20 h-96 w-96 opacity-[0.09]"
       >
-        <g transform="translate(160 160)" stroke="#D97706" strokeWidth="1.25">
+        <g transform="translate(160 160)" stroke="#B45309" strokeWidth="1.25">
           {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
             <path
               key={deg}
               d="M0 -138 C30 -88 30 -34 0 -6 C-30 -34 -30 -88 0 -138 Z"
-              fill="#F59E0B"
-              fillOpacity="0.24"
+              fill="#B45309"
+              fillOpacity="0.20"
               transform={`rotate(${deg})`}
             />
           ))}
@@ -104,11 +104,11 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
         <div
           className={`inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${
             light
-              ? 'bg-white/12 text-amber-200 ring-1 ring-amber-300/35'
-              : 'bg-amber-50 text-amber-800 ring-1 ring-amber-300/80'
+              ? 'bg-white/12 text-amber-300 ring-1 ring-amber-300/35'
+              : 'bg-amber-50 text-amber-700 ring-1 ring-amber-700/20'
           }`}
         >
-          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FCD34D' : '#D97706'} />
+          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FCD34D' : '#B45309'} />
           <span>{eyebrow}</span>
         </div>
       )}
@@ -124,13 +124,13 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       <div className={`mt-5 flex items-center gap-3.5 ${isLeft ? 'justify-start' : 'justify-center'}`}>
         <span
           className={`h-[1.5px] w-14 rounded-full bg-gradient-to-r from-transparent ${
-            light ? 'to-amber-300' : 'to-amber-500'
+            light ? 'to-amber-300' : 'to-amber-700/60'
           }`}
         />
-        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#FCD34D' : '#D97706'} />
+        <LotusIcon className="w-10 h-7 shrink-0" color={light ? '#FCD34D' : '#B45309'} />
         <span
           className={`h-[1.5px] w-14 rounded-full bg-gradient-to-l from-transparent ${
-            light ? 'to-amber-300' : 'to-amber-500'
+            light ? 'to-amber-300' : 'to-amber-700/60'
           }`}
         />
       </div>
@@ -138,7 +138,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       {subtitle && (
         <p
           className={`mt-4 text-base sm:text-lg leading-relaxed ${
-            light ? 'text-amber-50/90' : 'text-slate-600'
+            light ? 'text-white/85' : 'text-slate-600'
           }`}
         >
           {subtitle}

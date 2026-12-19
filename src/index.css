@@ -11,7 +11,7 @@
     font-family: var(--font-en);
     scroll-padding-top: 5.25rem;
     background-color: #ffffff;
-    color: var(--color-red-950);
+    color: var(--color-slate-900);
   }
 
   html[lang="bn"] {
@@ -56,10 +56,10 @@ html[lang="bn"] .font-en {
   text-rendering: optimizeLegibility;
 }
 
-/* Subtle ceremonial golden lotus-petal geometric pattern */
+/* Subtle ceremonial lotus-petal geometric pattern */
 .bg-lotus-lattice {
-  background-image: radial-gradient(rgba(217, 119, 6, 0.14) 1px, transparent 1px),
-    radial-gradient(rgba(185, 28, 28, 0.06) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(180, 83, 9, 0.11) 1px, transparent 1px),
+    radial-gradient(rgba(185, 28, 28, 0.05) 1px, transparent 1px);
   background-size: 28px 28px;
   background-position: 0 0, 14px 14px;
 }
@@ -67,9 +67,9 @@ html[lang="bn"] .font-en {
 .bg-crimson-mesh {
   background-color: var(--color-red-700);
   background-image:
-    radial-gradient(at 15% 20%, rgba(245, 158, 11, 0.22) 0px, transparent 52%),
-    radial-gradient(at 88% 12%, rgba(127, 29, 29, 0.56) 0px, transparent 52%),
-    radial-gradient(at 78% 88%, rgba(153, 27, 27, 0.48) 0px, transparent 54%);
+    radial-gradient(at 15% 20%, rgba(252, 211, 77, 0.12) 0px, transparent 50%),
+    radial-gradient(at 88% 12%, rgba(153, 27, 27, 0.65) 0px, transparent 52%),
+    radial-gradient(at 78% 88%, rgba(153, 27, 27, 0.55) 0px, transparent 54%);
 }
 
 /* Editorial hairlines */
@@ -85,7 +85,7 @@ html[lang="bn"] .font-en {
   content: "";
   height: 1px;
   width: 3.5rem;
-  background: linear-gradient(90deg, transparent, rgba(217, 119, 6, 0.55), transparent);
+  background: linear-gradient(90deg, transparent, rgba(180, 83, 9, 0.45), transparent);
 }
 
 /* Refined custom scrollbar */
@@ -95,17 +95,17 @@ html[lang="bn"] .font-en {
 }
 
 ::-webkit-scrollbar-track {
-  background: #fffbeb;
+  background: #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(185, 28, 28, 0.32);
+  background: rgba(185, 28, 28, 0.30);
   border-radius: 9999px;
-  border: 2px solid #fffbeb;
+  border: 2px solid #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(180, 83, 9, 0.72);
+  background: rgba(153, 27, 27, 0.65);
 }
 
 /* Soft fade-in utility */

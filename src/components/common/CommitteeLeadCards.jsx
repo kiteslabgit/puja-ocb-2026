@@ -13,16 +13,16 @@ export function CommitteeLeadCards() {
       {COMMITTEE_CONTENT.homeFeatured.map((member) => (
         <article
           key={member.id}
-          className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-md ring-1 ring-amber-200/90 hover:ring-amber-400 hover:shadow-xl transition-all duration-300"
+          className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 hover:ring-red-700/30 hover:shadow-lg transition-all duration-300"
         >
-          {/* Clean Light Warm Amber Studio Portrait Stage */}
-          <div className="relative aspect-square w-full overflow-hidden bg-gradient-to-b from-amber-50 via-amber-100/80 to-amber-200/50">
+          {/* Clean Light Warm Ivory Studio Portrait Stage */}
+          <div className="relative aspect-square w-full overflow-hidden bg-amber-50">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0"
               style={{
                 background:
-                  'radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.82) 0%, rgba(254, 243, 199, 0.34) 58%, rgba(217, 119, 6, 0.10) 100%)',
+                  'radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 251, 235, 0.45) 60%, rgba(180, 83, 9, 0.08) 100%)',
               }}
             />
 
@@ -35,12 +35,12 @@ export function CommitteeLeadCards() {
           </div>
 
           {/* Symmetrical Card Footer Typography */}
-          <div className="flex flex-1 flex-col items-center justify-center p-6 text-center bg-white border-t border-amber-200/80">
-            <div className="h-1 w-10 rounded-full bg-gradient-to-r from-red-700 to-amber-500 mb-4" />
-            <h3 className="text-lg font-bold text-red-700 leading-snug">
+          <div className="flex flex-1 flex-col items-center justify-center p-6 text-center bg-white border-t border-slate-200/80">
+            <div className="h-1 w-10 rounded-full bg-red-700 mb-4" />
+            <h3 className="text-lg font-bold text-slate-900 leading-snug">
               {t(member.name)}
             </h3>
-            <p className="mt-1.5 text-xs sm:text-sm font-bold text-amber-800 leading-relaxed">
+            <p className="mt-1.5 text-xs sm:text-sm font-semibold text-amber-700 leading-relaxed">
               {t(member.role)}
             </p>
             <p className="mt-1 text-xs text-slate-500">

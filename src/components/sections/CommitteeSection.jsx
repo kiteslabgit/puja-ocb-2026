@@ -10,7 +10,7 @@ export function CommitteeSection({ onOpenCommitteePage }) {
   return (
     <section
       id="committee"
-      className="relative py-20 sm:py-24 bg-gradient-to-b from-amber-50/80 via-amber-100/45 to-amber-50/65 overflow-hidden"
+      className="relative py-20 sm:py-24 bg-amber-50 overflow-hidden"
     >
       <LotusSectionWatermark />
 
@@ -21,7 +21,7 @@ export function CommitteeSection({ onOpenCommitteePage }) {
           subtitle={t(COMMITTEE_CONTENT.homeSubtitle)}
         />
 
-        {/* Home Page Featured 3 Cards with Warm Amber Studio Backgrounds */}
+        {/* Home Page Featured 3 Cards with Warm Ivory Studio Backgrounds */}
         <div className="mt-14">
           <CommitteeLeadCards />
         </div>
@@ -31,7 +31,7 @@ export function CommitteeSection({ onOpenCommitteePage }) {
           <button
             type="button"
             onClick={onOpenCommitteePage}
-            className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-lg hover:bg-amber-700 transition-all hover:-translate-y-0.5"
+            className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-md hover:bg-red-800 transition-all hover:-translate-y-0.5"
           >
             <span>{t(COMMITTEE_CONTENT.viewFullCta)}</span>
             <ArrowRight className="w-4 h-4" />

@@ -14,8 +14,8 @@ export function BrandCrest({ alt, surface = 'dark', size = 'md', className = '' 
   const sizeClass = SIZE_CLASSES[size] ?? SIZE_CLASSES.md;
   const surfaceClass =
     surface === 'dark'
-      ? 'bg-white/95 ring-2 ring-amber-300/90 shadow-[0_4px_16px_rgba(127,29,29,0.45)]'
-      : 'bg-white ring-1 ring-red-700/20 group-hover:ring-amber-500 shadow-xs';
+      ? 'bg-white/95 ring-2 ring-amber-300/80 shadow-[0_4px_16px_rgba(153,27,27,0.4)]'
+      : 'bg-white ring-1 ring-slate-200 group-hover:ring-red-700/35 shadow-xs';
 
   return (
     <div

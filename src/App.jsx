@@ -85,7 +85,7 @@ export default function App() {
 
   return (
     <LanguageProvider>
-      <div className="min-h-screen flex flex-col bg-white text-red-950">
+      <div className="min-h-screen flex flex-col bg-white text-slate-900">
         <Navbar currentPage={currentPage} onNavigate={handleNavigate} />
 
         <main className="flex-1">
