@@ -13,7 +13,6 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
   const { lang, t, isBn } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('all');
   const [query, setQuery] = useState('');
-  const [showAll, setShowAll] = useState(false);
   const [activeIdx, setActiveIdx] = useState(null);
 
   const categoryCounts = useMemo(() => {
@@ -47,12 +46,9 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
   }, [activeCategory, query]);
 
   const visibleVideos =
-    showAll || query.trim().length > 0
+    query.trim().length > 0
       ? filteredVideos
       : filteredVideos.slice(0, INITIAL_VISIBLE);
-
-  const hasMore =
-    !showAll && query.trim().length === 0 && filteredVideos.length > INITIAL_VISIBLE;
 
   const activeVideo = activeIdx !== null ? filteredVideos[activeIdx] : null;
 
@@ -104,7 +100,6 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
                   aria-selected={active}
                   onClick={() => {
                     setActiveCategory(cat.id);
-                    setShowAll(false);
                     setActiveIdx(null);
                   }}
                   className={`cursor-pointer inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
@@ -167,7 +162,6 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
               onClick={() => {
                 setActiveCategory('all');
                 setQuery('');
-                setShowAll(false);
               }}
               className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-sm font-bold text-white hover:bg-red-800 transition-colors"
             >
@@ -257,9 +251,9 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
               ))}
             </div>
 
-            {/* Dedicated Annual Video Gallery CTA & Optional Inline Expansion */}
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-3.5">
-              {onOpenVideoGalleryPage && (
+            {/* Dedicated Annual Video Gallery Page CTA */}
+            {onOpenVideoGalleryPage && (
+              <div className="mt-12 flex justify-center">
                 <button
                   type="button"
                   onClick={onOpenVideoGalleryPage}
@@ -268,31 +262,8 @@ export function VideoGallerySection({ onOpenVideoGalleryPage }) {
                   <span>{t(VIDEO_GALLERY_META.viewPageCta)}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
-              )}
-
-              {(hasMore || (showAll && filteredVideos.length > INITIAL_VISIBLE && !query.trim())) &&
-                (hasMore ? (
-                  <button
-                    type="button"
-                    onClick={() => setShowAll(true)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
-                  >
-                    <span>
-                      {isBn
-                        ? `এখানেই সকল ${formatDigits(filteredVideos.length, lang)}টি ভিডিও দেখুন`
-                        : `Expand All ${filteredVideos.length} Here`}
-                    </span>
-                  </button>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => setShowAll(false)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
-                  >
-                    <span>{isBn ? 'সংক্ষিপ্ত তালিকা দেখুন' : 'Show Fewer Videos'}</span>
-                  </button>
-                ))}
-            </div>
+              </div>
+            )}
           </>
         )}
       </div>

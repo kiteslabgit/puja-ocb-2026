@@ -71,8 +71,8 @@ export const VIDEO_GALLERY_META = {
     bn: 'ভিডিও গ্যালারি · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Saraswati Puja 2026 Video Archive',
-    bn: 'সরস্বতী পূজা ২০২৬ ভিডিও গ্যালারি',
+    en: 'Video Gallery',
+    bn: 'ভিডিও গ্যালারি',
   },
   subtitle: {
     en: 'Watch the 12-part full event coverage series and 15 musical and cultural performances from Officers Club Dhaka.',

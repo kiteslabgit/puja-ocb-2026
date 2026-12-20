@@ -815,8 +815,8 @@ export const GALLERY_CONTENT = {
     bn: 'মিডিয়া গ্যালারি · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Photo Gallery & Sacred Moments',
-    bn: 'ফটো গ্যালারি ও উৎসবের মুহূর্ত',
+    en: 'Photo Gallery',
+    bn: 'ফটো গ্যালারি',
   },
   subtitle: {
     en: 'Official archival photography capturing Devi Saraswati, ceremonial floral offerings, mandap illumination, and joyous community fellowship at Officers Club Dhaka.',
