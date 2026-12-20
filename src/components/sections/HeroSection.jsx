@@ -50,7 +50,7 @@ export function HeroSection() {
               </span>
             </div>
 
-            <p className="hero-eyebrow-tracking text-sm sm:text-base font-semibold uppercase text-red-50/95 mb-4">
+            <p className="hero-eyebrow-tracking text-sm sm:text-base font-semibold capitalize text-red-50/95 mb-4">
               {t(HERO_CONTENT.eyebrow)}
             </p>
 
@@ -126,14 +126,14 @@ export function HeroSection() {
           ))}
         </div>
 
-        <div className="mt-5 flex justify-center">
+        <div className="mt-6 flex justify-center">
           <a
             href="#invitation"
             aria-label={isBn ? 'আমন্ত্রণপত্র পড়ুন' : 'Explore Invitation'}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-white/80 hover:text-white transition-colors"
+            className="group inline-flex items-center gap-2 text-sm sm:text-base font-semibold text-white/90 hover:text-white transition-colors"
           >
             <span>{isBn ? 'আমন্ত্রণপত্র পড়ুন' : 'Explore Invitation'}</span>
-            <ChevronDown className="w-4 h-4 animate-bounce" />
+            <ChevronDown className="w-5 h-5 shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" />
           </a>
         </div>
       </div>

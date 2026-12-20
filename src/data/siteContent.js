@@ -54,8 +54,8 @@ export const HERO_CONTENT = {
     bn: 'ওঁ শ্রীশ্রীসরস্বত্যৈ নমঃ',
   },
   eyebrow: {
-    en: 'Officers Club Dhaka Presents · Bani Archana 1432',
-    bn: 'অফিসার্স ক্লাব ঢাকা আয়োজিত · বাণী অর্চনা ১৪৩২',
+    en: 'Officers Club Dhaka Presents Bani Archana 1432',
+    bn: 'অফিসার্স ক্লাব ঢাকা আয়োজিত বাণী অর্চনা ১৪৩২',
   },
   headline: {
     en: 'Saraswati Puja 2026',

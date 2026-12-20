@@ -58,13 +58,15 @@ html[lang="bn"] [class*="tracking-"] {
   letter-spacing: 0 !important;
 }
 
-/* Explicit deliberate letter spacing for the Hero presenter eyebrow in both English and Bengali */
+/* Expanded character spacing for the Hero presenter eyebrow in both English and Bengali */
 .hero-eyebrow-tracking {
-  letter-spacing: 0.18em;
+  letter-spacing: 0.24em;
+  word-spacing: 0.08em;
 }
 
 html[lang="bn"] .hero-eyebrow-tracking {
-  letter-spacing: 0.1em !important;
+  letter-spacing: 0.18em !important;
+  word-spacing: 0.14em;
 }
 
 /* Explicit typography helpers for native-script labels & diacritical Sanskrit rendering */

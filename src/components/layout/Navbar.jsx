@@ -67,34 +67,8 @@ export function Navbar({ currentPage, onNavigate }) {
     >
       <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
         <div className="flex h-[4.5rem] sm:h-[5.25rem] items-center justify-between gap-2 sm:gap-4 xl:gap-6">
-          {/* Left Zone: Mobile Menu Toggler (Leading Edge) + Brand Crest & Identity */}
-          <div className="flex items-center justify-start gap-2 sm:gap-3 min-w-0 shrink">
-            <button
-              type="button"
-              onClick={() => setMobileOpen((prev) => !prev)}
-              aria-label={
-                mobileOpen
-                  ? isBn
-                    ? 'মেনু বন্ধ করুন'
-                    : 'Close navigation menu'
-                  : isBn
-                    ? 'মেনু খুলুন'
-                    : 'Open navigation menu'
-              }
-              aria-expanded={mobileOpen}
-              className={`xl:hidden inline-flex h-9 w-9 sm:h-10 sm:w-10 aspect-square shrink-0 items-center justify-center rounded-full border transition-all duration-200 ease-out active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 ${
-                scrolled
-                  ? 'bg-red-50 text-red-700 border-red-700/20 hover:bg-red-700 hover:text-white hover:border-red-700 focus-visible:ring-red-700/40'
-                  : 'bg-white/15 text-white border-white/25 hover:bg-white hover:text-red-700 hover:border-white focus-visible:ring-white/60'
-              }`}
-            >
-              {mobileOpen ? (
-                <X className="w-4 h-4 sm:w-5 sm:h-5" />
-              ) : (
-                <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
-              )}
-            </button>
-
+          {/* Left Zone: Brand Crest & Identity */}
+          <div className="flex items-center justify-start min-w-0 shrink">
             <a
               href="/"
               onClick={(e) => handleLinkClick(e, { id: 'top', type: 'section' })}
@@ -108,14 +82,14 @@ export function Navbar({ currentPage, onNavigate }) {
               />
               <div className={`min-w-0 ${isBn ? 'leading-snug' : 'leading-tight'}`}>
                 <div
-                  className={`text-[13.5px] sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
+                  className={`text-[13px] sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
                     scrolled ? 'text-red-700' : 'text-white'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
-                  className={`text-[11.5px] sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
+                  className={`text-[11px] sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
                     scrolled ? 'text-slate-700' : 'text-red-50'
                   }`}
                 >
@@ -214,8 +188,8 @@ export function Navbar({ currentPage, onNavigate }) {
             </div>
           </nav>
 
-          {/* Right Zone: Industry-Standard Autonym Language Selector (বাংলা | English) */}
-          <div className="flex items-center justify-end shrink-0">
+          {/* Right Zone: Autonym Language Selector (বাংলা | English) + Right-Aligned Mobile Menu Toggler */}
+          <div className="flex items-center justify-end gap-1.5 sm:gap-2.5 shrink-0">
             <div
               role="group"
               aria-label={isBn ? 'ভাষা নির্বাচন' : 'Language selector'}
@@ -262,6 +236,33 @@ export function Navbar({ currentPage, onNavigate }) {
                 English
               </button>
             </div>
+
+            {/* Mobile & Tablet Menu Toggler Consistently Positioned on the Right */}
+            <button
+              type="button"
+              onClick={() => setMobileOpen((prev) => !prev)}
+              aria-label={
+                mobileOpen
+                  ? isBn
+                    ? 'মেনু বন্ধ করুন'
+                    : 'Close navigation menu'
+                  : isBn
+                    ? 'মেনু খুলুন'
+                    : 'Open navigation menu'
+              }
+              aria-expanded={mobileOpen}
+              className={`xl:hidden inline-flex h-9 w-9 sm:h-10 sm:w-10 aspect-square shrink-0 items-center justify-center rounded-full border transition-all duration-200 ease-out active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 ${
+                scrolled
+                  ? 'bg-red-50 text-red-700 border-red-700/20 hover:bg-red-700 hover:text-white hover:border-red-700 focus-visible:ring-red-700/40'
+                  : 'bg-white/15 text-white border-white/25 hover:bg-white hover:text-red-700 hover:border-white focus-visible:ring-white/60'
+              }`}
+            >
+              {mobileOpen ? (
+                <X className="w-4 h-4 sm:w-5 sm:h-5" />
+              ) : (
+                <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
+              )}
+            </button>
           </div>
         </div>
       </div>
