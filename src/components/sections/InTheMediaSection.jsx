@@ -45,7 +45,7 @@ export function InTheMediaSection() {
                       />
                     </div>
                     <div className="min-w-0">
-                      <p className="text-xs sm:text-sm font-bold text-slate-900 truncate">
+                      <p className="text-sm font-bold text-slate-900 truncate">
                         {t(article.outlet)}
                       </p>
                       <p className="text-[11px] font-semibold text-slate-500 mt-0.5">
@@ -54,7 +54,7 @@ export function InTheMediaSection() {
                     </div>
                   </div>
 
-                  <span className="shrink-0 text-xs font-semibold text-red-700 text-right">
+                  <span className="shrink-0 text-sm font-semibold text-red-700 text-right">
                     {t(article.category)}
                   </span>
                 </div>
@@ -105,7 +105,7 @@ export function InTheMediaSection() {
                     className="max-h-full max-w-[110px] object-contain"
                   />
                 </div>
-                <span className="text-xs font-bold text-red-100 truncate">
+                <span className="text-sm font-bold text-red-100 truncate">
                   {t(selectedArticle.outlet)}
                 </span>
               </div>
@@ -119,7 +119,7 @@ export function InTheMediaSection() {
               </button>
             </div>
             <div className="p-6 sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+              <p className="text-sm font-bold uppercase tracking-wider text-red-700">
                 {t(selectedArticle.date)} · {t(selectedArticle.category)}
               </p>
               <h3 className="mt-3 text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
@@ -141,7 +141,7 @@ export function InTheMediaSection() {
                 <button
                   type="button"
                   onClick={() => setSelectedArticle(null)}
-                  className="cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
+                  className="cursor-pointer rounded-full bg-red-700 px-5 py-2 text-sm font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200"
                 >
                   {isBn ? 'বন্ধ করুন' : 'Close'}
                 </button>

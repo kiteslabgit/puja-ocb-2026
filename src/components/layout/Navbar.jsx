@@ -89,7 +89,7 @@ export function Navbar({ currentPage, onNavigate }) {
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
-                  className={`text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors ${
+                  className={`text-sm font-semibold whitespace-nowrap transition-colors ${
                     scrolled ? 'text-red-700' : 'text-red-50'
                   }`}
                 >
@@ -179,7 +179,7 @@ export function Navbar({ currentPage, onNavigate }) {
                       setMoreOpen(false);
                       document.getElementById('footer-map')?.scrollIntoView({ behavior: 'smooth' });
                     }}
-                    className="block rounded-xl px-3.5 py-2 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
+                    className="block rounded-xl px-3.5 py-2 text-sm font-bold text-red-700 hover:bg-red-50 transition-colors"
                   >
                     {isBn ? 'অবস্থান ও মানচিত্র' : 'Venue & Map'}
                   </a>
@@ -204,7 +204,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 lang="bn"
                 title="বাংলায় দেখুন"
                 onClick={() => setLang('bn')}
-                className={`font-bn cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-xs sm:text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                className={`font-bn cursor-pointer inline-flex h-8 items-center justify-center rounded-full px-2 sm:px-3.5 text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
                   lang === 'bn'
                     ? scrolled
                       ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
@@ -222,7 +222,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 lang="en"
                 title="Switch to English"
                 onClick={() => setLang('en')}
-                className={`font-en cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-xs sm:text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                className={`font-en cursor-pointer inline-flex h-8 items-center justify-center rounded-full px-2 sm:px-3.5 text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
                   lang === 'en'
                     ? scrolled
                       ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
@@ -295,12 +295,12 @@ export function Navbar({ currentPage, onNavigate }) {
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-red-700 hover:text-red-800"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-red-700 hover:text-red-800"
               >
                 <span>{t(FOOTER_CONTENT.socialLabels.website)}</span>
                 <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
               </a>
-              <div className="flex items-center gap-3 text-xs font-semibold">
+              <div className="flex items-center gap-3 text-sm font-semibold">
                 <a
                   href={RESOURCES.facebookPageUrl}
                   target="_blank"

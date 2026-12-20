@@ -107,7 +107,7 @@ export function VideoGallerySection() {
                     setShowAll(false);
                     setActiveIdx(null);
                   }}
-                  className={`cursor-pointer inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
+                  className={`cursor-pointer inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                     active
                       ? 'bg-red-700 text-white border-red-700 shadow-sm'
                       : 'bg-white text-slate-700 border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
@@ -146,7 +146,7 @@ export function VideoGallerySection() {
               href={VIDEO_GALLERY_META.channel.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out whitespace-nowrap"
             >
               <span>{isBn ? 'ইউটিউব চ্যানেল' : 'YouTube Channel'}</span>
               <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
@@ -169,7 +169,7 @@ export function VideoGallerySection() {
                 setQuery('');
                 setShowAll(false);
               }}
-              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-red-800 transition-colors"
+              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-sm font-bold text-white hover:bg-red-800 transition-colors"
             >
               {isBn ? 'সকল ভিডিও দেখুন' : 'Reset Filters'}
             </button>
@@ -236,7 +236,7 @@ export function VideoGallerySection() {
                       <button
                         type="button"
                         onClick={() => setActiveIdx(idx)}
-                        className="cursor-pointer inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-red-700 hover:text-red-800 transition-colors"
+                        className="cursor-pointer inline-flex items-center gap-1.5 text-sm font-bold text-red-700 hover:text-red-800 transition-colors"
                       >
                         <Play className="w-3.5 h-3.5 fill-current" />
                         <span>{isBn ? 'ভিডিও দেখুন' : 'Watch Video'}</span>
@@ -246,7 +246,7 @@ export function VideoGallerySection() {
                         href={video.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-red-700 transition-colors"
+                        className="inline-flex items-center gap-1 text-sm font-semibold text-slate-500 hover:text-red-700 transition-colors"
                       >
                         <span>{isBn ? 'ইউটিউব' : 'YouTube'}</span>
                         <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
@@ -302,7 +302,7 @@ export function VideoGallerySection() {
           >
             {/* Modal Header */}
             <div className="flex items-center justify-between gap-3 border-b border-white/15 px-5 py-3.5 text-white">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-red-100 min-w-0">
+              <div className="flex items-center gap-2.5 text-sm font-semibold text-red-100 min-w-0">
                 <span className="shrink-0 tabular-nums">
                   {formatDigits(activeIdx + 1, lang)} / {formatDigits(filteredVideos.length, lang)}
                 </span>
@@ -341,7 +341,7 @@ export function VideoGallerySection() {
                 <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
                   {t(activeVideo.title)}
                 </h3>
-                <p className="mt-1 text-xs text-white/80">
+                <p className="mt-1 text-sm text-white/80">
                   {t(VIDEO_GALLERY_META.channel.name)} · {t(activeVideo.duration)} ·{' '}
                   {t(activeVideo.publishDate)}
                 </p>
@@ -379,7 +379,7 @@ export function VideoGallerySection() {
                   href={activeVideo.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-bold text-red-700 hover:bg-red-50 transition-colors"
                 >
                   <span>{isBn ? 'ইউটিউবে দেখুন' : 'Watch on YouTube'}</span>
                   <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />

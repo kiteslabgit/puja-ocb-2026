@@ -50,7 +50,7 @@ export function MediaGallerySection() {
                   setActiveCategory(cat.id);
                   setLightboxIdx(null);
                 }}
-                className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
+                className={`cursor-pointer rounded-full px-4 py-2 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                   active
                     ? 'bg-red-700 text-white border-red-700 shadow-sm'
                     : 'bg-white text-slate-700 border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
@@ -91,7 +91,7 @@ export function MediaGallerySection() {
                 <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
                   {t(item.title)}
                 </h3>
-                <p className="mt-1 text-xs sm:text-sm text-white/80 line-clamp-2">
+                <p className="mt-1 text-sm text-white/80 line-clamp-2">
                   {t(item.caption)}
                 </p>
               </div>
@@ -114,7 +114,7 @@ export function MediaGallerySection() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b border-white/15 px-5 py-3.5 text-white">
-              <span className="text-xs font-semibold text-red-100">
+              <span className="text-sm font-semibold text-red-100">
                 {formatDigits(lightboxIdx + 1, lang)} / {formatDigits(items.length, lang)} ·{' '}
                 {t(activePhoto.year)}
               </span>

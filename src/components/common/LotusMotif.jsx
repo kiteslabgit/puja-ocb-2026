@@ -109,7 +109,7 @@ export function SectionLotusBadge({ light = false, whiteBg = false, className = 
 
   return (
     <div
-      className={`inline-flex items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
+      className={`inline-flex items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-sm font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
     >
       <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
       <span>{t(SITE_META.sectionBadge)}</span>

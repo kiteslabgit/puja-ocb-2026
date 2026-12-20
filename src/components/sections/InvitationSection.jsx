@@ -76,7 +76,7 @@ export function InvitationSection() {
 
             {/* Organizers */}
             <div>
-              <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-red-700 mb-7">
+              <p className="text-center text-sm font-bold uppercase tracking-[0.18em] text-red-700 mb-7">
                 {t(INVITATION_CONTENT.hostsHeading)}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -89,7 +89,7 @@ export function InvitationSection() {
                     <h3 className="text-base font-bold text-slate-900 leading-snug">
                       {t(host.name)}
                     </h3>
-                    <p className="mt-1.5 text-xs sm:text-[13px] leading-relaxed text-slate-600">
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
                       {t(host.role)}
                     </p>
                   </div>

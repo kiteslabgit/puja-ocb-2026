@@ -47,8 +47,8 @@ export function ScheduleSection() {
                       key={idx}
                       className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 rounded-xl bg-red-800/60 px-4 py-2.5 ring-1 ring-white/12"
                     >
-                      <dt className="text-xs font-medium text-white/80">{t(row.label)}</dt>
-                      <dd className="text-xs sm:text-sm font-bold text-white">{t(row.value)}</dd>
+                      <dt className="text-sm font-medium text-white/80">{t(row.label)}</dt>
+                      <dd className="text-sm font-bold text-white">{t(row.value)}</dd>
                     </div>
                   ))}
                 </dl>
@@ -65,7 +65,7 @@ export function ScheduleSection() {
 
             {/* Special Coupon Notice Card */}
             <div className="rounded-3xl bg-red-50 p-6 sm:p-7 ring-1 ring-red-700/15 shadow-xs">
-              <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+              <p className="text-sm font-bold uppercase tracking-wider text-red-700">
                 {t(SCHEDULE_CONTENT.specialNotice.label)}
               </p>
               <h3 className="mt-1.5 text-lg font-bold text-slate-900">
@@ -74,7 +74,7 @@ export function ScheduleSection() {
               <p className="mt-3.5 text-sm sm:text-[15px] leading-relaxed text-slate-700 font-medium">
                 {t(SCHEDULE_CONTENT.specialNotice.text)}
               </p>
-              <p className="mt-4 pt-3 border-t border-red-700/15 text-xs font-bold text-red-700">
+              <p className="mt-4 pt-3 border-t border-red-700/15 text-sm font-bold text-red-700">
                 {t(SCHEDULE_CONTENT.specialNotice.windowNote)}
               </p>
             </div>
@@ -97,7 +97,7 @@ export function ScheduleSection() {
                       role="tab"
                       aria-selected={active}
                       onClick={() => setDayFilter(f.id)}
-                      className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
+                      className={`cursor-pointer rounded-full px-4 py-2 text-sm font-semibold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                         active
                           ? 'bg-red-700 text-white shadow-sm'
                           : 'text-slate-700 hover:bg-red-50 hover:text-red-700'
@@ -125,7 +125,7 @@ export function ScheduleSection() {
                     {/* Symmetrical 4-Line Time & Stacked Date Column */}
                     <div className="sm:w-56 shrink-0">
                       <div
-                        className={`inline-block whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-bold ${
+                        className={`inline-block whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-bold ${
                           ev.highlight
                             ? 'bg-red-700 text-white shadow-sm'
                             : 'bg-red-50 text-red-700 border border-red-700/20'
@@ -133,7 +133,7 @@ export function ScheduleSection() {
                       >
                         {t(ev.time)}
                       </div>
-                      <div className="mt-2.5 space-y-0.5 text-xs font-semibold leading-snug">
+                      <div className="mt-2.5 space-y-0.5 text-sm font-semibold leading-snug">
                         <p className="text-slate-700">{t(ev.gregorianDate)}</p>
                         <p className="text-red-700">{t(ev.bengaliDate)}</p>
                         <p className="text-slate-500">{t(ev.weekday)}</p>
@@ -142,7 +142,7 @@ export function ScheduleSection() {
 
                     {/* Ceremony Details */}
                     <div className="flex-1 min-w-0">
-                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold mb-1">
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold mb-1">
                         <span className="text-red-700 uppercase tracking-wider">
                           {formatDigits(String(idx + 1).padStart(2, '0'), lang)} · {t(ev.category)}
                         </span>

@@ -104,7 +104,7 @@ export function MantrasSection() {
           <button
             type="button"
             onClick={() => setShowSimpleGuide((v) => !v)}
-            className={`cursor-pointer rounded-full px-4 py-2 text-xs font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
+            className={`cursor-pointer rounded-full px-4 py-2 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
               showSimpleGuide
                 ? 'bg-white text-red-700 border-white shadow-xs'
                 : 'bg-red-800/60 text-white/95 border-white/25 hover:bg-red-800'
@@ -123,7 +123,7 @@ export function MantrasSection() {
             >
               <Minus className="w-3.5 h-3.5" />
             </button>
-            <span className="px-2.5 text-xs font-bold text-white">
+            <span className="px-2.5 text-sm font-bold text-white">
               {isBn ? 'অ' : 'Aa'}
             </span>
             <button
@@ -150,7 +150,7 @@ export function MantrasSection() {
                   <h3 className="text-base font-bold text-slate-900">
                     {t(mantra.tabLabel)}
                   </h3>
-                  <p className="text-xs font-semibold text-red-700 mt-0.5">
+                  <p className="text-sm font-semibold text-red-700 mt-0.5">
                     {t(mantra.subtitle)}
                   </p>
                 </div>
@@ -158,7 +158,7 @@ export function MantrasSection() {
                 <button
                   type="button"
                   onClick={() => handleCopy(mantra)}
-                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out"
+                  className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out"
                 >
                   {copiedId === mantra.id ? (
                     <>
@@ -205,7 +205,7 @@ export function MantrasSection() {
                     </div>
 
                     {showSimpleGuide && (
-                      <div className="mt-4 pt-4 border-t border-slate-200 font-en italic text-xs sm:text-sm text-slate-600 space-y-1">
+                      <div className="mt-4 pt-4 border-t border-slate-200 font-en italic text-sm text-slate-600 space-y-1">
                         {mantra.simplePronunciationLines.map((line, i) => (
                           <p key={i}>{line}</p>
                         ))}
@@ -216,7 +216,7 @@ export function MantrasSection() {
 
                 {/* Devotional Meaning */}
                 <div className="mt-6 rounded-2xl bg-slate-50 px-6 py-5 ring-1 ring-slate-200">
-                  <p className="text-xs font-bold uppercase tracking-wider text-red-700 mb-2">
+                  <p className="text-sm font-bold uppercase tracking-wider text-red-700 mb-2">
                     {isBn ? 'ভাবার্থ' : 'Devotional Meaning'}
                   </p>
                   <p className="text-sm sm:text-[15px] leading-relaxed text-slate-700">

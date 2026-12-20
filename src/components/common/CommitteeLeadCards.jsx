@@ -40,10 +40,10 @@ export function CommitteeLeadCards() {
             <h3 className="text-lg font-bold text-slate-900 leading-snug">
               {t(member.name)}
             </h3>
-            <p className="mt-1.5 text-xs sm:text-sm font-semibold text-red-700 leading-relaxed">
+            <p className="mt-1.5 text-sm font-semibold text-red-700 leading-relaxed">
               {t(member.role)}
             </p>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-sm text-slate-500">
               {t(member.org)}
             </p>
           </div>

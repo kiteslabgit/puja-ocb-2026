@@ -72,7 +72,7 @@ export function PublicationsSection() {
                   key={cat.id}
                   type="button"
                   onClick={() => setCategory(cat.id)}
-                  className={`cursor-pointer rounded-full px-4 py-2 text-xs sm:text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
+                  className={`cursor-pointer rounded-full px-4 py-2 text-sm font-semibold border transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
                     active
                       ? 'bg-red-700 text-white border-red-700 shadow-sm'
                       : 'bg-slate-50 text-slate-700 border-slate-200/80 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20'
@@ -111,7 +111,7 @@ export function PublicationsSection() {
                 setCategory('all');
                 setQuery('');
               }}
-              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-xs font-bold text-white hover:bg-red-800 transition-colors"
+              className="mt-4 cursor-pointer rounded-full bg-red-700 px-5 py-2 text-sm font-bold text-white hover:bg-red-800 transition-colors"
             >
               {isBn ? 'সকল প্রকাশনা দেখুন' : 'Reset Filters'}
             </button>
@@ -142,7 +142,7 @@ export function PublicationsSection() {
                     >
                       {t(pub.title)}
                     </h3>
-                    <p className="mt-1.5 text-xs font-medium text-white/85 line-clamp-2">
+                    <p className="mt-1.5 text-sm font-medium text-white/85 line-clamp-2">
                       {t(pub.subtitle)}
                     </p>
                   </div>
@@ -155,7 +155,7 @@ export function PublicationsSection() {
 
                 {/* Card Details & Actions */}
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-xs font-semibold text-red-700">{t(pub.editor)}</p>
+                  <p className="text-sm font-semibold text-red-700">{t(pub.editor)}</p>
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600 flex-1">
                     {t(pub.synopsis)}
                   </p>
@@ -164,14 +164,14 @@ export function PublicationsSection() {
                     <button
                       type="button"
                       onClick={() => openReader(pub)}
-                      className="cursor-pointer inline-flex items-center justify-center rounded-full bg-red-700 px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-xs hover:bg-red-800 active:scale-[0.98] transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40"
+                      className="cursor-pointer inline-flex items-center justify-center rounded-full bg-red-700 px-4 py-2.5 text-sm font-bold text-white shadow-xs hover:bg-red-800 active:scale-[0.98] transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40"
                     >
                       {isBn ? 'অনলাইনে পড়ুন' : 'Read Online'}
                     </button>
                     <a
                       href={pub.pdfUrl}
                       download
-                      className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 hover:border-red-700/40 active:scale-[0.98] transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40"
+                      className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 hover:border-red-700/40 active:scale-[0.98] transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40"
                     >
                       <Download className="w-4 h-4 shrink-0" />
                       <span>{isBn ? 'পিডিএফ' : 'Download PDF'}</span>
@@ -203,7 +203,7 @@ export function PublicationsSection() {
                 <h3 className="text-base sm:text-lg font-bold truncate">
                   {t(readingPub.title)}
                 </h3>
-                <p className="text-xs text-red-100 truncate">
+                <p className="text-sm text-red-100 truncate">
                   {t(readingPub.subtitle)} · {t(readingPub.yearLabel)}
                 </p>
               </div>
@@ -212,7 +212,7 @@ export function PublicationsSection() {
                 <a
                   href={readingPub.pdfUrl}
                   download
-                  className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
+                  className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-red-700 hover:bg-red-50 transition-colors"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>{isBn ? 'পিডিএফ ডাউনলোড' : 'Download PDF'}</span>
@@ -235,7 +235,7 @@ export function PublicationsSection() {
                   key={idx}
                   type="button"
                   onClick={() => setPageIdx(idx)}
-                  className={`cursor-pointer shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`cursor-pointer shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold transition-colors ${
                     pageIdx === idx
                       ? 'bg-red-700 text-white'
                       : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-red-50 hover:text-red-700'
@@ -253,7 +253,7 @@ export function PublicationsSection() {
                 const bodyLines = pg.body[lang] ?? pg.body.en;
                 return (
                   <div className="mx-auto max-w-2xl">
-                    <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+                    <p className="text-sm font-bold uppercase tracking-wider text-red-700">
                       {isBn
                         ? `অধ্যায় ${formatDigits(pageIdx + 1, lang)}`
                         : `Section ${pageIdx + 1}`}{' '}
@@ -279,13 +279,13 @@ export function PublicationsSection() {
                 type="button"
                 disabled={pageIdx === 0}
                 onClick={() => setPageIdx((i) => Math.max(0, i - 1))}
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs sm:text-sm font-bold text-slate-700 border border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/25 active:scale-[0.98] transition-all duration-200 disabled:opacity-40"
+                className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-bold text-slate-700 border border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/25 active:scale-[0.98] transition-all duration-200 disabled:opacity-40"
               >
                 <ChevronLeft className="w-4 h-4" />
                 <span>{isBn ? 'পূর্ববর্তী' : 'Previous'}</span>
               </button>
 
-              <span className="text-xs font-bold text-slate-500">
+              <span className="text-sm font-bold text-slate-500">
                 {formatDigits(pageIdx + 1, lang)} /{' '}
                 {formatDigits(readingPub.readerPages.length, lang)}
               </span>
@@ -296,7 +296,7 @@ export function PublicationsSection() {
                 onClick={() =>
                   setPageIdx((i) => Math.min(readingPub.readerPages.length - 1, i + 1))
                 }
-                className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-red-700 px-4 py-2 text-xs sm:text-sm font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200 disabled:opacity-40"
+                className="cursor-pointer inline-flex items-center gap-1.5 rounded-full bg-red-700 px-4 py-2 text-sm font-bold text-white hover:bg-red-800 active:scale-[0.98] transition-all duration-200 disabled:opacity-40"
               >
                 <span>{isBn ? 'পরবর্তী' : 'Next'}</span>
                 <ChevronRight className="w-4 h-4" />

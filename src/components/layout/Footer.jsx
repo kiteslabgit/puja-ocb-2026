@@ -72,7 +72,7 @@ export function Footer({ onNavigate }) {
             </p>
 
             <div className="rounded-2xl bg-red-950/55 backdrop-blur-sm p-4 ring-1 ring-white/15">
-              <p className="text-xs font-bold uppercase tracking-wider text-red-50/85 mb-2">
+              <p className="text-sm font-bold uppercase tracking-wider text-red-50/85 mb-2">
                 {t(FOOTER_CONTENT.venueTitle)}
               </p>
               <address className="not-italic text-sm text-white/90 space-y-0.5">
@@ -85,7 +85,7 @@ export function Footer({ onNavigate }) {
             </div>
 
             {/* Clean Text External Links */}
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-semibold">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-sm font-semibold">
               <a
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
@@ -119,7 +119,7 @@ export function Footer({ onNavigate }) {
           {/* Middle Column (3 cols): Quick Links & Devotee Notes */}
           <div className="lg:col-span-3 space-y-6">
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-red-50/85 mb-4">
+              <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-red-50/85 mb-4">
                 {t(FOOTER_CONTENT.quickLinksTitle)}
               </h3>
               <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm font-medium">
@@ -138,10 +138,10 @@ export function Footer({ onNavigate }) {
             </div>
 
             <div className="pt-4 border-t border-white/15">
-              <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-red-50/85 mb-3">
+              <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-red-50/85 mb-3">
                 {t(FOOTER_CONTENT.visitorNoteTitle)}
               </h3>
-              <ul className="space-y-2 text-xs leading-relaxed text-white/85">
+              <ul className="space-y-2 text-sm leading-relaxed text-white/85">
                 {visitorNotes.map((note, idx) => (
                   <li key={idx} className="flex items-start gap-2">
                     <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-white/75 shrink-0" />
@@ -176,14 +176,14 @@ export function Footer({ onNavigate }) {
               </div>
 
               <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 bg-red-950/75">
-                <span className="text-xs text-white/85">
+                <span className="text-sm text-white/85">
                   {isBn ? '২৬ বেইলি রোড, রমনা, ঢাকা-১০০০' : '26 Baily Road, Ramna, Dhaka-1000'}
                 </span>
                 <a
                   href={RESOURCES.venueCoords.mapsDirectionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
                 >
                   <span>{t(FOOTER_CONTENT.directionsCta)}</span>
                   <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
@@ -195,12 +195,12 @@ export function Footer({ onNavigate }) {
 
         {/* Bottom Copyright & Invocation Strip */}
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/80 text-center sm:text-left">
+          <p className="text-sm text-white/80 text-center sm:text-left">
             {t(FOOTER_CONTENT.copyright)}
           </p>
 
           <div className="flex items-center gap-4">
-            <span className="text-xs font-semibold text-red-50/90">
+            <span className="text-sm font-semibold text-red-50/90">
               {t(FOOTER_CONTENT.invocation)}
             </span>
             <button

@@ -107,7 +107,7 @@ export function LivestreamSection() {
                 key={idx}
                 className="flex flex-col justify-center rounded-2xl bg-white px-5 py-4 border border-slate-200 shadow-xs"
               >
-                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-bold">
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-sm font-bold">
                   <span className="text-red-700">{t(slot.time)}</span>
                   <span className="text-slate-600">{t(slot.platform)}</span>
                 </div>
@@ -127,7 +127,7 @@ export function LivestreamSection() {
                 <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-red-700 transition-colors leading-snug">
                   {t(LIVESTREAM_CONTENT.youtube.shortTitle)}
                 </h4>
-                <p className="font-en mt-1 text-xs font-medium text-slate-500 truncate">
+                <p className="font-en mt-1 text-sm font-medium text-slate-500 truncate">
                   {LIVESTREAM_CONTENT.youtube.displayUrl}
                 </p>
               </div>
@@ -144,7 +144,7 @@ export function LivestreamSection() {
                 <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-red-700 transition-colors leading-snug">
                   {t(LIVESTREAM_CONTENT.facebook.shortTitle)}
                 </h4>
-                <p className="font-en mt-1 text-xs font-medium text-slate-500 truncate">
+                <p className="font-en mt-1 text-sm font-medium text-slate-500 truncate">
                   {LIVESTREAM_CONTENT.facebook.displayUrl}
                 </p>
               </div>

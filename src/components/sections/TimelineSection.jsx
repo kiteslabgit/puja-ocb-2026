@@ -21,7 +21,7 @@ export function TimelineSection() {
             <a
               key={m.yearEn}
               href={`#milestone-${m.yearEn.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
-              className={`text-xs sm:text-sm font-bold transition-colors ${
+              className={`text-sm font-bold transition-colors ${
                 m.isCurrent
                   ? 'text-red-700'
                   : 'text-slate-600 hover:text-red-700'
@@ -100,7 +100,7 @@ export function TimelineSection() {
 
                       <div className="p-6 sm:p-7">
                         <p
-                          className={`text-xs font-bold uppercase tracking-[0.16em] ${
+                          className={`text-sm font-bold uppercase tracking-[0.16em] ${
                             item.isCurrent ? 'text-red-100' : 'text-red-700'
                           }`}
                         >

@@ -28,7 +28,7 @@ export function SignificanceSection() {
                 />
               </div>
               <div className="px-4 py-4">
-                <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+                <p className="text-sm font-bold uppercase tracking-wider text-red-700">
                   {isBn ? 'মাঘ শুক্লাপঞ্চমী' : 'Magh Shukla Panchami'}
                 </p>
                 <p className="text-sm font-semibold text-slate-900 mt-0.5">
@@ -67,7 +67,7 @@ export function SignificanceSection() {
               key={sym.key}
               className="rounded-2xl bg-white p-6 shadow-xs ring-1 ring-slate-200 border-t-2 border-red-700 hover:shadow-md transition-all"
             >
-              <p className="text-xs font-bold tracking-[0.2em] text-red-700">
+              <p className="text-sm font-bold tracking-[0.2em] text-red-700">
                 {formatDigits(String(idx + 1).padStart(2, '0'), lang)}
               </p>
               <h3 className="mt-3 text-lg font-bold text-slate-900">

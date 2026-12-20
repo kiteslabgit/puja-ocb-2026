@@ -126,7 +126,7 @@ export function HeroSection() {
               key={idx}
               className="rounded-xl bg-red-950/55 px-4 py-3.5 ring-1 ring-white/15 text-center lg:text-left"
             >
-              <p className="text-xs font-semibold uppercase tracking-wider text-red-50/85">
+              <p className="text-sm font-semibold uppercase tracking-wider text-red-50/85">
                 {t(item.label)}
               </p>
               <p className="mt-1 text-sm sm:text-base font-bold text-white">
