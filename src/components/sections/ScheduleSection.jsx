@@ -29,16 +29,15 @@ export function ScheduleSection() {
             {/* Shukla Panchami Tithi Almanac Card */}
             <div className="overflow-hidden rounded-3xl bg-crimson-mesh text-white shadow-xl ring-1 ring-red-800">
               <div className="p-6 sm:p-8">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-red-100">
-                  {t(SCHEDULE_CONTENT.tithiCard.heading)}
-                </p>
-
-                <div className="mt-4">
+                <div className="space-y-1">
                   <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
                     {t(SCHEDULE_CONTENT.tithiCard.bengaliDate)}
                   </p>
-                  <p className="mt-1 text-sm sm:text-base font-medium text-red-100">
+                  <p className="text-base sm:text-lg font-semibold text-red-50">
                     {t(SCHEDULE_CONTENT.tithiCard.gregorianDate)}
+                  </p>
+                  <p className="text-sm sm:text-base font-medium text-red-100/90">
+                    {t(SCHEDULE_CONTENT.tithiCard.weekday)}
                   </p>
                 </div>
 
@@ -122,11 +121,11 @@ export function ScheduleSection() {
                       : 'ring-slate-200 shadow-xs hover:ring-red-700/25 hover:shadow-md'
                   }`}
                 >
-                  <div className="flex flex-col sm:flex-row sm:items-start gap-4">
-                    {/* Time & Stacked Date Column */}
-                    <div className="sm:w-44 shrink-0">
+                  <div className="flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-5">
+                    {/* Symmetrical 4-Line Time & Stacked Date Column */}
+                    <div className="sm:w-56 shrink-0">
                       <div
-                        className={`inline-block rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-bold ${
+                        className={`inline-block whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-bold ${
                           ev.highlight
                             ? 'bg-red-700 text-white shadow-sm'
                             : 'bg-red-50 text-red-700 border border-red-700/20'
@@ -134,9 +133,10 @@ export function ScheduleSection() {
                       >
                         {t(ev.time)}
                       </div>
-                      <div className="mt-2 space-y-0.5 text-xs font-semibold text-slate-500 leading-snug">
-                        <p>{t(ev.gregorianDate)}</p>
+                      <div className="mt-2.5 space-y-0.5 text-xs font-semibold leading-snug">
+                        <p className="text-slate-700">{t(ev.gregorianDate)}</p>
                         <p className="text-red-700">{t(ev.bengaliDate)}</p>
+                        <p className="text-slate-500">{t(ev.weekday)}</p>
                       </div>
                     </div>
 

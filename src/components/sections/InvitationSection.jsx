@@ -6,6 +6,18 @@ export function InvitationSection() {
   const { lang, t, isBn } = useLanguage();
   const paragraphs = INVITATION_CONTENT.bodyParagraphs[lang];
 
+  const sectionTitle = isBn ? (
+    <>
+      অফিসার্স ক্লাব ঢাকা আয়োজিত{' '}
+      <span className="whitespace-nowrap">বাণী অর্চনা ১৪৩২</span>
+    </>
+  ) : (
+    <>
+      Officers Club Dhaka Presents{' '}
+      <span className="whitespace-nowrap">Bani Archana 1432</span>
+    </>
+  );
+
   return (
     <section id="invitation" className="relative py-20 sm:py-24 bg-white overflow-hidden">
       <div className="pointer-events-none absolute inset-0 bg-lotus-lattice opacity-60" />
@@ -13,7 +25,7 @@ export function InvitationSection() {
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow={t(INVITATION_CONTENT.eyebrow)}
-          title={t(INVITATION_CONTENT.title)}
+          title={sectionTitle}
         />
 
         {/* Formal Ceremonial Invitation Card */}

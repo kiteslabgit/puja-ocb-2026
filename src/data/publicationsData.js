@@ -46,7 +46,7 @@ export const PUBLICATIONS = [
     },
     synopsis: {
       en: 'Commemorating Shukla Panchami 09 Magh 1432 (23 January 2026) with messages from Hon’ble Advisers and Ambassadors, philosophical essays on wisdom, Pushpanjali mantras, and the full cultural program.',
-      bn: '০৯ মাঘ ১৪৩২ (২৩ জানুয়ারি ২০২৬) উপলক্ষে প্রকাশিত বিশেষ স্মরণিকা—মাননীয় উপদেষ্টা ও কূটনীতিকদের বাণী, জ্ঞান-সাহিত্য বিষয়ক প্রবন্ধ, মন্ত্রাবলি ও সম্পূর্ণ অনুষ্ঠানসূচি সমৃদ্ধ।',
+      bn: '০৯ মাঘ ১৪৩২ (২৩ জানুয়ারি ২০২৬) উপলক্ষে প্রকাশিত বিশেষ স্মরণিকা — মাননীয় উপদেষ্টা ও কূটনীতিকদের বাণী, জ্ঞান-সাহিত্য বিষয়ক প্রবন্ধ, মন্ত্রাবলি ও সম্পূর্ণ অনুষ্ঠানসূচি সমৃদ্ধ।',
     },
     readerPages: [
       {
@@ -74,7 +74,7 @@ export const PUBLICATIONS = [
             'The Veena teaches equilibrium: strings pulled too tightly snap, while strings left too loose produce no melody. So too must human intellect balance rigor with empathy, and tradition with fresh imagination.',
           ],
           bn: [
-            'দেবী সরস্বতীর হাতে কোনো অস্ত্র নেই—তাঁর হস্তে শোভিত বীণা, পুস্তক ও অক্ষমালা। এটি প্রমাণ করে যে অজ্ঞানতার অন্ধকার দূর করার শ্রেষ্ঠ শক্তি হলো জ্ঞান, সুর ও সংযম।',
+            'দেবী সরস্বতীর হাতে কোনো অস্ত্র নেই — তাঁর হস্তে শোভিত বীণা, পুস্তক ও অক্ষমালা। এটি প্রমাণ করে যে অজ্ঞানতার অন্ধকার দূর করার শ্রেষ্ঠ শক্তি হলো জ্ঞান, সুর ও সংযম।',
             'বীণার তার খুব শক্ত করে বাঁধলে ছিঁড়ে যায়, আবার ঢিলা রাখলে সুর বাজে না। ঠিক তেমনি মানবজীবনেও যুক্তি ও হৃদয়াবেগের সুষম সমন্বয়েই জন্ম নেয় পরিপূর্ণ প্রজ্ঞা ও সৃজনশীলতা।',
           ],
         },
@@ -99,11 +99,11 @@ export const PUBLICATIONS = [
         body: {
           en: [
             'Pushpanjali Mantra: Oṁ namaḥ bhadrakālyai namo nityaṁ sarasvatyai namo namaḥ, veda-vedāṅga-vedānta-vidyāsthānebhya eva ca. Eṣa sacandana-puṣpa-bilvapatrāñjaliḥ oṁ sarasvatyai namaḥ.',
-            'Key Timings on Friday, 23 January 2026: Puja Begins 7:30 AM · Pushpanjali & Hatey Khori 9:30 AM · Lamp Lighting 9:50 AM · Discussion 10:00 AM · Prasad 11:30 AM · Cultural Evening 6:30 PM · Appayon 7:30–10:00 PM.',
+            'Key Timings on Friday, 23 January 2026: Puja Begins 7:30 AM · Pushpanjali & Hatey Khori 9:30 AM · Lamp Lighting 9:50 AM · Discussion 10:00 AM · Prasad 11:30 AM · Cultural Evening 6:30 PM · Appayon 7:30 PM – 10:00 PM.',
           ],
           bn: [
             'পুষ্পাঞ্জলি মন্ত্র: ওঁ নমঃ ভদ্রকাল্যৈ নমো নিত্যং সরস্বত্যৈ নমো নমঃ, বেদবেদাঙ্গবেদান্তবিদ্যাস্থানেভ্য এব চ। এষ সচন্দনপুষ্পবিল্বপত্রাঞ্জলিঃ ওঁ সরস্বত্যৈ নমঃ।।',
-            '২৩ জানুয়ারি ২০২৬ শুক্রবারের প্রধান সময়সূচি: পূজারম্ভ সকাল ৭:৩০ · পুষ্পাঞ্জলি ও হাতেখড়ি সকাল ৯:৩০ · প্রদীপ প্রজ্বলন সকাল ৯:৫০ · আলোচনা সকাল ১০:০০ · প্রসাদ বেলা ১১:৩০ · সাংস্কৃতিক অনুষ্ঠান সন্ধ্যা ৬:৩০ · আপ্যায়ন সন্ধ্যা ৭:৩০–১০:০০ মি.।',
+            '২৩ জানুয়ারি ২০২৬ শুক্রবারের প্রধান সময়সূচি: পূজারম্ভ সকাল ৭:৩০ মি. · পুষ্পাঞ্জলি ও হাতেখড়ি সকাল ৯:৩০ মি. · প্রদীপ প্রজ্বলন সকাল ৯:৫০ মি. · আলোচনা সকাল ১০:০০ টা · প্রসাদ বেলা ১১:৩০ মি. · সাংস্কৃতিক অনুষ্ঠান সন্ধ্যা ৬:৩০ মি. · আপ্যায়ন সন্ধ্যা ৭:৩০ মি. – ১০:০০ মি.।',
           ],
         },
       },
@@ -188,7 +188,7 @@ export const PUBLICATIONS = [
     },
     synopsis: {
       en: 'Unveiled during the memorable February 2025 Bani Archana ceremony at Officers Club Dhaka, pairing devotional literature with community solidarity.',
-      bn: 'ফেব্রুয়ারি ২০২৫-এ অফিসার্স ক্লাব ঢাকায় উন্মোচিত ‘মঙ্গলালোক ১৪৩১’—আধ্যাত্মিক প্রবন্ধ, মানবিক সহমর্মিতা ও শিশুদের চিত্রাঙ্কন সংকলন।',
+      bn: 'ফেব্রুয়ারি ২০২৫-এ অফিসার্স ক্লাব ঢাকায় উন্মোচিত ‘মঙ্গলালোক ১৪৩১’ — আধ্যাত্মিক প্রবন্ধ, মানবিক সহমর্মিতা ও শিশুদের চিত্রাঙ্কন সংকলন।',
     },
     readerPages: [
       {
@@ -214,7 +214,7 @@ export const PUBLICATIONS = [
             'Officers Club Dhaka proudly carries forward this luminous civic tradition in the heart of Ramna.',
           ],
           bn: [
-            'প্রাচীন পাল যুগের ভাস্কর্য থেকে শুরু করে বাংলার পাঠশালা ও ঢাকা বিশ্ববিদ্যালয়ের ঐতিহ্যবাহী উৎসব—সরস্বতী পূজা বাঙালির জ্ঞান ও শিল্পপ্রীতির অনন্য নিদর্শন।',
+            'প্রাচীন পাল যুগের ভাস্কর্য থেকে শুরু করে বাংলার পাঠশালা ও ঢাকা বিশ্ববিদ্যালয়ের ঐতিহ্যবাহী উৎসব — সরস্বতী পূজা বাঙালির জ্ঞান ও শিল্পপ্রীতির অনন্য নিদর্শন।',
             'রমনার প্রাণকেন্দ্রে অফিসার্স ক্লাব ঢাকা সেই ঐতিহ্যকে পরম যত্নে লালন করে চলেছে।',
           ],
         },
@@ -244,7 +244,7 @@ export const PUBLICATIONS = [
     },
     synopsis: {
       en: 'Published when Basant Panchami aligned with Pohela Falgun on 14 February 2024 — featuring essays on Raga Basant, spring poetry, and ethical leadership.',
-      bn: '১৪ ফেব্রুয়ারি ২০২৪-এ বসন্তপঞ্চমী ও পহেলা ফাল্গুনের মিলনতিথিতে প্রকাশিত—রাগ বসন্ত, ঋতুরাজের কবিতা ও নৈতিক নেতৃত্ব বিষয়ক সংকলন।',
+      bn: '১৪ ফেব্রুয়ারি ২০২৪-এ বসন্তপঞ্চমী ও পহেলা ফাল্গুনের মিলনতিথিতে প্রকাশিত — রাগ বসন্ত, ঋতুরাজের কবিতা ও নৈতিক নেতৃত্ব বিষয়ক সংকলন।',
     },
     readerPages: [
       {

@@ -83,8 +83,8 @@ export const VIDEO_GALLERY_META = {
     {
       id: 'coverage',
       label: {
-        en: 'Full Event Coverage (Parts 1–12)',
-        bn: 'পূর্ণাঙ্গ অনুষ্ঠান ধারাবাহিক (পর্ব ১–১২)',
+        en: 'Full Event Coverage (Parts 1 – 12)',
+        bn: 'পূর্ণাঙ্গ অনুষ্ঠান ধারাবাহিক (পর্ব ১ – ১২)',
       },
       shortLabel: {
         en: 'Event Coverage',

@@ -92,7 +92,7 @@ export const HERO_CONTENT = {
     },
     {
       label: { en: 'Pushpanjali & Hatey Khori', bn: 'পুষ্পাঞ্জলি ও হাতেখড়ি' },
-      value: { en: '23 Jan · 09:30 AM', bn: '২৩ জানুয়ারি · সকাল ৯:৩০ টা' },
+      value: { en: '23 Jan · 09:30 AM', bn: '২৩ জানুয়ারি · সকাল ৯:৩০ মি.' },
     },
     {
       label: { en: 'Discussion Session', bn: 'আলোচনা অনুষ্ঠান' },
@@ -111,8 +111,8 @@ export const INVITATION_CONTENT = {
     bn: 'আমন্ত্রণপত্র · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Bani Archana 1432 — Officers Club Dhaka',
-    bn: 'বাণী অর্চনা ১৪৩২ — অফিসার্স ক্লাব ঢাকা',
+    en: 'Officers Club Dhaka Presents Bani Archana 1432',
+    bn: 'অফিসার্স ক্লাব ঢাকা আয়োজিত বাণী অর্চনা ১৪৩২',
   },
   invocation: {
     en: 'Oṁ Śrī Śrī Sarasvatyai Namaḥ',
@@ -174,8 +174,8 @@ export const SCHEDULE_CONTENT = {
     bn: 'অনুষ্ঠানসূচি ও তিথি · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Puja Schedule & Shukla Panchami Tithi',
-    bn: 'অনুষ্ঠানসূচি (১৪৩২ / ২০২৬) ও শুক্লাপঞ্চমী তিথি',
+    en: 'Shukla Panchami Tithi & Puja Schedule',
+    bn: 'শুক্লাপঞ্চমী তিথি ও অনুষ্ঠানসূচি',
   },
   subtitle: {
     en: 'Two days of sacred ritual, reflection, prasad, and cultural harmony at Officers Club Dhaka.',
@@ -191,34 +191,34 @@ export const SCHEDULE_CONTENT = {
     { id: 'puja', label: { en: '23 Jan · 09 Magh', bn: '২৩ জানুয়ারি · ০৯ মাঘ' } },
   ],
   tithiCard: {
-    heading: {
-      en: 'Shukla Panchami Almanac (Dhaka)',
-      bn: 'শুক্লাপঞ্চমী তিথি পঞ্জিকা (ঢাকা)',
-    },
     bengaliDate: {
       en: '09 Magh 1432 Bangabda',
       bn: '০৯ মাঘ ১৪৩২ বঙ্গাব্দ',
     },
     gregorianDate: {
-      en: 'Friday, 23 January 2026',
-      bn: 'শুক্রবার, ২৩ জানুয়ারি ২০২৬ খ্রিস্টাব্দ',
+      en: '23 January 2026',
+      bn: '২৩ জানুয়ারি ২০২৬ খ্রিস্টাব্দ',
+    },
+    weekday: {
+      en: 'Friday',
+      bn: 'শুক্রবার',
     },
     details: [
       {
-        label: { en: 'Tithi Begins', bn: 'তিথি আরম্ভ' },
-        value: { en: '23 Jan 2026 · 02:28 AM (BST)', bn: '২৩ জানুয়ারি ২০২৬ · রাত ২:২৮ মি.' },
+        label: { en: 'Lunar Phase & Paksha', bn: 'পক্ষ ও তিথি' },
+        value: { en: 'Magh Shukla Paksha · Panchami', bn: 'মাঘ শুক্লপক্ষ · শ্রীপঞ্চমী' },
       },
       {
-        label: { en: 'Tithi Ends', bn: 'তিথি সমাপ্তি' },
-        value: { en: '24 Jan 2026 · 01:46 AM (BST)', bn: '২৪ জানুয়ারি ২০২৬ · রাত ১:৪৬ মি.' },
+        label: { en: 'Tithi Begins', bn: 'তিথি আরম্ভ' },
+        value: { en: '23 Jan 2026 · 02:28 AM (BST)', bn: '২৩ জানুয়ারি ২০২৬ · রাত ২:২৮ মি.' },
       },
       {
         label: { en: 'Auspicious Forenoon Muhurat', bn: 'পূজা ও অঞ্জলির প্রশস্ত সময়' },
         value: { en: '06:45 AM – 12:30 PM', bn: 'সকাল ৬:৪৫ মি. – বেলা ১২:৩০ মি.' },
       },
       {
-        label: { en: 'Lunar Phase & Paksha', bn: 'পক্ষ ও তিথি' },
-        value: { en: 'Magh Shukla Paksha · Panchami', bn: 'মাঘ শুক্লপক্ষ · শ্রীপঞ্চমী' },
+        label: { en: 'Tithi Ends', bn: 'তিথি সমাপ্তি' },
+        value: { en: '24 Jan 2026 · 01:46 AM (BST)', bn: '২৪ জানুয়ারি ২০২৬ · রাত ১:৪৬ মি.' },
       },
     ],
   },
@@ -230,11 +230,11 @@ export const SCHEDULE_CONTENT = {
     },
     text: {
       en: 'Members are kindly requested to collect complimentary coupons for the Special Cultural Program from the Officers Club Office between 18 and 22 January 2026.',
-      bn: '১৮–২২ জানুয়ারি ২০২৬ তারিখের মধ্যে সদস্যগণকে অফিসার্স ক্লাব অফিস থেকে বিশেষ সাংস্কৃতিক অনুষ্ঠানের সৌজন্য কুপন সংগ্রহ করতে অনুরোধ করা হলো।',
+      bn: '১৮ – ২২ জানুয়ারি ২০২৬ তারিখের মধ্যে সদস্যগণকে অফিসার্স ক্লাব অফিস থেকে বিশেষ সাংস্কৃতিক অনুষ্ঠানের সৌজন্য কুপন সংগ্রহ করতে অনুরোধ করা হলো।',
     },
     windowNote: {
       en: 'Collection Window: 18 – 22 January 2026 · Club Office',
-      bn: 'সংগ্রহের সময়সীমা: ১৮–২২ জানুয়ারি ২০২৬ · অফিসার্স ক্লাব অফিস',
+      bn: 'সংগ্রহের সময়সীমা: ১৮ – ২২ জানুয়ারি ২০২৬ · অফিসার্স ক্লাব অফিস',
     },
   },
   events: [
@@ -242,8 +242,9 @@ export const SCHEDULE_CONTENT = {
       id: 'pratima-sthapon',
       day: 'eve',
       category: { en: 'Sacred Eve', bn: 'পূর্বসন্ধ্যা' },
-      gregorianDate: { en: 'Thu, 22 Jan 2026', bn: '২২ জানুয়ারি ২০২৬ বৃহস্পতিবার' },
+      gregorianDate: { en: '22 January 2026', bn: '২২ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '08 Magh 1432', bn: '০৮ মাঘ ১৪৩২' },
+      weekday: { en: 'Thursday', bn: 'বৃহস্পতিবার' },
       time: { en: '11:00 PM', bn: 'রাত ১১:০০ টা' },
       title: { en: 'Idol Installation (Pratima Sthapon)', bn: 'প্রতিমা স্থাপন' },
       description: {
@@ -256,8 +257,9 @@ export const SCHEDULE_CONTENT = {
       id: 'pujarambha',
       day: 'puja',
       category: { en: 'Morning Ritual', bn: 'প্রাতঃকালীন পূজা' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
       time: { en: '7:30 AM', bn: 'সকাল ৭:৩০ মি.' },
       title: { en: 'Commencement of Puja (Pujarambha)', bn: 'পূজারম্ভ' },
       description: {
@@ -270,9 +272,10 @@ export const SCHEDULE_CONTENT = {
       id: 'pushpanjali',
       day: 'puja',
       category: { en: 'Sacred Offering', bn: 'অঞ্জলি ও বিদ্যা সূচনা' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
-      time: { en: '9:30 AM', bn: 'সকাল ৯:৩০ টা' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
+      time: { en: '9:30 AM', bn: 'সকাল ৯:৩০ মি.' },
       title: { en: 'Pushpanjali & Hatey Khori', bn: 'পুষ্পাঞ্জলি ও হাতেখড়ি' },
       description: {
         en: 'Floral offerings with sandalwood and bel leaves accompanied by Pushpanjali Mantras, alongside the auspicious Hatey Khori initiation for children.',
@@ -284,8 +287,9 @@ export const SCHEDULE_CONTENT = {
       id: 'pradeep-prajjalan',
       day: 'puja',
       category: { en: 'Inauguration', bn: 'উদ্বোধন' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
       time: { en: '9:50 AM', bn: 'সকাল ৯:৫০ মি.' },
       title: { en: 'Ceremonial Lamp Lighting (Pradeep Prajjalan)', bn: 'প্রদীপ প্রজ্বলন' },
       description: {
@@ -298,8 +302,9 @@ export const SCHEDULE_CONTENT = {
       id: 'alochona',
       day: 'puja',
       category: { en: 'Dialogue', bn: 'আলোচনা সভা' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
       time: { en: '10:00 AM', bn: 'সকাল ১০:০০ টা' },
       title: { en: 'Discussion Session & Souvenir Unveiling', bn: 'আলোচনা' },
       description: {
@@ -312,8 +317,9 @@ export const SCHEDULE_CONTENT = {
       id: 'prasad',
       day: 'puja',
       category: { en: 'Community', bn: 'প্রসাদ' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
       time: { en: '11:30 AM', bn: 'বেলা ১১:৩০ মি.' },
       title: { en: 'Prasad Distribution', bn: 'প্রসাদ বিতরণ' },
       description: {
@@ -326,12 +332,13 @@ export const SCHEDULE_CONTENT = {
       id: 'cultural',
       day: 'puja',
       category: { en: 'Evening Arts', bn: 'সাংস্কৃতিক সন্ধ্যা' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
       time: { en: '6:30 PM', bn: 'সন্ধ্যা ৬:৩০ মি.' },
       title: { en: 'Special Cultural Program', bn: 'বিশেষ সাংস্কৃতিক অনুষ্ঠান' },
       description: {
-        en: 'An enchanting evening of devotional music, classical recitals, dance, and Tagore melodies. Complimentary coupon required (collect 18–22 Jan).',
+        en: 'An enchanting evening of devotional music, classical recitals, dance, and Tagore melodies. Complimentary coupon required (collect 18 – 22 Jan).',
         bn: 'দেশের বরেণ্য শিল্পীদের পরিবেশনায় ভক্তিমূলক সংগীত, নৃত্য ও আবৃত্তির বিশেষ সাংস্কৃতিক সন্ধ্যা (সৌজন্য কুপন প্রযোজ্য)।',
       },
       couponRequired: true,
@@ -341,9 +348,10 @@ export const SCHEDULE_CONTENT = {
       id: 'appayon',
       day: 'puja',
       category: { en: 'Fellowship', bn: 'প্রীতিভোজ' },
-      gregorianDate: { en: 'Fri, 23 Jan 2026', bn: '২৩ জানুয়ারি ২০২৬ শুক্রবার' },
+      gregorianDate: { en: '23 January 2026', bn: '২৩ জানুয়ারি ২০২৬' },
       bengaliDate: { en: '09 Magh 1432', bn: '০৯ মাঘ ১৪৩২' },
-      time: { en: '7:30 PM – 10:00 PM', bn: 'সন্ধ্যা ৭:৩০–১০:০০ মি.' },
+      weekday: { en: 'Friday', bn: 'শুক্রবার' },
+      time: { en: '7:30 PM – 10:00 PM', bn: 'সন্ধ্যা ৭:৩০ মি. – ১০:০০ মি.' },
       title: { en: 'Evening Refreshments & Fellowship (Appayon)', bn: 'আপ্যায়ন' },
       description: {
         en: 'Warm hospitality and celebratory dinner bringing club members, dignitaries, and families together.',
@@ -497,12 +505,12 @@ export const LIVESTREAM_CONTENT = {
   },
   slots: [
     {
-      time: { en: '9:30 AM BST', bn: 'সকাল ৯:৩০ টা' },
+      time: { en: '9:30 AM BST', bn: 'সকাল ৯:৩০ মি.' },
       title: { en: 'Pushpanjali & Hatey Khori Live', bn: 'পুষ্পাঞ্জলি ও হাতেখড়ি সরাসরি' },
       platform: { en: 'YouTube & Facebook', bn: 'ইউটিউব ও ফেসবুক' },
     },
     {
-      time: { en: '9:50 AM – 11:30 AM', bn: 'সকাল ৯:৫০ – ১১:৩০ মি.' },
+      time: { en: '9:50 AM – 11:30 AM', bn: 'সকাল ৯:৫০ মি. – ১১:৩০ মি.' },
       title: { en: 'Lamp Lighting & Discussion Session', bn: 'প্রদীপ প্রজ্বলন ও আলোচনা অনুষ্ঠান' },
       platform: { en: 'YouTube & Facebook', bn: 'ইউটিউব ও ফেসবুক' },
     },
@@ -547,7 +555,7 @@ export const MANTRAS_CONTENT = {
   },
   subtitle: {
     en: 'Original Sanskrit sacred verses presented accurately in Bengali script and standard Roman diacritics with devotional meaning for the 9:30 AM Pushpanjali.',
-    bn: 'সকাল ৯:৩০ টায় পুষ্পাঞ্জলি প্রদানের সময় ভক্তদের পাঠের সুবিধার্থে মূল সংস্কৃত মন্ত্রসমূহ শুদ্ধ বাংলা লিপি, প্রমিত রোমান উচ্চারণ ও ভাবার্থসহ উপস্থাপিত হলো।',
+    bn: 'সকাল ৯:৩০ মিনিটে পুষ্পাঞ্জলি প্রদানের সময় ভক্তদের পাঠের সুবিধার্থে মূল সংস্কৃত মন্ত্রসমূহ শুদ্ধ বাংলা লিপি, প্রমিত রোমান উচ্চারণ ও ভাবার্থসহ উপস্থাপিত হলো।',
   },
   items: [
     {
@@ -645,7 +653,7 @@ export const SIGNIFICANCE_CONTENT = {
     ],
     bn: [
       'বাংলার শতাব্দীপ্রাচীন সাংস্কৃতিক ঐতিহ্যে বাণী অর্চনা শিক্ষাপ্রতিষ্ঠান, পরিবার ও নাগরিক সমাজকে শ্বেতশুভ্র পবিত্রতায় একসূত্রে গেঁথে দেয়। রাজধানীর ঐতিহ্যবাহী বেইলি রোডে অবস্থিত অফিসার্স ক্লাব ঢাকায় এই উৎসব সাম্প্রদায়িক সম্প্রীতি, সাংস্কৃতিক সৌহার্দ্য ও জ্ঞানচর্চার এক অনন্য মিলনমেলায় পরিণত হয়েছে।',
-      'শিশুদের জীবনের প্রথম অক্ষরপরিচয় ‘হাতেখড়ি’ এই দিনের অন্যতম হৃদয়স্পর্শী অনুষঙ্গ—যেখানে দেবী সরস্বতীর আশীর্বাদ নিয়ে কচি হাতে খড়িমাটি ছুঁয়ে শুরু হয় আজীবন জ্ঞানান্বেষণের পথচলা।',
+      'শিশুদের জীবনের প্রথম অক্ষরপরিচয় ‘হাতেখড়ি’ এই দিনের অন্যতম হৃদয়স্পর্শী অনুষঙ্গ — যেখানে দেবী সরস্বতীর আশীর্বাদ নিয়ে কচি হাতে খড়িমাটি ছুঁয়ে শুরু হয় আজীবন জ্ঞানান্বেষণের পথচলা।',
     ],
   },
   symbols: [
@@ -662,7 +670,7 @@ export const SIGNIFICANCE_CONTENT = {
       title: { en: 'Kachchhapi Veena', bn: 'কচ্ছপী বীণা (সুর ও ছন্দ)' },
       desc: {
         en: 'The resonant strings of the Veena remind seekers that intellect achieves perfection only when harmonized with art, empathy, and rhythm.',
-        bn: 'বীণার ঝংকার স্মরণ করিয়ে দেয়—প্রজ্ঞা তখনই পূর্ণতা পায় যখন তা শিল্পকলা, সংগীত ও হৃদয়ের সূক্ষ্ম সংবেদনশীলতার সাথে মিলিত হয়।',
+        bn: 'বীণার ঝংকার স্মরণ করিয়ে দেয় — প্রজ্ঞা তখনই পূর্ণতা পায় যখন তা শিল্পকলা, সংগীত ও হৃদয়ের সূক্ষ্ম সংবেদনশীলতার সাথে মিলিত হয়।',
       },
     },
     {
@@ -756,8 +764,8 @@ export const TIMELINE_CONTENT = {
       isCurrent: false,
     },
     {
-      yearEn: '2022–2023',
-      yearBn: '২০২২–২০২৩',
+      yearEn: '2022 – 2023',
+      yearBn: '২০২২ – ২০২৩',
       tag: { en: 'Digital Broadcast Era', bn: 'ডিজিটাল সম্প্রচারের সূচনা' },
       title: {
         en: 'Global Livestreams & Interfaith Cultural Dialogues',
@@ -771,15 +779,15 @@ export const TIMELINE_CONTENT = {
       isCurrent: false,
     },
     {
-      yearEn: '2017–2021',
-      yearBn: '২০১৭–২০২১',
+      yearEn: '2017 – 2021',
+      yearBn: '২০১৭ – ২০২১',
       tag: { en: 'Literary Heritage', bn: 'সাহিত্য ও স্মরণিকা ঐতিহ্য' },
       title: {
         en: 'Golden Literary Era of Mangalalok & Sharadiya Editions',
         bn: '‘মঙ্গলালোক’ ও শারদীয় স্মরণিকার সমৃদ্ধ প্রকাশনা',
       },
       description: {
-        en: 'Regular publication of curated bilingual essays, poetry, and cultural chronicles in Mangalalok (including landmark 1423–1428 editions) preserving the literary voice of Officers Club members.',
+        en: 'Regular publication of curated bilingual essays, poetry, and cultural chronicles in Mangalalok (including landmark 1423 – 1428 editions) preserving the literary voice of Officers Club members.',
         bn: 'ক্লাব সদস্য ও বিশিষ্ট সাহিত্যিকদের প্রবন্ধ, কবিতা ও স্মৃতিকথায় সমৃদ্ধ ‘মঙ্গলালোক’ এবং শারদীয় স্মরণিকা প্রকাশনা নিয়মিত ঐতিহ্যে রূপ নেয়।',
       },
       isCurrent: false,
@@ -932,12 +940,12 @@ export const COMMITTEE_CONTENT = {
     bn: 'পূর্ণাঙ্গ নির্বাহী কমিটি দেখুন',
   },
   pageTitle: {
-    en: 'Officers Club Dhaka — Puja Udjapon Sub-Committee (2024–2026)',
-    bn: 'অফিসার্স ক্লাব ঢাকা — পূজা উদযাপন উপকমিটি (২০২৪–২০২৬)',
+    en: 'Officers Club Dhaka — Puja Udjapon Sub-Committee (2024 – 2026)',
+    bn: 'অফিসার্স ক্লাব ঢাকা — পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬)',
   },
   pageSubtitle: {
-    en: 'Guided by the Executive Committee of Officers Club Dhaka alongside the complete 21-member Puja Udjapon Sub-Committee (2024–2026).',
-    bn: 'অফিসার্স ক্লাব ঢাকার নির্বাহী পরিষদ এবং পূজা উদযাপন উপকমিটি (২০২৪–২০২৬)-এর সম্মানিত ২১ সদস্যের পূর্ণাঙ্গ তালিকা।',
+    en: 'Guided by the Executive Committee of Officers Club Dhaka alongside the complete 21-member Puja Udjapon Sub-Committee (2024 – 2026).',
+    bn: 'অফিসার্স ক্লাব ঢাকার নির্বাহী পরিষদ এবং পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬)-এর সম্মানিত ২১ সদস্যের পূর্ণাঙ্গ তালিকা।',
   },
   patronsLabel: {
     en: 'Officers Club Dhaka Executive Patrons',
@@ -948,8 +956,8 @@ export const COMMITTEE_CONTENT = {
     bn: 'পূজা উদযাপন উপকমিটির মূল নেতৃত্ব',
   },
   rosterLabel: {
-    en: 'Puja Udjapon Sub-Committee (2024–2026) — Full Member List',
-    bn: 'পূজা উদযাপন উপকমিটি (২০২৪–২০২৬) — পূর্ণাঙ্গ সদস্য তালিকা',
+    en: 'Puja Udjapon Sub-Committee (2024 – 2026) — Full Member List',
+    bn: 'পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬) — পূর্ণাঙ্গ সদস্য তালিকা',
   },
   rosterSearchPlaceholder: {
     en: 'Search by name, position, or member no. (e.g. 5319)...',
@@ -1209,8 +1217,8 @@ export const COMMITTEE_CONTENT = {
       title: { en: 'Prasad, Coupon & Hospitality Wing', bn: 'প্রসাদ, কুপন ও আপ্যায়ন পরিষদ' },
       lead: { en: 'Hospitality & Member Services', bn: 'আপ্যায়ন ও সদস্য সেবা দল' },
       scope: {
-        en: 'Prasad distribution (11:30 AM), member coupon desk (18–22 Jan), and evening Appayon.',
-        bn: 'প্রসাদ বিতরণ (বেলা ১১:৩০), সৌজন্য কুপন বিতরণ (১৮–২২ জানুয়ারি) ও নৈশ আপ্যায়ন।',
+        en: 'Prasad distribution (11:30 AM), member coupon desk (18 – 22 Jan), and evening Appayon.',
+        bn: 'প্রসাদ বিতরণ (বেলা ১১:৩০ মি.), সৌজন্য কুপন বিতরণ (১৮ – ২২ জানুয়ারি) ও নৈশ আপ্যায়ন।',
       },
     },
   ],
@@ -1296,7 +1304,7 @@ export const MEDIA_CONTENT = {
       },
       fullSummary: {
         en: 'The Daily Star covered the diplomatic and civic significance of Bani Archana 1432 at Officers Club Dhaka, noting how the Puja Udjapon Sub-Committee paired sacred Shukla Panchami rituals with inclusive public dialogue, the Mangalalok commemorative publication, and open cultural programming for club members and families.',
-        bn: 'অফিসার্স ক্লাব ঢাকায় বাণী অর্চনা ১৪৩২-এর নাগরিক ও কূটনৈতিক তাৎপর্য তুলে ধরে দ্য ডেইলি স্টার জানায়—পূজা উদযাপন উপকমিটির সুশৃঙ্খল আয়োজনে শুক্লাপঞ্চমীর পবিত্র আচার, ‘মঙ্গলালোক’ স্মরণিকা এবং সাংস্কৃতিক সন্ধ্যা সকল শ্রেণির মানুষের মাঝে সৌহার্দ্যের সেতুবন্ধন রচনা করেছে।',
+        bn: 'অফিসার্স ক্লাব ঢাকায় বাণী অর্চনা ১৪৩২-এর নাগরিক ও কূটনৈতিক তাৎপর্য তুলে ধরে দ্য ডেইলি স্টার জানায় — পূজা উদযাপন উপকমিটির সুশৃঙ্খল আয়োজনে শুক্লাপঞ্চমীর পবিত্র আচার, ‘মঙ্গলালোক’ স্মরণিকা এবং সাংস্কৃতিক সন্ধ্যা সকল শ্রেণির মানুষের মাঝে সৌহার্দ্যের সেতুবন্ধন রচনা করেছে।',
       },
     },
     {
@@ -1315,7 +1323,7 @@ export const MEDIA_CONTENT = {
       },
       excerpt: {
         en: 'From early morning Shodashopachara worship and children’s Hatey Khori to the evening classical recital, Officers Club Dhaka continues one of the capital’s most dignified Saraswati Puja traditions.',
-        bn: 'প্রাতঃকালীন পূজা ও শিশুদের হাতেখড়ি থেকে শুরু করে সন্ধ্যার বিশেষ সাংস্কৃতিক অনুষ্ঠান—রাজধানীর অন্যতম সুশৃঙ্খল ও ঐতিহ্যবাহী সরস্বতী পূজার আয়োজন করে চলেছে অফিসার্স ক্লাব ঢাকা।',
+        bn: 'প্রাতঃকালীন পূজা ও শিশুদের হাতেখড়ি থেকে শুরু করে সন্ধ্যার বিশেষ সাংস্কৃতিক অনুষ্ঠান — রাজধানীর অন্যতম সুশৃঙ্খল ও ঐতিহ্যবাহী সরস্বতী পূজার আয়োজন করে চলেছে অফিসার্স ক্লাব ঢাকা।',
       },
       fullSummary: {
         en: 'Reporters highlighted the serene lotus-themed mandap aesthetics, warm hospitality during the 11:30 AM prasad distribution, and the unveiling of the commemorative literary journal Mangalalok, which remains a treasured collectible among club families and literary enthusiasts.',
@@ -1387,12 +1395,12 @@ export const FOOTER_CONTENT = {
     en: [
       'Pushpanjali & Hatey Khori: Fri 23 Jan, 9:30 AM',
       'Prasad Distribution: Fri 23 Jan, 11:30 AM',
-      'Cultural Coupons: Collect 18–22 Jan from Club Office',
+      'Cultural Coupons: Collect 18 – 22 Jan from Club Office',
     ],
     bn: [
-      'পুষ্পাঞ্জলি ও হাতেখড়ি: শুক্রবার ২৩ জানুয়ারি, সকাল ৯:৩০ টা',
+      'পুষ্পাঞ্জলি ও হাতেখড়ি: শুক্রবার ২৩ জানুয়ারি, সকাল ৯:৩০ মি.',
       'প্রসাদ বিতরণ: শুক্রবার ২৩ জানুয়ারি, বেলা ১১:৩০ মি.',
-      'সাংস্কৃতিক কুপন: ১৮–২২ জানুয়ারি ক্লাব অফিস থেকে সংগ্রহযোগ্য',
+      'সাংস্কৃতিক কুপন: ১৮ – ২২ জানুয়ারি ক্লাব অফিস থেকে সংগ্রহযোগ্য',
     ],
   },
   socialLabels: {
