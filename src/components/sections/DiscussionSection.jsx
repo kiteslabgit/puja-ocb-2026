@@ -47,14 +47,14 @@ export function DiscussionSection() {
             <h3 className="text-lg sm:text-xl font-bold text-slate-900">
               {t(DISCUSSION_CONTENT.specialGuestsTitle)}
             </h3>
-            <div className="h-px flex-1 bg-slate-200" />
+            <div className="h-px flex-1 bg-gradient-to-r from-red-700/20 via-red-700/10 to-transparent" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {DISCUSSION_CONTENT.specialGuests.map((guest, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl bg-white p-6 ring-1 ring-slate-200 shadow-xs hover:ring-red-700/25 hover:shadow-md transition-all"
+                className="rounded-2xl bg-gradient-to-br from-red-50/90 via-white to-red-50/55 p-6 border border-red-700/15 shadow-xs hover:border-red-700/30 hover:shadow-md transition-all duration-200"
               >
                 <h4 className="text-lg sm:text-xl font-bold text-slate-900">
                   {t(guest.name)}
@@ -73,14 +73,14 @@ export function DiscussionSection() {
             <h3 className="text-lg sm:text-xl font-bold text-slate-900">
               {t(DISCUSSION_CONTENT.guestsOfHonorTitle)}
             </h3>
-            <div className="h-px flex-1 bg-slate-200" />
+            <div className="h-px flex-1 bg-gradient-to-r from-red-700/20 via-red-700/10 to-transparent" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {DISCUSSION_CONTENT.guestsOfHonor.map((envoy, idx) => (
               <div
                 key={idx}
-                className="flex flex-col justify-between rounded-2xl bg-slate-50 p-6 ring-1 ring-slate-200 hover:bg-white hover:ring-red-700/25 hover:shadow-md transition-all"
+                className="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-red-50/90 via-white to-red-50/55 p-6 border border-red-700/15 shadow-xs hover:border-red-700/30 hover:shadow-md transition-all duration-200"
               >
                 <div>
                   <h4 className="text-base sm:text-lg font-bold text-slate-900 leading-snug">
@@ -101,14 +101,14 @@ export function DiscussionSection() {
             <h3 className="text-lg sm:text-xl font-bold text-slate-900">
               {t(DISCUSSION_CONTENT.addressesTitle)}
             </h3>
-            <div className="h-px flex-1 bg-slate-200" />
+            <div className="h-px flex-1 bg-gradient-to-r from-red-700/20 via-red-700/10 to-transparent" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {DISCUSSION_CONTENT.addresses.map((speaker, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border-l-4 border-red-700 bg-white p-5 sm:p-6 shadow-xs ring-1 ring-slate-200"
+                className="rounded-2xl bg-gradient-to-br from-red-50/90 via-white to-red-50/55 border border-red-700/15 border-l-4 border-l-red-700 p-6 shadow-xs hover:border-red-700/30 hover:border-l-red-700 hover:shadow-md transition-all duration-200"
               >
                 <p className="text-xs font-bold uppercase tracking-wider text-red-700">
                   {t(speaker.role)}

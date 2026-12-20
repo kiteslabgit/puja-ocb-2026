@@ -368,8 +368,8 @@ export const DISCUSSION_CONTENT = {
     bn: 'আলোচনা অনুষ্ঠান · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Distinguished Dignitaries & Speakers',
-    bn: 'আলোচনা অনুষ্ঠান — সম্মানিত অতিথিবৃন্দ ও বক্তাগণ',
+    en: 'Distinguished Guests & Speakers at the Discussion Session',
+    bn: 'আলোচনা অনুষ্ঠানে অংশগ্রহণকারী সম্মানিত অতিথিবৃন্দ ও বক্তাগণ',
   },
   subtitle: {
     en: 'Following the ceremonial lighting of the Mangal Pradeep at 9:50 AM, distinguished national leaders and international envoys will address the gathering on Friday, 23 January 2026.',
