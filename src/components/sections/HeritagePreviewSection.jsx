@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { RESOURCES, SIGNIFICANCE_CONTENT, TIMELINE_CONTENT } from '../../data/siteContent';
-import { LotusIcon } from '../common/LotusMotif';
+import { SectionLotusBadge } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function HeritagePreviewSection({ onOpenHeritagePage }) {
@@ -14,10 +14,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Editorial Summary & CTA (7 cols) */}
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2.5 rounded-full bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-red-700 ring-1 ring-red-700/15 mb-4">
-                <LotusIcon className="w-6 h-4 shrink-0" color="#B91C1C" />
-                <span>{t(TIMELINE_CONTENT.eyebrow)}</span>
-              </div>
+              <SectionLotusBadge whiteBg />
 
               <h2
                 className={`text-2xl sm:text-3xl lg:text-4xl font-bold text-red-700 tracking-tight ${

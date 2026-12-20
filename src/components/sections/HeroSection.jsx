@@ -55,8 +55,8 @@ export function HeroSection() {
             </p>
 
             <h1
-              className={`text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight ${
-                isBn ? 'leading-[1.26]' : 'leading-[1.08]'
+              className={`hero-title-shimmer py-1 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight ${
+                isBn ? 'leading-[1.28]' : 'leading-[1.08]'
               }`}
             >
               {t(HERO_CONTENT.headline)}

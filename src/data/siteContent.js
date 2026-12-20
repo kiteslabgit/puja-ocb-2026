@@ -33,6 +33,10 @@ export const SITE_META = {
     en: 'Officers Club Dhaka',
     bn: 'অফিসার্স ক্লাব ঢাকা',
   },
+  sectionBadge: {
+    en: 'Bani Archana 1432 · Saraswati Puja 2026',
+    bn: 'বাণী অর্চনা ১৪৩২ · শ্রীশ্রী সরস্বতী পূজা ২০২৬',
+  },
   navItems: [
     { id: 'invitation', type: 'section', label: { en: 'Invitation', bn: 'আমন্ত্রণপত্র' } },
     { id: 'schedule', type: 'section', label: { en: 'Schedule & Tithi', bn: 'অনুষ্ঠানসূচি' } },

@@ -1,4 +1,5 @@
 import { useLanguage } from '../../context/LanguageContext';
+import { SITE_META } from '../../data/siteContent';
 
 export function LotusIcon({ className = 'w-8 h-6', color = '#B91C1C' }) {
   return (
@@ -95,23 +96,33 @@ export function LotusSectionWatermark() {
   );
 }
 
+/**
+ * Unified Lotus badge rendered consistently across every section and subpage header.
+ */
+export function SectionLotusBadge({ light = false, whiteBg = false, className = '' }) {
+  const { t } = useLanguage();
+  const surfaceClass = light
+    ? 'bg-white/12 text-red-50 border border-white/25 backdrop-blur-sm'
+    : whiteBg
+      ? 'bg-white text-red-700 border border-red-700/15'
+      : 'bg-red-50 text-red-700 border border-red-700/15';
+
+  return (
+    <div
+      className={`inline-flex items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
+    >
+      <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
+      <span>{t(SITE_META.sectionBadge)}</span>
+    </div>
+  );
+}
+
 export function SectionHeader({ eyebrow, title, subtitle, light = false, align = 'center' }) {
   const { isBn } = useLanguage();
   const isLeft = align === 'left';
   return (
     <div className={isLeft ? 'max-w-3xl text-left' : 'mx-auto max-w-3xl text-center'}>
-      {eyebrow && (
-        <div
-          className={`inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase mb-4 ${
-            light
-              ? 'bg-white/12 text-red-50 ring-1 ring-white/25'
-              : 'bg-red-50 text-red-700 ring-1 ring-red-700/15'
-          }`}
-        >
-          <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
-          <span>{eyebrow}</span>
-        </div>
-      )}
+      {eyebrow !== false && <SectionLotusBadge light={light} />}
 
       <h2
         className={`text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${

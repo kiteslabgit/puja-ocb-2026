@@ -3,7 +3,7 @@ import { Search } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { COMMITTEE_CONTENT, RESOURCES } from '../data/siteContent';
 import { CommitteeLeadCards } from '../components/common/CommitteeLeadCards';
-import { LotusIcon, LotusSectionWatermark, SectionHeader } from '../components/common/LotusMotif';
+import { LotusSectionWatermark, SectionHeader, SectionLotusBadge } from '../components/common/LotusMotif';
 import { ResilientImage } from '../components/common/ResilientImage';
 
 function PatronMonogram({ initials }) {
@@ -79,10 +79,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
         </div>
 
         <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center justify-center gap-2.5 rounded-full bg-white/12 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white ring-1 ring-white/25 backdrop-blur-sm mb-5">
-            <LotusIcon className="w-6 h-4 shrink-0" color="#FFFFFF" />
-            <span>{t(COMMITTEE_CONTENT.eyebrow)}</span>
-          </div>
+          <SectionLotusBadge light />
 
           <h1
             className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
