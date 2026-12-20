@@ -40,8 +40,8 @@ export function HeroSection() {
       {/* Main Content Split: Centered Vertically for Full-Height Scaling on Larger Monitors */}
       <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
-          {/* Left 7 Columns — Sacred Invocation Badge, Headlines & Icon CTAs */}
-          <div className="lg:col-span-7 text-left">
+          {/* Left 7 Columns — Centered Horizontally When Stacked on Smaller Screens, Left-Aligned on Desktop */}
+          <div className="lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left">
             {/* Sacred Invocation Badge with Larger White Lotus */}
             <div className="inline-flex items-center gap-2.5 rounded-full bg-white/12 px-4 py-2 backdrop-blur-md ring-1 ring-white/25 mb-6">
               <LotusIcon className="w-7 h-5 shrink-0" color="#FFFFFF" />
@@ -62,12 +62,12 @@ export function HeroSection() {
               {t(HERO_CONTENT.headline)}
             </h1>
 
-            <p className="mt-6 max-w-2xl text-base sm:text-lg text-white/90 leading-relaxed">
+            <p className="mt-6 mx-auto lg:mx-0 max-w-2xl text-base sm:text-lg text-white/90 leading-relaxed">
               {t(HERO_CONTENT.subheadline)}
             </p>
 
             {/* Dual Icon CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
               <a
                 href="#schedule"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-red-700 shadow-lg hover:bg-red-50 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2 focus-visible:ring-offset-red-800"
@@ -85,9 +85,9 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right 5 Columns — Framed Official Officers Club Puja Photograph */}
-          <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-md lg:max-w-none">
+          {/* Right 5 Columns — Centered Horizontally When Stacked on Smaller Screens */}
+          <div className="lg:col-span-5 flex justify-center lg:block">
+            <div className="relative w-full mx-auto max-w-md sm:max-w-lg lg:max-w-none">
               <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-white/20 via-red-800/75 to-red-950/85 p-2.5 ring-1 ring-white/25 shadow-2xl">
                 <div className="relative aspect-[4/3] sm:aspect-[5/4] overflow-hidden rounded-[1.25rem] bg-red-950">
                   <ResilientImage
@@ -108,13 +108,13 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Bottom Floating Shukla Panchami Tithi Quick Strip */}
+      {/* Bottom Floating Shukla Panchami Tithi Quick Strip (4 Rows on Mobile, 2x2 Tablet, 4 Columns Desktop) */}
       <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8 mt-4">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 rounded-2xl bg-white/10 p-3 sm:p-4 backdrop-blur-md ring-1 ring-white/20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 rounded-2xl bg-white/10 p-3 sm:p-4 backdrop-blur-md ring-1 ring-white/20">
           {HERO_CONTENT.quickTithi.map((item, idx) => (
             <div
               key={idx}
-              className="rounded-xl bg-red-950/55 px-4 py-3 ring-1 ring-white/15"
+              className="rounded-xl bg-red-950/55 px-4 py-3.5 ring-1 ring-white/15 text-center lg:text-left"
             >
               <p className="text-[11px] font-semibold uppercase tracking-wider text-red-50/85">
                 {t(item.label)}

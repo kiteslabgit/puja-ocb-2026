@@ -2,6 +2,7 @@ import { RESOURCES } from '../../data/siteContent';
 
 const SIZE_CLASSES = {
   sm: 'h-11 w-11 p-1.5',
+  nav: 'h-9 w-9 p-1 sm:h-12 sm:w-12 sm:p-1.5',
   md: 'h-12 w-12 p-1.5',
   lg: 'h-14 w-14 p-2',
 };

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Globe, Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { FOOTER_CONTENT, RESOURCES, SITE_META } from '../../data/siteContent';
 import { BrandCrest } from '../common/BrandCrest';
@@ -65,31 +65,57 @@ export function Navbar({ currentPage, onNavigate }) {
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-[5.25rem] items-center justify-between gap-4 xl:gap-6">
-          {/* Left Zone: Brand Crest & Identity */}
-          <div className="flex items-center justify-start shrink-0">
+      <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+        <div className="flex h-[4.5rem] sm:h-[5.25rem] items-center justify-between gap-2 sm:gap-4 xl:gap-6">
+          {/* Left Zone: Mobile Menu Toggler (Leading Edge) + Brand Crest & Identity */}
+          <div className="flex items-center justify-start gap-2 sm:gap-3 min-w-0 shrink">
+            <button
+              type="button"
+              onClick={() => setMobileOpen((prev) => !prev)}
+              aria-label={
+                mobileOpen
+                  ? isBn
+                    ? 'মেনু বন্ধ করুন'
+                    : 'Close navigation menu'
+                  : isBn
+                    ? 'মেনু খুলুন'
+                    : 'Open navigation menu'
+              }
+              aria-expanded={mobileOpen}
+              className={`xl:hidden inline-flex h-9 w-9 sm:h-10 sm:w-10 aspect-square shrink-0 items-center justify-center rounded-full border transition-all duration-200 ease-out active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 ${
+                scrolled
+                  ? 'bg-red-50 text-red-700 border-red-700/20 hover:bg-red-700 hover:text-white hover:border-red-700 focus-visible:ring-red-700/40'
+                  : 'bg-white/15 text-white border-white/25 hover:bg-white hover:text-red-700 hover:border-white focus-visible:ring-white/60'
+              }`}
+            >
+              {mobileOpen ? (
+                <X className="w-4 h-4 sm:w-5 sm:h-5" />
+              ) : (
+                <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
+              )}
+            </button>
+
             <a
               href="/"
               onClick={(e) => handleLinkClick(e, { id: 'top', type: 'section' })}
-              className="flex items-center gap-3.5 group shrink-0 focus:outline-none"
+              className="flex items-center gap-2 sm:gap-3.5 group min-w-0 focus:outline-none"
               aria-label={t(SITE_META.brandTitle)}
             >
               <BrandCrest
                 alt={t(SITE_META.brandSub)}
                 surface={scrolled ? 'light' : 'dark'}
-                size="md"
+                size="nav"
               />
-              <div className={isBn ? 'leading-snug' : 'leading-tight'}>
+              <div className={`min-w-0 ${isBn ? 'leading-snug' : 'leading-tight'}`}>
                 <div
-                  className={`text-base sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
+                  className={`text-[13.5px] sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
                     scrolled ? 'text-red-700' : 'text-white'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
-                  className={`text-sm sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
+                  className={`text-[11.5px] sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
                     scrolled ? 'text-slate-700' : 'text-red-50'
                   }`}
                 >
@@ -188,47 +214,23 @@ export function Navbar({ currentPage, onNavigate }) {
             </div>
           </nav>
 
-          {/* Right Zone: Industry-Standard Autonym Language Selector & Mobile Menu Toggle */}
-          <div className="flex items-center justify-end gap-2.5 shrink-0">
+          {/* Right Zone: Industry-Standard Autonym Language Selector (বাংলা | English) */}
+          <div className="flex items-center justify-end shrink-0">
             <div
               role="group"
               aria-label={isBn ? 'ভাষা নির্বাচন' : 'Language selector'}
-              className={`inline-flex items-center gap-0.5 rounded-full p-1 sm:pl-2.5 border transition-colors duration-200 ${
+              className={`inline-flex items-center gap-0.5 rounded-full p-0.5 sm:p-1 border transition-colors duration-200 ${
                 scrolled
                   ? 'bg-slate-100 border-slate-200'
                   : 'bg-red-950/35 border-white/25 backdrop-blur-md'
               }`}
             >
-              <Globe
-                className={`hidden sm:block w-3.5 h-3.5 shrink-0 mr-1 transition-colors ${
-                  scrolled ? 'text-slate-500' : 'text-red-100/90'
-                }`}
-                aria-hidden="true"
-              />
-              <button
-                type="button"
-                lang="en"
-                title="Switch to English"
-                onClick={() => setLang('en')}
-                className={`font-en cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-3 sm:px-3.5 text-xs font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
-                  lang === 'en'
-                    ? scrolled
-                      ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
-                      : 'bg-white text-red-700 shadow-xs focus-visible:ring-white/80'
-                    : scrolled
-                      ? 'text-slate-700 hover:text-red-700 hover:bg-white/70 focus-visible:ring-red-700/40'
-                      : 'text-white/90 hover:text-white hover:bg-white/12 focus-visible:ring-white/60'
-                }`}
-                aria-pressed={lang === 'en'}
-              >
-                English
-              </button>
               <button
                 type="button"
                 lang="bn"
                 title="বাংলায় দেখুন"
                 onClick={() => setLang('bn')}
-                className={`font-bn cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-3 sm:px-3.5 text-[13px] font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                className={`font-bn cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-[12px] sm:text-[13px] font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
                   lang === 'bn'
                     ? scrolled
                       ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
@@ -241,30 +243,25 @@ export function Navbar({ currentPage, onNavigate }) {
               >
                 বাংলা
               </button>
+              <button
+                type="button"
+                lang="en"
+                title="Switch to English"
+                onClick={() => setLang('en')}
+                className={`font-en cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-[11.5px] sm:text-xs font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                  lang === 'en'
+                    ? scrolled
+                      ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
+                      : 'bg-white text-red-700 shadow-xs focus-visible:ring-white/80'
+                    : scrolled
+                      ? 'text-slate-700 hover:text-red-700 hover:bg-white/70 focus-visible:ring-red-700/40'
+                      : 'text-white/90 hover:text-white hover:bg-white/12 focus-visible:ring-white/60'
+                }`}
+                aria-pressed={lang === 'en'}
+              >
+                English
+              </button>
             </div>
-
-            {/* Mobile & Tablet Hamburger */}
-            <button
-              type="button"
-              onClick={() => setMobileOpen((prev) => !prev)}
-              aria-label={
-                mobileOpen
-                  ? isBn
-                    ? 'মেনু বন্ধ করুন'
-                    : 'Close navigation menu'
-                  : isBn
-                    ? 'মেনু খুলুন'
-                    : 'Open navigation menu'
-              }
-              aria-expanded={mobileOpen}
-              className={`xl:hidden inline-flex h-10 w-10 aspect-square shrink-0 items-center justify-center rounded-full border transition-all duration-200 ease-out active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 ${
-                scrolled
-                  ? 'bg-red-50 text-red-700 border-red-700/20 hover:bg-red-700 hover:text-white hover:border-red-700 focus-visible:ring-red-700/40'
-                  : 'bg-white/15 text-white border-white/25 hover:bg-white hover:text-red-700 hover:border-white focus-visible:ring-white/60'
-              }`}
-            >
-              {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-            </button>
           </div>
         </div>
       </div>
