@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, ExternalLink, Play, Search, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Play, Search, SquareArrowUpRightExit, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { RESOURCES } from '../../data/siteContent';
 import { VIDEO_GALLERY_ITEMS, VIDEO_GALLERY_META } from '../../data/videoGalleryData';
@@ -149,7 +149,7 @@ export function VideoGallerySection() {
               className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-700 hover:text-white hover:border-red-700 active:scale-[0.98] transition-all duration-200 ease-out whitespace-nowrap"
             >
               <span>{isBn ? 'ইউটিউব চ্যানেল' : 'YouTube Channel'}</span>
-              <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+              <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
             </a>
           </div>
         </div>
@@ -249,7 +249,7 @@ export function VideoGallerySection() {
                         className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-red-700 transition-colors"
                       >
                         <span>{isBn ? 'ইউটিউব' : 'YouTube'}</span>
-                        <ExternalLink className="w-3.5 h-3.5" />
+                        <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
                       </a>
                     </div>
                   </div>
@@ -382,7 +382,7 @@ export function VideoGallerySection() {
                   className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-red-700 hover:bg-red-50 transition-colors"
                 >
                   <span>{isBn ? 'ইউটিউবে দেখুন' : 'Watch on YouTube'}</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
                 </a>
               </div>
             </div>

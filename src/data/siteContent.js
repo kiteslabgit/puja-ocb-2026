@@ -492,8 +492,8 @@ export const LIVESTREAM_CONTENT = {
     bn: 'সরাসরি সম্প্রচার · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Watch Bani Archana 1432 Live',
-    bn: 'বাণী অর্চনা ১৪৩২ সরাসরি সম্প্রচার',
+    en: 'Watch Live on YouTube & Facebook',
+    bn: 'ইউটিউব ও ফেসবুকে সরাসরি সম্প্রচার',
   },
   subtitle: {
     en: 'Join our morning Pushpanjali, Discussion Session, and Special Cultural Evening live from Officers Club Dhaka via YouTube and Facebook.',
@@ -505,17 +505,17 @@ export const LIVESTREAM_CONTENT = {
   },
   slots: [
     {
-      time: { en: '9:30 AM BST', bn: 'সকাল ৯:৩০ মি.' },
+      time: { en: '23 January 2026 · 9:30 AM', bn: '২৩ জানুয়ারি ২০২৬ · সকাল ৯:৩০ মি.' },
       title: { en: 'Pushpanjali & Hatey Khori Live', bn: 'পুষ্পাঞ্জলি ও হাতেখড়ি সরাসরি' },
       platform: { en: 'YouTube & Facebook', bn: 'ইউটিউব ও ফেসবুক' },
     },
     {
-      time: { en: '9:50 AM – 11:30 AM', bn: 'সকাল ৯:৫০ মি. – ১১:৩০ মি.' },
+      time: { en: '23 January 2026 · 9:50 AM – 11:30 AM', bn: '২৩ জানুয়ারি ২০২৬ · ৯:৫০ মি. – ১১:৩০ মি.' },
       title: { en: 'Lamp Lighting & Discussion Session', bn: 'প্রদীপ প্রজ্বলন ও আলোচনা অনুষ্ঠান' },
       platform: { en: 'YouTube & Facebook', bn: 'ইউটিউব ও ফেসবুক' },
     },
     {
-      time: { en: '6:30 PM BST', bn: 'সন্ধ্যা ৬:৩০ মি.' },
+      time: { en: '23 January 2026 · 6:30 PM', bn: '২৩ জানুয়ারি ২০২৬ · সন্ধ্যা ৬:৩০ মি.' },
       title: { en: 'Special Cultural Program Broadcast', bn: 'বিশেষ সাংস্কৃতিক অনুষ্ঠান সরাসরি' },
       platform: { en: 'YouTube Live', bn: 'ইউটিউব লাইভ' },
     },
@@ -523,23 +523,21 @@ export const LIVESTREAM_CONTENT = {
   youtube: {
     name: { en: 'Officers Club Puja — Official YouTube', bn: 'অফিসার্স ক্লাব পূজা — অফিসিয়াল ইউটিউব' },
     shortTitle: { en: 'YouTube Channel', bn: 'ইউটিউব চ্যানেল' },
-    handle: { en: '@OfficersClubPuja', bn: 'অফিসার্স ক্লাব পূজা চ্যানেল' },
     url: RESOURCES.youtubeChannelUrl,
     cta: { en: 'Open YouTube Channel', bn: 'ইউটিউব চ্যানেল দেখুন' },
     description: {
-      en: 'High-definition multi-camera coverage of Morning Puja, Pushpanjali chants, keynote speeches, and the evening classical concert.',
-      bn: 'প্রাতঃকালীন পূজা, পুষ্পাঞ্জলি, প্রধান অতিথির ভাষণ এবং সন্ধ্যার বিশেষ সাংস্কৃতিক সন্ধ্যার সরাসরি সম্প্রচার।',
+      en: 'Live Broadcast from the Puja Premises',
+      bn: 'পূজা প্রাঙ্গণ থেকে সরাসরি সম্প্রচার',
     },
   },
   facebook: {
     name: { en: 'Officers Club Dhaka — Facebook Live', bn: 'অফিসার্স ক্লাব ঢাকা — ফেসবুক লাইভ' },
     shortTitle: { en: 'Facebook Official', bn: 'অফিসিয়াল ফেসবুক' },
-    handle: { en: 'facebook.com/officersclubdhaka', bn: 'অফিসার্স ক্লাব ঢাকা পেজ' },
     url: RESOURCES.facebookPageUrl,
     cta: { en: 'Visit Official Facebook', bn: 'ফেসবুক পেজ ভিজিট করুন' },
     description: {
-      en: 'Live broadcast streams, real-time announcements, Hatey Khori highlights, and community photo albums from the Baily Road mandap.',
-      bn: 'বেইলি রোড পূজা প্রাঙ্গণ থেকে সরাসরি ভিডিও, তাৎক্ষণিক ছবির অ্যালবাম, হাতেখড়ি মুহূর্ত এবং উৎসবের সর্বশেষ আপডেট।',
+      en: 'Live Broadcast from the Puja Premises',
+      bn: 'পূজা প্রাঙ্গণ থেকে সরাসরি সম্প্রচার',
     },
   },
 };

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, X } from 'lucide-react';
+import { ArrowUpRight, SquareArrowUpRightExit, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { MEDIA_CONTENT, RESOURCES } from '../../data/siteContent';
 import { SectionHeader } from '../common/LotusMotif';
@@ -136,7 +136,7 @@ export function InTheMediaSection() {
                   className="inline-flex items-center gap-1.5 text-sm font-bold text-red-700 hover:text-red-800"
                 >
                   <span>{isBn ? 'অফিসার্স ক্লাব ওয়েবসাইট' : 'Officers Club Dhaka Portal'}</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <SquareArrowUpRightExit className="w-4 h-4 shrink-0" />
                 </a>
                 <button
                   type="button"

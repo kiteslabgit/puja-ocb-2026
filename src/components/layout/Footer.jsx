@@ -1,4 +1,4 @@
-import { ArrowUp, ExternalLink } from 'lucide-react';
+import { ArrowUp, SquareArrowUpRightExit } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { FOOTER_CONTENT, RESOURCES, SITE_META } from '../../data/siteContent';
 import { BrandCrest } from '../common/BrandCrest';
@@ -90,25 +90,28 @@ export function Footer({ onNavigate }) {
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
+                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
-                {t(FOOTER_CONTENT.socialLabels.website)}
+                <span>{t(FOOTER_CONTENT.socialLabels.website)}</span>
+                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
               </a>
               <a
                 href={RESOURCES.youtubeChannelUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
+                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
-                {t(FOOTER_CONTENT.socialLabels.youtube)}
+                <span>{t(FOOTER_CONTENT.socialLabels.youtube)}</span>
+                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
               </a>
               <a
                 href={RESOURCES.facebookPageUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
+                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors underline underline-offset-4 decoration-white/35"
               >
-                {t(FOOTER_CONTENT.socialLabels.facebook)}
+                <span>{t(FOOTER_CONTENT.socialLabels.facebook)}</span>
+                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
               </a>
             </div>
           </div>
@@ -183,7 +186,7 @@ export function Footer({ onNavigate }) {
                   className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-red-700 hover:bg-red-50 active:scale-[0.98] transition-all duration-200"
                 >
                   <span>{t(FOOTER_CONTENT.directionsCta)}</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
                 </a>
               </div>
             </div>

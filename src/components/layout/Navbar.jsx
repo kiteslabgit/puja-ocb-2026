@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, SquareArrowUpRightExit, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { FOOTER_CONTENT, RESOURCES, SITE_META } from '../../data/siteContent';
 import { BrandCrest } from '../common/BrandCrest';
@@ -295,27 +295,30 @@ export function Navbar({ currentPage, onNavigate }) {
                 href={RESOURCES.ocdWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-semibold text-red-700 hover:text-red-800"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-red-700 hover:text-red-800"
               >
-                {t(FOOTER_CONTENT.socialLabels.website)}
+                <span>{t(FOOTER_CONTENT.socialLabels.website)}</span>
+                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
               </a>
               <div className="flex items-center gap-3 text-xs font-semibold">
                 <a
                   href={RESOURCES.facebookPageUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-700 hover:text-red-700"
+                  className="inline-flex items-center gap-1 text-slate-700 hover:text-red-700"
                 >
-                  {t(FOOTER_CONTENT.socialLabels.facebook)}
+                  <span>{t(FOOTER_CONTENT.socialLabels.facebook)}</span>
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
                 </a>
                 <span className="text-slate-300">|</span>
                 <a
                   href={RESOURCES.youtubeChannelUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-700 hover:text-red-700"
+                  className="inline-flex items-center gap-1 text-slate-700 hover:text-red-700"
                 >
-                  {t(FOOTER_CONTENT.socialLabels.youtube)}
+                  <span>{t(FOOTER_CONTENT.socialLabels.youtube)}</span>
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
                 </a>
               </div>
             </div>
