@@ -1,20 +1,22 @@
 import { useEffect, useState } from 'react';
-import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
+import { ArrowRight, ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { GALLERY_CONTENT } from '../../data/siteContent';
 import { formatDigits } from '../../utils/format';
 import { SectionHeader } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
-export function MediaGallerySection() {
+export function MediaGallerySection({ onOpenPhotoGalleryPage }) {
   const { lang, t, isBn } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('all');
   const [lightboxIdx, setLightboxIdx] = useState(null);
 
-  const items =
+  const filtered =
     activeCategory === 'all'
       ? GALLERY_CONTENT.items
       : GALLERY_CONTENT.items.filter((item) => item.category === activeCategory);
+
+  const items = filtered.slice(0, 6);
 
   useEffect(() => {
     if (lightboxIdx === null) return;
@@ -85,7 +87,7 @@ export function MediaGallerySection() {
               </div>
 
               <div className="absolute bottom-0 inset-x-0 p-5 sm:p-6">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-red-100 mb-1">
+                <p className="text-sm font-semibold text-red-100 mb-1">
                   {t(item.year)}
                 </p>
                 <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
@@ -98,6 +100,20 @@ export function MediaGallerySection() {
             </button>
           ))}
         </div>
+
+        {/* Dedicated Annual Photo Gallery Page CTA */}
+        {onOpenPhotoGalleryPage && (
+          <div className="mt-12 flex justify-center">
+            <button
+              type="button"
+              onClick={onOpenPhotoGalleryPage}
+              className="cursor-pointer inline-flex items-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-md hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 focus-visible:ring-offset-2"
+            >
+              <span>{t(GALLERY_CONTENT.viewPageCta)}</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Lightbox Modal */}

@@ -24,10 +24,18 @@ function formatPublishDate(isoDate) {
   };
 }
 
-function buildVideo({ id, category, publishDate, duration, titleEn, titleBn }) {
+function buildVideo({ id, category, publishDate, duration, titleEn, titleBn, yearKey }) {
+  const resolvedYear = yearKey ?? publishDate.slice(0, 4);
+  const bengaliYearMap = {
+    2026: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
+    2025: { en: '2025 · 1431', bn: '২০২৫ · ১৪৩১' },
+    2024: { en: '2024 · 1430', bn: '২০২৪ · ১৪৩০' },
+  };
   return {
     id,
     youtubeId: id,
+    yearKey: resolvedYear,
+    yearLabel: bengaliYearMap[resolvedYear] ?? { en: resolvedYear, bn: toBnDigits(resolvedYear) },
     category,
     publishDateIso: publishDate,
     publishDate: formatPublishDate(publishDate),
@@ -70,6 +78,69 @@ export const VIDEO_GALLERY_META = {
     en: 'Watch the 12-part full event coverage series and 15 musical and cultural performances from Officers Club Dhaka.',
     bn: 'অফিসার্স ক্লাব ঢাকা প্রাঙ্গণের ১২ পর্বের পূর্ণাঙ্গ অনুষ্ঠান ধারাবাহিক এবং ১৫টি সংগীত ও সাংস্কৃতিক পরিবেশনা উপভোগ করুন।',
   },
+  pageTitle: {
+    en: 'Annual Video Gallery Archive',
+    bn: 'বার্ষিক ভিডিও গ্যালারি আর্কাইভ',
+  },
+  pageSubtitle: {
+    en: 'Explore the complete annual video recordings of Bani Archana at Officers Club Dhaka — featuring all 27 indexed 2026 / 1432 videos alongside earlier broadcast archives.',
+    bn: 'অফিসার্স ক্লাব ঢাকায় বাণী অর্চনার বর্ষভিত্তিক ভিডিও সংরক্ষণ — ২০২৬ / ১৪৩২ সালের ২৭টি পূর্ণাঙ্গ ভিডিও ও পূর্ববর্তী বর্ষসমূহের সম্প্রচার আর্কাইভ।',
+  },
+  viewPageCta: {
+    en: 'Explore Annual Video Gallery',
+    bn: 'বার্ষিক ভিডিও গ্যালারি দেখুন',
+  },
+  allYearsLabel: {
+    en: 'All Years',
+    bn: 'সকল বর্ষ',
+  },
+  editions: [
+    {
+      id: '2026',
+      yearLabel: { en: '2026', bn: '২০২৬' },
+      bengaliYear: { en: '1432 Bangabda', bn: '১৪৩২ বঙ্গাব্দ' },
+      dateLabel: { en: '23 January 2026 · 09 Magh 1432', bn: '২৩ জানুয়ারি ২০২৬ · ০৯ মাঘ ১৪৩২' },
+      title: {
+        en: 'Bani Archana 1432 — Complete Event & Cultural Series',
+        bn: 'বাণী অর্চনা ১৪৩২ — পূর্ণাঙ্গ অনুষ্ঠান ও সাংস্কৃতিক ধারাবাহিক',
+      },
+      summary: {
+        en: 'All 27 indexed videos from Saraswati Puja 2026: 12 full event coverage episodes and 15 classical, devotional, and contemporary musical performances.',
+        bn: 'সরস্বতী পূজা ২০২৬-এর ২৭টি সংরক্ষিত ভিডিও — ১২ পর্বের পূর্ণাঙ্গ অনুষ্ঠান ধারাবাহিক এবং ১৫টি ভক্তিমূলক ও আধুনিক সংগীত পরিবেশনা।',
+      },
+      hasEmbeddedVideos: true,
+    },
+    {
+      id: '2025',
+      yearLabel: { en: '2025', bn: '২০২৫' },
+      bengaliYear: { en: '1431 Bangabda', bn: '১৪৩১ বঙ্গাব্দ' },
+      dateLabel: { en: 'February 2025 · Magh 1431', bn: 'ফেব্রুয়ারি ২০২৫ · মাঘ ১৪৩১' },
+      title: {
+        en: 'Bani Archana 1431 — Official Broadcast Archive',
+        bn: 'বাণী অর্চনা ১৪৩১ — অফিসিয়াল সম্প্রচার আর্কাইভ',
+      },
+      summary: {
+        en: 'Morning Pushpanjali, Mangal Pradeep lighting, Mangalalok 1431 unveiling, and evening recitals archived on the official Officers Club Puja YouTube channel.',
+        bn: 'প্রাতঃকালীন পুষ্পাঞ্জলি, মঙ্গল প্রদীপ প্রজ্বলন, মঙ্গলালোক ১৪৩১ উন্মোচন ও সাংস্কৃতিক সন্ধ্যার ধারণকৃত ভিডিও অফিসিয়াল ইউটিউব চ্যানেলে সংরক্ষিত রয়েছে।',
+      },
+      hasEmbeddedVideos: false,
+    },
+    {
+      id: '2024',
+      yearLabel: { en: '2024', bn: '২০২৪' },
+      bengaliYear: { en: '1430 Bangabda', bn: '১৪৩০ বঙ্গাব্দ' },
+      dateLabel: { en: '14 February 2024 · 01 Falgun 1430', bn: '১৪ ফেব্রুয়ারি ২০২৪ · ০১ ফাল্গুন ১৪৩০' },
+      title: {
+        en: 'Bani Archana 1430 — Basant Panchami Broadcasts',
+        bn: 'বাণী অর্চনা ১৪৩০ — বসন্তপঞ্চমী সম্প্রচার আর্কাইভ',
+      },
+      summary: {
+        en: 'Highlights from the Pohela Falgun and Basant Panchami confluence celebration archived on the Officers Club Puja channel.',
+        bn: 'পহেলা ফাল্গুন ও শ্রীপঞ্চমীর যুগল উৎসবের সাংস্কৃতিক অনুষ্ঠান ও আলোচনাসভার ভিডিও অফিসার্স ক্লাব পূজা ইউটিউব চ্যানেলে উপলব্ধ।',
+      },
+      hasEmbeddedVideos: false,
+    },
+  ],
   searchPlaceholder: {
     en: 'Search by title, part, or date…',
     bn: 'শিরোনাম, পর্ব বা তারিখ দিয়ে খুঁজুন…',

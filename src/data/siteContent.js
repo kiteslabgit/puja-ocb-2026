@@ -44,8 +44,8 @@ export const SITE_META = {
     { id: 'livestream', type: 'section', label: { en: 'Livestream', bn: 'সরাসরি' } },
     { id: 'mantras', type: 'section', label: { en: 'Mantras', bn: 'মন্ত্রপাঠ' } },
     { id: 'heritage-timeline', type: 'page', label: { en: 'Heritage & Timeline', bn: 'ঐতিহ্য ও ইতিহাস' } },
-    { id: 'gallery', type: 'section', label: { en: 'Photo Gallery', bn: 'ফটো গ্যালারি' } },
-    { id: 'video-gallery', type: 'section', label: { en: 'Video Gallery', bn: 'ভিডিও গ্যালারি' } },
+    { id: 'photo-gallery', type: 'page', label: { en: 'Photo Gallery', bn: 'ফটো গ্যালারি' } },
+    { id: 'video-gallery', type: 'page', label: { en: 'Video Gallery', bn: 'ভিডিও গ্যালারি' } },
     { id: 'publications', type: 'section', label: { en: 'Publications', bn: 'স্মরণিকা' } },
     { id: 'executive-committee', type: 'page', label: { en: 'Executive Committee', bn: 'নির্বাহী কমিটি' } },
     { id: 'media', type: 'section', label: { en: 'In the Media', bn: 'সংবাদমাধ্যমে' } },
@@ -815,13 +815,77 @@ export const GALLERY_CONTENT = {
     bn: 'মিডিয়া গ্যালারি · বাণী অর্চনা ১৪৩২',
   },
   title: {
-    en: 'Media Gallery & Sacred Moments',
-    bn: 'মিডিয়া গ্যালারি ও উৎসবের মুহূর্ত',
+    en: 'Photo Gallery & Sacred Moments',
+    bn: 'ফটো গ্যালারি ও উৎসবের মুহূর্ত',
   },
   subtitle: {
     en: 'Official archival photography capturing Devi Saraswati, ceremonial floral offerings, mandap illumination, and joyous community fellowship at Officers Club Dhaka.',
     bn: 'অফিসার্স ক্লাব ঢাকা প্রাঙ্গণে দেবী প্রতিমা, পুষ্পাঞ্জলি, প্রদীপ প্রজ্বলন, মণ্ডপসজ্জা ও সাংস্কৃতিক আয়োজনের অফিসিয়াল আলোকচিত্র।',
   },
+  pageTitle: {
+    en: 'Annual Photo Gallery Archive',
+    bn: 'বার্ষিক ফটো গ্যালারি আর্কাইভ',
+  },
+  pageSubtitle: {
+    en: 'Browse curated official photographs of Bani Archana at Officers Club Dhaka organized year by year — from the 1432 / 2026 mandap to cherished earlier editions.',
+    bn: 'অফিসার্স ক্লাব ঢাকায় বাণী অর্চনার প্রতি বছরের নির্বাচিত আলোকচিত্র — ১৪৩২ / ২০২৬ সালের মূল মণ্ডপ থেকে শুরু করে পূর্ববর্তী বর্ষসমূহের স্মরণীয় মুহূর্ত।',
+  },
+  viewPageCta: {
+    en: 'Explore Annual Photo Gallery',
+    bn: 'বার্ষিক ফটো গ্যালারি দেখুন',
+  },
+  allYearsLabel: {
+    en: 'All Years',
+    bn: 'সকল বর্ষ',
+  },
+  searchPlaceholder: {
+    en: 'Search photos by title, theme, or year…',
+    bn: 'শিরোনাম, বিষয় বা সাল দিয়ে ছবি খুঁজুন…',
+  },
+  editions: [
+    {
+      id: '2026',
+      yearLabel: { en: '2026', bn: '২০২৬' },
+      bengaliYear: { en: '1432 Bangabda', bn: '১৪৩২ বঙ্গাব্দ' },
+      dateLabel: { en: '23 January 2026 · 09 Magh 1432', bn: '২৩ জানুয়ারি ২০২৬ · ০৯ মাঘ ১৪৩২' },
+      title: {
+        en: 'Bani Archana 1432 — Wisdom, Diplomacy & Cultural Unity',
+        bn: 'বাণী অর্চনা ১৪৩২ — প্রজ্ঞা, সৌহার্দ্য ও সাংস্কৃতিক ঐক্য',
+      },
+      summary: {
+        en: 'Official mandap photography, sacred morning Archana, floral lotus decor, and community fellowship from Saraswati Puja 2026 at 26 Baily Road.',
+        bn: '২৬ বেইলি রোডে সরস্বতী পূজা ২০২৬-এর প্রতিমা দর্শন, প্রাতঃকালীন পূজা অর্চনা, মণ্ডপের আলোকসজ্জা ও সর্বজনীন সম্প্রীতির আলোকচিত্র।',
+      },
+    },
+    {
+      id: '2025',
+      yearLabel: { en: '2025', bn: '২০২৫' },
+      bengaliYear: { en: '1431 Bangabda', bn: '১৪৩১ বঙ্গাব্দ' },
+      dateLabel: { en: 'February 2025 · Magh 1431', bn: 'ফেব্রুয়ারি ২০২৫ · মাঘ ১৪৩১' },
+      title: {
+        en: 'Bani Archana 1431 — Mangalalok & Devotional Fellowship',
+        bn: 'বাণী অর্চনা ১৪৩১ — মঙ্গলালোক ও ভক্তিপূর্ণ মিলনমেলা',
+      },
+      summary: {
+        en: 'Ceremonial moments, morning Pushpanjali gatherings, and devotional solidarity from the 1431 Bangabda celebration at Officers Club Dhaka.',
+        bn: 'অফিসার্স ক্লাব ঢাকায় ১৪৩১ বঙ্গাব্দের বাণী অর্চনা উপলক্ষে পুষ্পাঞ্জলি, পুণ্য সমাগম ও সাংস্কৃতিক আবহের সংরক্ষিত আলোকচিত্র।',
+      },
+    },
+    {
+      id: '2024',
+      yearLabel: { en: '2024', bn: '২০২৪' },
+      bengaliYear: { en: '1430 Bangabda', bn: '১৪৩০ বঙ্গাব্দ' },
+      dateLabel: { en: '14 February 2024 · 01 Falgun 1430', bn: '১৪ ফেব্রুয়ারি ২০২৪ · ০১ ফাল্গুন ১৪৩০' },
+      title: {
+        en: 'Bani Archana 1430 — Basant Panchami & Pohela Falgun',
+        bn: 'বাণী অর্চনা ১৪৩০ — শ্রীপঞ্চমী ও পহেলা ফাল্গুন',
+      },
+      summary: {
+        en: 'Festive premises, lotus offerings, Mangal Pradeep illumination, and the joyful spring celebration welcoming Basant Panchami and Pohela Falgun together.',
+        bn: 'শ্রীপঞ্চমী ও পহেলা ফাল্গুনের বর্ণিল মিলনতিথিতে উৎসবমুখর প্রাঙ্গণ, পদ্ম অর্ঘ্য ও মঙ্গল প্রদীপের স্মরণীয় আলোকচিত্র।',
+      },
+    },
+  ],
   categories: [
     { id: 'all', label: { en: 'All Moments', bn: 'সকল ছবি' } },
     { id: 'pratima', label: { en: 'Puja & Pratima', bn: 'প্রতিমা ও পূজা' } },
@@ -831,10 +895,11 @@ export const GALLERY_CONTENT = {
   items: [
     {
       id: 'flickr-1',
+      yearKey: '2026',
       src: RESOURCES.flickrPhotos.heroMain,
       fallback: RESOURCES.heroArtFallback,
       category: 'pratima',
-      year: { en: '1432 / 2026', bn: '১৪৩২ / ২০২৬' },
+      year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
         en: 'Devi Shri Shri Saraswati — Officers Club Dhaka Mandap',
         bn: 'শ্রীশ্রী সরস্বতী প্রতিমা — অফিসার্স ক্লাব ঢাকা মণ্ডপ',
@@ -846,10 +911,11 @@ export const GALLERY_CONTENT = {
     },
     {
       id: 'flickr-2',
+      yearKey: '2026',
       src: RESOURCES.flickrPhotos.ceremonyTwo,
       fallback: RESOURCES.significanceArt,
       category: 'rituals',
-      year: { en: '1432 / 2026', bn: '১৪৩২ / ২০২৬' },
+      year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
         en: 'Sacred Archana & Devotional Gathering',
         bn: 'পূজা অর্চনা ও ভক্তবৃন্দের সমাগম',
@@ -861,10 +927,11 @@ export const GALLERY_CONTENT = {
     },
     {
       id: 'flickr-3',
+      yearKey: '2026',
       src: RESOURCES.flickrPhotos.ceremonyThree,
       fallback: RESOURCES.heroArtFallback,
       category: 'heritage',
-      year: { en: '1432 / 2026', bn: '১৪৩২ / ২০২৬' },
+      year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
         en: 'Mandap Illumination & Festive Harmony',
         bn: 'মণ্ডপের আলোকসজ্জা ও উৎসবের সৌহার্দ্য',
@@ -876,10 +943,11 @@ export const GALLERY_CONTENT = {
     },
     {
       id: 'flickr-4',
+      yearKey: '2025',
       src: RESOURCES.flickrPhotos.ceremonyFour,
       fallback: RESOURCES.significanceArt,
       category: 'pratima',
-      year: { en: 'Officers Club Archive', bn: 'অফিসার্স ক্লাব আর্কাইভ' },
+      year: { en: '2025 · 1431', bn: '২০২৫ · ১৪৩১' },
       title: {
         en: 'Bani Archana Ceremonial Moments',
         bn: 'বাণী অর্চনার পুণ্য মুহূর্ত',
@@ -891,10 +959,11 @@ export const GALLERY_CONTENT = {
     },
     {
       id: 'flickr-5',
+      yearKey: '2025',
       src: RESOURCES.flickrPhotos.ceremonyFive,
       fallback: RESOURCES.heroArtFallback,
       category: 'rituals',
-      year: { en: 'Officers Club Archive', bn: 'অফিসার্স ক্লাব আর্কাইভ' },
+      year: { en: '2025 · 1431', bn: '২০২৫ · ১৪৩১' },
       title: {
         en: 'Pushpanjali, Fellowship & Cultural Grace',
         bn: 'পুষ্পাঞ্জলি, সৌহার্দ্য ও সাংস্কৃতিক আবহ',
@@ -906,10 +975,11 @@ export const GALLERY_CONTENT = {
     },
     {
       id: 'flickr-6',
+      yearKey: '2024',
       src: RESOURCES.flickrPhotos.ceremonySix,
       fallback: RESOURCES.significanceArt,
       category: 'heritage',
-      year: { en: 'Officers Club Archive', bn: 'অফিসার্স ক্লাব আর্কাইভ' },
+      year: { en: '2024 · 1430', bn: '২০২৪ · ১৪৩০' },
       title: {
         en: 'Festive Premises & Community Spirit',
         bn: 'উৎসবমুখর প্রাঙ্গণ ও সাম্প্রদায়িক সম্প্রীতি',
@@ -917,6 +987,22 @@ export const GALLERY_CONTENT = {
       caption: {
         en: 'Capturing the enduring warmth, artistic vibrancy, and inclusive heritage of Saraswati Puja at Officers Club Dhaka.',
         bn: 'অফিসার্স ক্লাব ঢাকায় সরস্বতী পূজার চিরন্তন উষ্ণতা ও অসাম্প্রদায়িক ঐতিহ্যের খণ্ডচিত্র।',
+      },
+    },
+    {
+      id: 'archive-offerings-2024',
+      yearKey: '2024',
+      src: RESOURCES.significanceArt,
+      fallback: RESOURCES.heroArtFallback,
+      category: 'rituals',
+      year: { en: '2024 · 1430', bn: '২০২৪ · ১৪৩০' },
+      title: {
+        en: 'Sacred Offerings, Lotus Petals & Mangal Pradeep',
+        bn: 'পুষ্প অর্ঘ্য, শ্বেতপদ্ম ও মঙ্গল প্রদীপ',
+      },
+      caption: {
+        en: 'Traditional brass lamp, sacred flowers, and devotional offerings arranged for Shukla Panchami Archana.',
+        bn: 'শুক্লাপঞ্চমীর অর্চনার জন্য সাজানো মঙ্গল প্রদীপ, পবিত্র পদ্ম ও ঐতিহ্যবাহী পূজা উপাচার।',
       },
     },
   ],

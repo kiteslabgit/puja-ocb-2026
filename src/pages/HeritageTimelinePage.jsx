@@ -107,7 +107,7 @@ export function HeritageTimelinePage({ onNavigate }) {
               </button>
               <button
                 type="button"
-                onClick={() => onNavigate({ id: 'video-gallery', type: 'section' })}
+                onClick={() => onNavigate({ id: 'video-gallery', type: 'page' })}
                 className="cursor-pointer rounded-full bg-white px-5 py-2.5 text-sm font-bold text-slate-700 border border-slate-200 hover:bg-red-50 hover:text-red-700 hover:border-red-700/20 active:scale-[0.98] transition-all duration-200"
               >
                 {isBn ? 'ভিডিও গ্যালারি' : 'Video Gallery'}

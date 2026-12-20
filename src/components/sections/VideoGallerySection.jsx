@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, Play, Search, SquareArrowUpRightExit, X } from 'lucide-react';
+import { ArrowRight, ChevronLeft, ChevronRight, Play, Search, SquareArrowUpRightExit, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { RESOURCES } from '../../data/siteContent';
 import { VIDEO_GALLERY_ITEMS, VIDEO_GALLERY_META } from '../../data/videoGalleryData';
@@ -7,9 +7,9 @@ import { formatDigits } from '../../utils/format';
 import { SectionHeader } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
-const INITIAL_VISIBLE = 9;
+const INITIAL_VISIBLE = 6;
 
-export function VideoGallerySection() {
+export function VideoGallerySection({ onOpenVideoGalleryPage }) {
   const { lang, t, isBn } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('all');
   const [query, setQuery] = useState('');
@@ -115,7 +115,7 @@ export function VideoGallerySection() {
                 >
                   <span>{t(cat.label)}</span>
                   <span
-                    className={`rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums ${
+                    className={`rounded-full px-2 py-0.5 text-sm font-bold tabular-nums leading-none ${
                       active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-700'
                     }`}
                   >
@@ -206,18 +206,18 @@ export function VideoGallerySection() {
                     </div>
 
                     {/* Duration Pill */}
-                    <span className="absolute bottom-3 right-3 rounded-full bg-slate-900/85 px-2.5 py-1 text-[11px] font-bold text-white tabular-nums border border-white/15 backdrop-blur-xs">
+                    <span className="absolute bottom-3 right-3 rounded-full bg-slate-900/85 px-3 py-1 text-sm font-bold text-white tabular-nums border border-white/15 backdrop-blur-xs">
                       {t(video.duration)}
                     </span>
                   </button>
 
                   {/* Consistent Card Body */}
                   <div className="flex flex-1 flex-col p-5">
-                    <div className="flex items-center justify-between gap-2 text-[11px] font-bold">
-                      <span className="uppercase tracking-wider text-red-700 truncate">
+                    <div className="flex items-center justify-between gap-2 text-sm font-semibold">
+                      <span className="text-red-700 truncate">
                         {getCategoryLabel(video.category)}
                       </span>
-                      <span className="shrink-0 font-semibold text-slate-500">
+                      <span className="shrink-0 text-slate-500">
                         {t(video.publishDate)}
                       </span>
                     </div>
@@ -257,32 +257,42 @@ export function VideoGallerySection() {
               ))}
             </div>
 
-            {/* Efficient Progressive Expansion Control */}
-            {(hasMore || (showAll && filteredVideos.length > INITIAL_VISIBLE && !query.trim())) && (
-              <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-                {hasMore ? (
+            {/* Dedicated Annual Video Gallery CTA & Optional Inline Expansion */}
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-3.5">
+              {onOpenVideoGalleryPage && (
+                <button
+                  type="button"
+                  onClick={onOpenVideoGalleryPage}
+                  className="cursor-pointer inline-flex items-center justify-center gap-2.5 rounded-full bg-red-700 px-8 py-3.5 text-sm sm:text-base font-bold text-white shadow-md hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 focus-visible:ring-offset-2"
+                >
+                  <span>{t(VIDEO_GALLERY_META.viewPageCta)}</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              )}
+
+              {(hasMore || (showAll && filteredVideos.length > INITIAL_VISIBLE && !query.trim())) &&
+                (hasMore ? (
                   <button
                     type="button"
                     onClick={() => setShowAll(true)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-red-700 px-8 py-3.5 text-sm font-bold text-white shadow-md hover:bg-red-800 transition-all duration-200 ease-out hover:-translate-y-0.5 active:scale-[0.98]"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
                   >
                     <span>
                       {isBn
-                        ? `সকল ${formatDigits(filteredVideos.length, lang)}টি ভিডিও দেখুন`
-                        : `View All ${filteredVideos.length} Videos`}
+                        ? `এখানেই সকল ${formatDigits(filteredVideos.length, lang)}টি ভিডিও দেখুন`
+                        : `Expand All ${filteredVideos.length} Here`}
                     </span>
                   </button>
                 ) : (
                   <button
                     type="button"
                     onClick={() => setShowAll(false)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
+                    className="cursor-pointer inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-red-700 border border-red-700/25 hover:bg-red-50 active:scale-[0.98] transition-all duration-200 ease-out"
                   >
                     <span>{isBn ? 'সংক্ষিপ্ত তালিকা দেখুন' : 'Show Fewer Videos'}</span>
                   </button>
-                )}
-              </div>
-            )}
+                ))}
+            </div>
           </>
         )}
       </div>

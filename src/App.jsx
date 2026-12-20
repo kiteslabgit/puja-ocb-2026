@@ -16,6 +16,8 @@ import { CommitteeSection } from './components/sections/CommitteeSection';
 import { InTheMediaSection } from './components/sections/InTheMediaSection';
 import { HeritageTimelinePage } from './pages/HeritageTimelinePage';
 import { ExecutiveCommitteePage } from './pages/ExecutiveCommitteePage';
+import { PhotoGalleryPage } from './pages/PhotoGalleryPage';
+import { VideoGalleryPage } from './pages/VideoGalleryPage';
 
 function resolveRouteFromLocation() {
   const path = window.location.pathname.replace(/\/+$/, '');
@@ -24,6 +26,12 @@ function resolveRouteFromLocation() {
   }
   if (path === '/executive-committee' || path === '/committee') {
     return 'executive-committee';
+  }
+  if (path === '/photo-gallery' || path === '/gallery' || path === '/photos') {
+    return 'photo-gallery';
+  }
+  if (path === '/video-gallery' || path === '/videos') {
+    return 'video-gallery';
   }
   return 'home';
 }
@@ -93,6 +101,10 @@ export default function App() {
             <HeritageTimelinePage onNavigate={handleNavigate} />
           ) : currentPage === 'executive-committee' ? (
             <ExecutiveCommitteePage onNavigate={handleNavigate} />
+          ) : currentPage === 'photo-gallery' ? (
+            <PhotoGalleryPage onNavigate={handleNavigate} />
+          ) : currentPage === 'video-gallery' ? (
+            <VideoGalleryPage onNavigate={handleNavigate} />
           ) : (
             <>
               <HeroSection />
@@ -106,8 +118,16 @@ export default function App() {
                   handleNavigate({ id: 'heritage-timeline', type: 'page' })
                 }
               />
-              <MediaGallerySection />
-              <VideoGallerySection />
+              <MediaGallerySection
+                onOpenPhotoGalleryPage={() =>
+                  handleNavigate({ id: 'photo-gallery', type: 'page' })
+                }
+              />
+              <VideoGallerySection
+                onOpenVideoGalleryPage={() =>
+                  handleNavigate({ id: 'video-gallery', type: 'page' })
+                }
+              />
               <PublicationsSection />
               <CommitteeSection
                 onOpenCommitteePage={() =>
