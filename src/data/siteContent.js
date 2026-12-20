@@ -523,6 +523,7 @@ export const LIVESTREAM_CONTENT = {
   youtube: {
     name: { en: 'Officers Club Puja — Official YouTube', bn: 'অফিসার্স ক্লাব পূজা — অফিসিয়াল ইউটিউব' },
     shortTitle: { en: 'YouTube Channel', bn: 'ইউটিউব চ্যানেল' },
+    displayUrl: 'youtube.com/@OfficersClubPuja',
     url: RESOURCES.youtubeChannelUrl,
     cta: { en: 'Open YouTube Channel', bn: 'ইউটিউব চ্যানেল দেখুন' },
     description: {
@@ -533,6 +534,7 @@ export const LIVESTREAM_CONTENT = {
   facebook: {
     name: { en: 'Officers Club Dhaka — Facebook Live', bn: 'অফিসার্স ক্লাব ঢাকা — ফেসবুক লাইভ' },
     shortTitle: { en: 'Facebook Official', bn: 'অফিসিয়াল ফেসবুক' },
+    displayUrl: 'facebook.com/officersclubdhaka/',
     url: RESOURCES.facebookPageUrl,
     cta: { en: 'Visit Official Facebook', bn: 'ফেসবুক পেজ ভিজিট করুন' },
     description: {

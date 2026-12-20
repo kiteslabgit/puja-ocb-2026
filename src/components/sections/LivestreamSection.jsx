@@ -53,7 +53,7 @@ export function LivestreamSection() {
         <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Interactive Broadcast Stage (7 cols) */}
           <div className="lg:col-span-7 flex flex-col overflow-hidden rounded-3xl bg-red-800 text-white shadow-xl ring-1 ring-red-800">
-            <div className="relative aspect-video overflow-hidden">
+            <div className="relative aspect-video lg:flex-1 overflow-hidden">
               <ResilientImage
                 src={
                   isYoutube
@@ -100,53 +100,56 @@ export function LivestreamSection() {
             </div>
           </div>
 
-          {/* Right Column: Live Schedule Cards + Direct Platform Links (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col justify-between gap-5">
-            <div className="rounded-3xl bg-white p-6 sm:p-7 ring-1 ring-slate-200 shadow-xs">
-              <div className="space-y-3.5">
-                {LIVESTREAM_CONTENT.slots.map((slot, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/80"
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-bold">
-                      <span className="text-red-700">{t(slot.time)}</span>
-                      <span className="text-slate-600">{t(slot.platform)}</span>
-                    </div>
-                    <h4 className="mt-1.5 text-sm sm:text-base font-bold text-slate-900">
-                      {t(slot.title)}
-                    </h4>
-                  </div>
-                ))}
+          {/* Right Column: Five Evenly Aligned Cards Matching Left Column Height (5 cols) */}
+          <div className="lg:col-span-5 grid grid-cols-1 lg:grid-rows-5 gap-3.5 h-full">
+            {LIVESTREAM_CONTENT.slots.map((slot, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col justify-center rounded-2xl bg-white px-5 py-4 border border-slate-200 shadow-xs"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-bold">
+                  <span className="text-red-700">{t(slot.time)}</span>
+                  <span className="text-slate-600">{t(slot.platform)}</span>
+                </div>
+                <h4 className="mt-1.5 text-sm sm:text-base font-bold text-slate-900 leading-snug">
+                  {t(slot.title)}
+                </h4>
               </div>
-            </div>
+            ))}
 
-            {/* Dual Direct Channel Links */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <a
-                href={LIVESTREAM_CONTENT.youtube.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-3 rounded-2xl bg-white p-5 ring-1 ring-slate-200 shadow-xs hover:ring-red-700/35 hover:shadow-md transition-all duration-200"
-              >
-                <p className="text-sm font-bold text-slate-900 group-hover:text-red-700 transition-colors">
+            <a
+              href={LIVESTREAM_CONTENT.youtube.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-between gap-3 rounded-2xl bg-white px-5 py-4 border border-slate-200 shadow-xs hover:border-red-700/35 hover:shadow-md transition-all duration-200"
+            >
+              <div className="min-w-0">
+                <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-red-700 transition-colors leading-snug">
                   {t(LIVESTREAM_CONTENT.youtube.shortTitle)}
+                </h4>
+                <p className="font-en mt-1 text-xs font-medium text-slate-500 truncate">
+                  {LIVESTREAM_CONTENT.youtube.displayUrl}
                 </p>
-                <SquareArrowUpRightExit className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0 transition-colors" />
-              </a>
+              </div>
+              <SquareArrowUpRightExit className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0 transition-colors" />
+            </a>
 
-              <a
-                href={LIVESTREAM_CONTENT.facebook.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-3 rounded-2xl bg-white p-5 ring-1 ring-slate-200 shadow-xs hover:ring-red-700/35 hover:shadow-md transition-all duration-200"
-              >
-                <p className="text-sm font-bold text-slate-900 group-hover:text-red-700 transition-colors">
+            <a
+              href={LIVESTREAM_CONTENT.facebook.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-between gap-3 rounded-2xl bg-white px-5 py-4 border border-slate-200 shadow-xs hover:border-red-700/35 hover:shadow-md transition-all duration-200"
+            >
+              <div className="min-w-0">
+                <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-red-700 transition-colors leading-snug">
                   {t(LIVESTREAM_CONTENT.facebook.shortTitle)}
+                </h4>
+                <p className="font-en mt-1 text-xs font-medium text-slate-500 truncate">
+                  {LIVESTREAM_CONTENT.facebook.displayUrl}
                 </p>
-                <SquareArrowUpRightExit className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0 transition-colors" />
-              </a>
-            </div>
+              </div>
+              <SquareArrowUpRightExit className="w-4 h-4 text-slate-400 group-hover:text-red-700 shrink-0 transition-colors" />
+            </a>
           </div>
         </div>
       </div>
