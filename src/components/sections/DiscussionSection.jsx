@@ -108,17 +108,19 @@ export function DiscussionSection() {
             {DISCUSSION_CONTENT.addresses.map((speaker, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl bg-gradient-to-br from-red-50/90 via-white to-red-50/55 border border-red-700/15 border-l-4 border-l-red-700 p-6 shadow-xs hover:border-red-700/30 hover:border-l-red-700 hover:shadow-md transition-all duration-200"
+                className="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-red-50/90 via-white to-red-50/55 p-6 border border-red-700/15 shadow-xs hover:border-red-700/30 hover:shadow-md transition-all duration-200"
               >
-                <p className="text-xs font-bold uppercase tracking-wider text-red-700">
-                  {t(speaker.role)}
-                </p>
-                <h4 className="mt-2 text-base sm:text-lg font-bold text-slate-900">
-                  {t(speaker.name)}
-                </h4>
-                <p className="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  {t(speaker.designation)}
-                </p>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider text-red-700">
+                    {t(speaker.role)}
+                  </p>
+                  <h4 className="mt-2 text-base sm:text-lg font-bold text-slate-900 leading-snug">
+                    {t(speaker.name)}
+                  </h4>
+                  <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                    {t(speaker.designation)}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
