@@ -90,7 +90,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 </div>
                 <div
                   className={`text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors ${
-                    scrolled ? 'text-slate-700' : 'text-red-50'
+                    scrolled ? 'text-red-700' : 'text-red-50'
                   }`}
                 >
                   {t(SITE_META.brandSub)}
