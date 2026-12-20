@@ -82,14 +82,14 @@ export function Navbar({ currentPage, onNavigate }) {
               />
               <div className={`min-w-0 ${isBn ? 'leading-snug' : 'leading-tight'}`}>
                 <div
-                  className={`text-[13px] sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
+                  className={`text-sm sm:text-lg font-bold tracking-tight whitespace-nowrap transition-colors ${
                     scrolled ? 'text-red-700' : 'text-white'
                   }`}
                 >
                   {t(SITE_META.brandTitle)}
                 </div>
                 <div
-                  className={`text-[11px] sm:text-[15px] font-semibold whitespace-nowrap transition-colors ${
+                  className={`text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors ${
                     scrolled ? 'text-slate-700' : 'text-red-50'
                   }`}
                 >
@@ -204,7 +204,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 lang="bn"
                 title="বাংলায় দেখুন"
                 onClick={() => setLang('bn')}
-                className={`font-bn cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-[12px] sm:text-[13px] font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                className={`font-bn cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-xs sm:text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
                   lang === 'bn'
                     ? scrolled
                       ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'
@@ -222,7 +222,7 @@ export function Navbar({ currentPage, onNavigate }) {
                 lang="en"
                 title="Switch to English"
                 onClick={() => setLang('en')}
-                className={`font-en cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-[11.5px] sm:text-xs font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
+                className={`font-en cursor-pointer inline-flex h-7 sm:h-8 items-center justify-center rounded-full px-2.5 sm:px-3.5 text-xs sm:text-sm font-semibold leading-none whitespace-nowrap transition-all duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 ${
                   lang === 'en'
                     ? scrolled
                       ? 'bg-red-700 text-white shadow-xs focus-visible:ring-red-700/50'

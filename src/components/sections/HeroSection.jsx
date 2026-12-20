@@ -116,7 +116,7 @@ export function HeroSection() {
               key={idx}
               className="rounded-xl bg-red-950/55 px-4 py-3.5 ring-1 ring-white/15 text-center lg:text-left"
             >
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-red-50/85">
+              <p className="text-xs font-semibold uppercase tracking-wider text-red-50/85">
                 {t(item.label)}
               </p>
               <p className="mt-1 text-sm sm:text-base font-bold text-white">
@@ -129,11 +129,11 @@ export function HeroSection() {
         <div className="mt-6 flex justify-center">
           <a
             href="#invitation"
-            aria-label={isBn ? 'আমন্ত্রণপত্র পড়ুন' : 'Explore Invitation'}
-            className="group inline-flex items-center gap-2 text-sm sm:text-base font-semibold text-white/90 hover:text-white transition-colors"
+            aria-label={isBn ? 'আমন্ত্রণপত্র' : 'Invitation'}
+            className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white/90 hover:text-white transition-colors"
           >
-            <span>{isBn ? 'আমন্ত্রণপত্র পড়ুন' : 'Explore Invitation'}</span>
-            <ChevronDown className="w-5 h-5 shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" />
+            <span>{isBn ? 'আমন্ত্রণপত্র' : 'Invitation'}</span>
+            <ChevronDown className="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-y-0.5" />
           </a>
         </div>
       </div>
