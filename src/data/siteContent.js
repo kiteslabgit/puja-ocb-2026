@@ -1025,13 +1025,17 @@ export const COMMITTEE_CONTENT = {
     en: 'View Full Executive Committee',
     bn: 'পূর্ণাঙ্গ নির্বাহী কমিটি দেখুন',
   },
+  pageTitleOrg: {
+    en: 'Officers Club Dhaka',
+    bn: 'অফিসার্স ক্লাব ঢাকা',
+  },
   pageTitle: {
-    en: 'Officers Club Dhaka — Puja Udjapon Sub-Committee (2024 – 2026)',
-    bn: 'অফিসার্স ক্লাব ঢাকা — পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬)',
+    en: 'Puja Udjapon Sub-Committee (2024 – 2026)',
+    bn: 'পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬)',
   },
   pageSubtitle: {
     en: 'Guided by the Executive Committee of Officers Club Dhaka alongside the complete 21-member Puja Udjapon Sub-Committee (2024 – 2026).',
-    bn: 'অফিসার্স ক্লাব ঢাকার নির্বাহী পরিষদ এবং পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬)-এর সম্মানিত ২১ সদস্যের পূর্ণাঙ্গ তালিকা।',
+    bn: 'অফিসার্স ক্লাব ঢাকার নির্বাহী পরিষদ এবং পূজা উদযাপন উপকমিটি (২০২৪ – ২০২৬) এর সম্মানিত ২১ সদস্যের পূর্ণাঙ্গ তালিকা।',
   },
   patronsLabel: {
     en: 'Officers Club Dhaka Executive Patrons',

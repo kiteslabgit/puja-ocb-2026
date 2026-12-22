@@ -109,7 +109,7 @@ export function SectionLotusBadge({ light = false, whiteBg = false, className = 
 
   return (
     <div
-      className={`inline-flex items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-sm font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
+      className={`inline-flex max-w-full items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-center text-sm font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
     >
       <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
       <span>{t(SITE_META.sectionBadge)}</span>
@@ -125,7 +125,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       {eyebrow !== false && <SectionLotusBadge light={light} />}
 
       <h2
-        className={`text-balance text-3xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
+        className={`text-balance text-2xl sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
           isBn ? 'leading-[1.28]' : 'leading-[1.18]'
         } ${light ? 'text-white' : 'text-red-700'}`}
       >

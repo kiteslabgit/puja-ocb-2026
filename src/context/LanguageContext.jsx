@@ -3,10 +3,17 @@ import { createContext, useContext, useLayoutEffect, useMemo, useState } from 'r
 const STORAGE_KEY = 'ocd-saraswati-puja-2026-lang';
 
 const NON_BREAKING_PHRASES = [
-  [/অফিসার্স ক্লাব ঢাকা/g, 'অফিসার্স\u00A0ক্লাব\u00A0ঢাকা'],
+  [/শ্রীশ্রী সরস্বতী পূজা ২০২৬/g, 'শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা\u00A0২০২৬'],
+  [/শ্রীশ্রী সরস্বতী পূজা/g, 'শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা'],
+  [/সরস্বতী পূজা ২০২৬/g, 'সরস্বতী\u00A0পূজা\u00A0২০২৬'],
   [/বাণী অর্চনা ১৪৩২/g, 'বাণী\u00A0অর্চনা\u00A0১৪৩২'],
-  [/Officers Club Dhaka/g, 'Officers\u00A0Club\u00A0Dhaka'],
+  [/পূজা উদযাপন উপকমিটি/g, 'পূজা\u00A0উদযাপন\u00A0উপকমিটি'],
+  [/অফিসার্স ক্লাব ঢাকা/g, 'অফিসার্স\u00A0ক্লাব\u00A0ঢাকা'],
+  [/Saraswati Puja 2026/g, 'Saraswati\u00A0Puja\u00A02026'],
+  [/Saraswati Puja/g, 'Saraswati\u00A0Puja'],
   [/Bani Archana 1432/g, 'Bani\u00A0Archana\u00A01432'],
+  [/Puja Udjapon Sub-Committee/g, 'Puja\u00A0Udjapon\u00A0Sub-Committee'],
+  [/Officers Club Dhaka/g, 'Officers\u00A0Club\u00A0Dhaka'],
 ];
 
 function protectPhrases(value) {

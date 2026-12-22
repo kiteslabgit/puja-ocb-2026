@@ -82,11 +82,12 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
-              isBn ? 'leading-[1.28]' : 'leading-[1.15]'
+            className={`text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
+              isBn ? 'leading-[1.32]' : 'leading-[1.18]'
             }`}
           >
-            {t(COMMITTEE_CONTENT.pageTitle)}
+            <span className="block">{t(COMMITTEE_CONTENT.pageTitleOrg)}</span>
+            <span className="block mt-1">{t(COMMITTEE_CONTENT.pageTitle)}</span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">

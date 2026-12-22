@@ -65,50 +65,52 @@ export function Footer({ onNavigate }) {
 
         {/* Vertically Leveled 3-Column Grid with Map Aligned to the Right Column */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
-          {/* Column 1 (4 cols): Venue & Address + Official External Links */}
-          <div className="lg:col-span-4 flex flex-col justify-between gap-5">
-            <div className="flex-1 flex flex-col justify-center rounded-2xl bg-red-950/55 backdrop-blur-sm p-5 sm:p-6 ring-1 ring-white/15">
-              <p className="text-sm font-bold uppercase tracking-wider text-red-50/85 mb-2.5">
-                {t(FOOTER_CONTENT.venueTitle)}
-              </p>
-              <address className="not-italic text-sm text-white/90 space-y-1">
-                {addressLines.map((line, i) => (
-                  <p key={i} className={i === 0 ? 'text-base font-bold text-white' : ''}>
-                    {line}
-                  </p>
-                ))}
-              </address>
-            </div>
+          {/* Column 1 (4 cols): Unified Venue & Address + Official External Links Card */}
+          <div className="lg:col-span-4">
+            <div className="h-full flex flex-col justify-between rounded-3xl bg-red-950/55 backdrop-blur-sm p-6 ring-1 ring-white/15">
+              <div>
+                <p className="text-sm font-bold uppercase tracking-wider text-red-50/85 mb-2.5">
+                  {t(FOOTER_CONTENT.venueTitle)}
+                </p>
+                <address className="not-italic text-sm text-white/90 space-y-1">
+                  {addressLines.map((line, i) => (
+                    <p key={i} className={i === 0 ? 'text-base font-bold text-white' : ''}>
+                      {line}
+                    </p>
+                  ))}
+                </address>
+              </div>
 
-            {/* Clean Text External Links (No Underline) */}
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm font-semibold">
-              <a
-                href={RESOURCES.ocdWebsite}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
-              >
-                <span>{t(FOOTER_CONTENT.socialLabels.website)}</span>
-                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
-              </a>
-              <a
-                href={RESOURCES.youtubeChannelUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
-              >
-                <span>{t(FOOTER_CONTENT.socialLabels.youtube)}</span>
-                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
-              </a>
-              <a
-                href={RESOURCES.facebookPageUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
-              >
-                <span>{t(FOOTER_CONTENT.socialLabels.facebook)}</span>
-                <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
-              </a>
+              {/* Clean Text External Links Inside Box Border (No Underline) */}
+              <div className="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm font-semibold">
+                <a
+                  href={RESOURCES.ocdWebsite}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
+                >
+                  <span>{t(FOOTER_CONTENT.socialLabels.website)}</span>
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
+                </a>
+                <a
+                  href={RESOURCES.youtubeChannelUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
+                >
+                  <span>{t(FOOTER_CONTENT.socialLabels.youtube)}</span>
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
+                </a>
+                <a
+                  href={RESOURCES.facebookPageUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-white/90 hover:text-white transition-colors"
+                >
+                  <span>{t(FOOTER_CONTENT.socialLabels.facebook)}</span>
+                  <SquareArrowUpRightExit className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              </div>
             </div>
           </div>
 
