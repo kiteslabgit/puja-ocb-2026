@@ -41,7 +41,7 @@ export function HeritageTimelinePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
+            className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
               isBn ? 'leading-[1.28]' : 'leading-[1.15]'
             }`}
           >

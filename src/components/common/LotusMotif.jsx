@@ -125,7 +125,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       {eyebrow !== false && <SectionLotusBadge light={light} />}
 
       <h2
-        className={`text-balance text-[clamp(1.1rem,4.4vw,1.75rem)] sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
+        className={`text-balance text-[clamp(1.375rem,5.8vw,1.625rem)] sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
           isBn ? 'leading-[1.28]' : 'leading-[1.18]'
         } ${light ? 'text-white' : 'text-red-700'}`}
       >

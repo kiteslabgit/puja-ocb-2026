@@ -7,18 +7,18 @@ import { SectionHeader } from '../common/LotusMotif';
 const FONT_SCALES = [
   {
     id: 'sm',
-    bnClass: 'text-lg sm:text-xl leading-[1.85]',
+    bnClass: 'text-base sm:text-lg leading-[1.85]',
     enClass: 'text-sm sm:text-base leading-[1.8]',
   },
   {
     id: 'md',
-    bnClass: 'text-xl sm:text-2xl leading-[1.85]',
-    enClass: 'text-base sm:text-lg leading-[1.8]',
+    bnClass: 'text-lg sm:text-xl leading-[1.85]',
+    enClass: 'text-sm sm:text-base leading-[1.8]',
   },
   {
     id: 'lg',
-    bnClass: 'text-2xl sm:text-[1.8rem] leading-[1.8]',
-    enClass: 'text-lg sm:text-xl leading-[1.78]',
+    bnClass: 'text-xl sm:text-2xl leading-[1.82]',
+    enClass: 'text-base sm:text-lg leading-[1.78]',
   },
 ];
 
@@ -179,7 +179,7 @@ export function MantrasSection() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   {/* Original Sanskrit in Bengali Script */}
                   <div className="rounded-2xl bg-red-50 p-6 ring-1 ring-red-700/15 flex flex-col justify-center text-center">
-                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-red-700 mb-4">
+                    <p className="text-sm font-bold tracking-[0.14em] uppercase text-red-700 mb-4">
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · বাংলা লিপি' : 'Original Sanskrit · Bengali Script'}
                     </p>
                     <div
@@ -193,7 +193,7 @@ export function MantrasSection() {
 
                   {/* Original Sanskrit in Standard Roman Diacritics */}
                   <div className="rounded-2xl bg-slate-50 p-6 ring-1 ring-slate-200 flex flex-col justify-center text-center">
-                    <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-red-700 mb-4">
+                    <p className="text-sm font-bold tracking-[0.14em] uppercase text-red-700 mb-4">
                       {isBn ? 'মূল সংস্কৃত মন্ত্র · প্রমিত রোমান লিপি' : 'Original Sanskrit · Diacritical Roman'}
                     </p>
                     <div

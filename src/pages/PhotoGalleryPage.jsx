@@ -121,8 +121,8 @@ export function PhotoGalleryPage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
-              isBn ? 'leading-[1.28]' : 'leading-[1.15]'
+            className={`text-4xl sm:text-5xl font-bold tracking-tight text-white ${
+              isBn ? 'leading-[1.26]' : 'leading-[1.14]'
             }`}
           >
             {t(GALLERY_CONTENT.pageTitle)}
@@ -311,7 +311,7 @@ export function PhotoGalleryPage({ onNavigate }) {
                           </span>
                         </div>
                         <h2
-                          className={`mt-3 text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight ${
+                          className={`mt-3 text-[clamp(1.375rem,5.8vw,1.625rem)] sm:text-3xl font-bold text-slate-900 tracking-tight ${
                             isBn ? 'leading-[1.3]' : 'leading-snug'
                           }`}
                         >

@@ -129,14 +129,14 @@ export function PublicationsSection() {
                 >
                   <div className="pointer-events-none absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/30 via-white/10 to-transparent" />
 
-                  <div className="relative flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-wider">
+                  <div className="relative flex items-center justify-between gap-2 text-sm font-bold uppercase tracking-wider">
                     <span className="text-red-100">{t(pub.issueTag)}</span>
                     <span className="text-white/90">{t(pub.coverSeal)}</span>
                   </div>
 
                   <div className="relative my-auto py-2">
                     <h3
-                      className={`text-2xl font-bold tracking-tight text-white ${
+                      className={`text-xl sm:text-2xl font-bold tracking-tight text-white ${
                         isBn ? 'leading-[1.32]' : 'leading-tight'
                       }`}
                     >
@@ -147,7 +147,7 @@ export function PublicationsSection() {
                     </p>
                   </div>
 
-                  <div className="relative flex items-center justify-between text-[11px] font-semibold text-white/80 border-t border-white/15 pt-2.5">
+                  <div className="relative flex items-center justify-between text-sm font-semibold text-white/80 border-t border-white/15 pt-2.5">
                     <span>{t(pub.yearLabel)}</span>
                     <span>{t(pub.pagesLabel)}</span>
                   </div>
@@ -259,7 +259,7 @@ export function PublicationsSection() {
                         : `Section ${pageIdx + 1}`}{' '}
                       · {t(pg.author)}
                     </p>
-                    <h4 className="mt-3 text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
+                    <h4 className="mt-3 text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
                       {t(pg.heading)}
                     </h4>
                     <div className="mt-4 h-1 w-16 rounded-full bg-red-700" />

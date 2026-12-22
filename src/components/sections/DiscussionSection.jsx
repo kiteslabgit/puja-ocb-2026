@@ -20,7 +20,7 @@ export function DiscussionSection() {
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-red-100">
               {t(DISCUSSION_CONTENT.chiefGuest.roleLabel)}
             </p>
-            <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-white">
+            <h3 className="mt-3 text-xl sm:text-2xl font-bold leading-snug text-white">
               {t(DISCUSSION_CONTENT.chiefGuest.name)}
             </h3>
             <p className="mt-2 text-sm sm:text-base text-white/85 leading-relaxed">
@@ -32,7 +32,7 @@ export function DiscussionSection() {
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-red-100">
               {t(DISCUSSION_CONTENT.chairperson.roleLabel)}
             </p>
-            <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-bold leading-snug text-white">
+            <h3 className="mt-3 text-xl sm:text-2xl font-bold leading-snug text-white">
               {t(DISCUSSION_CONTENT.chairperson.name)}
             </h3>
             <p className="mt-2 text-sm sm:text-base text-white/85 leading-relaxed">

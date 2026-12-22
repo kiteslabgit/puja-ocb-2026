@@ -48,7 +48,7 @@ export function InTheMediaSection() {
                       <p className="text-sm font-bold text-slate-900 truncate">
                         {t(article.outlet)}
                       </p>
-                      <p className="text-[11px] font-semibold text-slate-500 mt-0.5">
+                      <p className="text-sm font-semibold text-slate-500 mt-0.5">
                         {t(article.date)}
                       </p>
                     </div>

@@ -17,7 +17,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
               <SectionLotusBadge whiteBg />
 
               <h2
-                className={`text-2xl sm:text-3xl lg:text-4xl font-bold text-red-700 tracking-tight ${
+                className={`text-[clamp(1.375rem,5.8vw,1.625rem)] sm:text-3xl lg:text-4xl font-bold text-red-700 tracking-tight ${
                   isBn ? 'leading-[1.3]' : 'leading-tight'
                 }`}
               >

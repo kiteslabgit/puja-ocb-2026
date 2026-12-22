@@ -16,16 +16,13 @@ const NON_BREAKING_PHRASES = [
   [/Saraswati Puja 2026/g, 'Saraswati\u00A0Puja\u00A02026'],
   [/Saraswati Puja/g, 'Saraswati\u00A0Puja'],
   [/Bani Archana 1432/g, 'Bani\u00A0Archana\u00A01432'],
-  [
-    /Puja Udjapon Sub-Committee \(2024 – 2026\)/g,
-    'Puja\u00A0Udjapon\u00A0Sub\u2011Committee\u00A0(2024\u00A0\u2060–\u2060\u00A02026)',
-  ],
   [/Puja Udjapon Sub-Committee/g, 'Puja\u00A0Udjapon\u00A0Sub\u2011Committee'],
+  [/\(2024 – 2026\)/g, '(2024\u00A0\u2060–\u2060\u00A02026)'],
   [/Officers Club Dhaka/g, 'Officers\u00A0Club\u00A0Dhaka'],
 ];
 
 const NOWRAP_SPLIT_REGEX =
-  /(শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা\u00A0২০২৬|শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা(?:র)?|সরস্বতী\u00A0পূজা\u00A0২০২৬|বাণী\u00A0অর্চনা\u00A0১৪৩২|পূজা\u00A0উদযাপন\u00A0উপকমিটি\u00A0\(২০২৪\u00A0\u2060–\u2060\u00A0২০২৬\)|পূজা\u00A0উদযাপন\u00A0উপকমিটি(?:র)?|অফিসার্স\u00A0ক্লাব\u00A0ঢাকা(?:র|য়)?|Saraswati\u00A0Puja\u00A02026|Saraswati\u00A0Puja|Bani\u00A0Archana\u00A01432|Puja\u00A0Udjapon\u00A0Sub\u2011Committee\u00A0\(2024\u00A0\u2060–\u2060\u00A02026\)|Puja\u00A0Udjapon\u00A0Sub\u2011Committee|Officers\u00A0Club\u00A0Dhaka)/g;
+  /(শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা\u00A0২০২৬|শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা(?:র)?|সরস্বতী\u00A0পূজা\u00A0২০২৬|বাণী\u00A0অর্চনা\u00A0১৪৩২|পূজা\u00A0উদযাপন\u00A0উপকমিটি\u00A0\(২০২৪\u00A0\u2060–\u2060\u00A0২০২৬\)|পূজা\u00A0উদযাপন\u00A0উপকমিটি(?:র)?|অফিসার্স\u00A0ক্লাব\u00A0ঢাকা(?:র|য়)?|Saraswati\u00A0Puja\u00A02026|Saraswati\u00A0Puja|Bani\u00A0Archana\u00A01432|Puja\u00A0Udjapon\u00A0Sub\u2011Committee|\(2024\u00A0\u2060–\u2060\u00A02026\)|Officers\u00A0Club\u00A0Dhaka)/g;
 
 function protectPhrases(value) {
   if (typeof value !== 'string') return value;

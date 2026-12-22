@@ -82,12 +82,22 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-[clamp(1.05rem,4.3vw,2.25rem)] sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
-              isBn ? 'leading-[1.32]' : 'leading-[1.18]'
+            className={`font-bold tracking-tight text-white ${
+              isBn ? 'leading-[1.3]' : 'leading-[1.16]'
             }`}
           >
-            <span className="block whitespace-nowrap">{rt(COMMITTEE_CONTENT.pageTitleOrg)}</span>
-            <span className="block whitespace-nowrap mt-1">{rt(COMMITTEE_CONTENT.pageTitle)}</span>
+            <span className="block whitespace-nowrap text-3xl sm:text-5xl">
+              {rt(COMMITTEE_CONTENT.pageTitleOrg)}
+            </span>
+            <span
+              className={`block mt-1.5 ${
+                isBn
+                  ? 'whitespace-nowrap text-[clamp(1.4rem,6vw,2.25rem)] sm:text-4xl lg:text-5xl'
+                  : 'text-2xl sm:text-4xl lg:text-5xl'
+              }`}
+            >
+              {rt(COMMITTEE_CONTENT.pageTitle)}
+            </span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">

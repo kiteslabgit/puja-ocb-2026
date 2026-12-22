@@ -67,8 +67,8 @@ export function HeroSection() {
             <h1
               className={`hero-title-shimmer whitespace-nowrap py-1 font-bold tracking-tight ${
                 isBn
-                  ? 'text-[clamp(1.38rem,5.8vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.28]'
-                  : 'text-[clamp(1.75rem,7vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.08]'
+                  ? 'text-[clamp(1.65rem,7.2vw,2.65rem)] sm:text-5xl lg:text-6xl leading-[1.28]'
+                  : 'text-[clamp(2rem,8.8vw,2.85rem)] sm:text-5xl lg:text-6xl leading-[1.08]'
               }`}
             >
               {rt(HERO_CONTENT.headline)}

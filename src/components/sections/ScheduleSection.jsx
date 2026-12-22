@@ -23,7 +23,7 @@ export function ScheduleSection() {
             <div className="overflow-hidden rounded-3xl bg-crimson-mesh text-white shadow-xl ring-1 ring-red-800">
               <div className="p-6 sm:p-8">
                 <div className="space-y-1">
-                  <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
+                  <p className="text-xl sm:text-2xl font-bold tracking-tight text-white">
                     {t(SCHEDULE_CONTENT.tithiCard.bengaliDate)}
                   </p>
                   <p className="text-base sm:text-lg font-semibold text-red-50">
