@@ -147,7 +147,14 @@ export function Footer({ onNavigate }) {
         {/* Bottom Copyright & Invocation Strip */}
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm font-semibold text-red-50/90 text-center sm:text-left">
-            {t(FOOTER_CONTENT.copyright)}
+            {t(FOOTER_CONTENT.copyrightPrefix)}{' '}
+            <span
+              className="font-en inline-block text-base font-normal leading-none align-[-0.06em]"
+              aria-hidden="true"
+            >
+              ©
+            </span>{' '}
+            {t(FOOTER_CONTENT.copyrightHolder)}
           </p>
 
           <div className="flex items-center gap-4">

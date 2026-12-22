@@ -1504,8 +1504,12 @@ export const FOOTER_CONTENT = {
     en: 'Oṁ Śrī Śrī Sarasvatyai Namaḥ',
     bn: 'ওঁ শ্রীশ্রীসরস্বত্যৈ নমঃ',
   },
-  copyright: {
-    en: '© 2026 Puja Udjapon Sub-Committee, Officers Club Dhaka. All rights reserved.',
-    bn: '© ২০২৬ পূজা উদযাপন উপকমিটি, অফিসার্স ক্লাব ঢাকা। সর্বস্বত্ব সংরক্ষিত।',
+  copyrightPrefix: {
+    en: 'All rights reserved',
+    bn: 'সর্বস্বত্ব সংরক্ষিত',
+  },
+  copyrightHolder: {
+    en: '2026 Puja Udjapon Sub-Committee, Officers Club Dhaka.',
+    bn: '২০২৬ পূজা উদযাপন উপকমিটি, অফিসার্স ক্লাব ঢাকা।',
   },
 };
