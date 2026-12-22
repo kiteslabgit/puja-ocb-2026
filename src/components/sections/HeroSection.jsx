@@ -38,8 +38,8 @@ export function HeroSection() {
       </div>
 
       {/* Main Content Split: Centered Vertically for Full-Height Scaling on Larger Monitors */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center w-full">
+      <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-4 lg:py-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center w-full">
           {/* Left 7 Columns — Centered Horizontally When Stacked on Smaller Screens, Left-Aligned on Desktop */}
           <div className="lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left">
             {/* Sacred Invocation Badge with Larger White Lotus */}
@@ -97,13 +97,13 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right 5 Columns — Frameless Direct 3:2 Height-to-Width Devi Saraswati Showcase */}
+          {/* Right 5 Columns — Enlarged Frameless Devi Saraswati Showcase */}
           <div className="lg:col-span-5 flex justify-center">
             <ResilientImage
               src={RESOURCES.heroMurti}
               fallback={RESOURCES.flickrPhotos.heroMain}
-              width={960}
-              height={1440}
+              width={1000}
+              height={1250}
               alt={
                 isBn
                   ? 'অফিসার্স ক্লাব ঢাকা শ্রীশ্রী সরস্বতী পূজা প্রতিমা'
@@ -111,7 +111,7 @@ export function HeroSection() {
               }
               loading="eager"
               fetchPriority="high"
-              className="w-full max-w-[18.5rem] sm:max-w-[21rem] lg:max-w-[23rem] xl:max-w-[25rem] aspect-[2/3] object-contain object-center select-none transition-transform duration-700 ease-out hover:scale-[1.02]"
+              className="w-full max-w-[23rem] sm:max-w-[27rem] lg:max-w-none lg:w-full xl:w-[32.5rem] xl:shrink-0 aspect-[4/5] object-contain object-center select-none transition-transform duration-700 ease-out hover:scale-[1.02]"
             />
           </div>
         </div>
