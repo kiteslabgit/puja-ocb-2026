@@ -82,7 +82,7 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
+            className={`text-[clamp(1.18rem,4.7vw,2.25rem)] sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
               isBn ? 'leading-[1.32]' : 'leading-[1.18]'
             }`}
           >
