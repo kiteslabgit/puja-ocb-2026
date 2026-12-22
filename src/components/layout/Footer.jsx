@@ -82,7 +82,7 @@ export function Footer({ onNavigate }) {
               </div>
 
               {/* Clean Text External Links Inside Box Border (No Underline) */}
-              <div className="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm font-semibold">
+              <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm font-semibold">
                 <a
                   href={RESOURCES.ocdWebsite}
                   target="_blank"
