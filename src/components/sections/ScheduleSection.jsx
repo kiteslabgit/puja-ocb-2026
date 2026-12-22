@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { useLanguage } from '../../context/LanguageContext';
 import { SCHEDULE_CONTENT } from '../../data/siteContent';
 import { downloadPujaCalendar } from '../../utils/calendar';
@@ -7,12 +6,6 @@ import { SectionHeader } from '../common/LotusMotif';
 
 export function ScheduleSection() {
   const { lang, t, isBn } = useLanguage();
-  const [dayFilter, setDayFilter] = useState('all');
-
-  const visibleEvents =
-    dayFilter === 'all'
-      ? SCHEDULE_CONTENT.events
-      : SCHEDULE_CONTENT.events.filter((ev) => ev.day === dayFilter);
 
   return (
     <section id="schedule" className="relative py-20 sm:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50">
@@ -80,39 +73,11 @@ export function ScheduleSection() {
             </div>
           </div>
 
-          {/* Right Column: Interactive Day Filter + Complete 8-Item Schedule */}
+          {/* Right Column: Complete 8-Item Schedule */}
           <div className="lg:col-span-7">
-            <div className="flex flex-wrap items-center justify-start gap-3 mb-6">
-              <div
-                role="tablist"
-                aria-label={isBn ? 'অনুষ্ঠানসূচি দিন অনুযায়ী দেখুন' : 'Filter Puja Schedule by Day'}
-                className="inline-flex flex-wrap gap-1.5 rounded-3xl sm:rounded-full bg-white p-1.5 shadow-xs border border-slate-200"
-              >
-                {SCHEDULE_CONTENT.filters.map((f) => {
-                  const active = dayFilter === f.id;
-                  return (
-                    <button
-                      key={f.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={active}
-                      onClick={() => setDayFilter(f.id)}
-                      className={`cursor-pointer rounded-full px-4 py-2 text-sm font-semibold transition-all duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-700/40 ${
-                        active
-                          ? 'bg-red-700 text-white shadow-sm'
-                          : 'text-slate-700 hover:bg-red-50 hover:text-red-700'
-                      }`}
-                    >
-                      {t(f.label)}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
             {/* Event List (Clean typographic layout, no icons or badge clutter) */}
             <div className="space-y-4">
-              {visibleEvents.map((ev, idx) => (
+              {SCHEDULE_CONTENT.events.map((ev, idx) => (
                 <article
                   key={ev.id}
                   className={`group relative rounded-2xl bg-white p-5 sm:p-6 transition-all duration-200 ring-1 ${
