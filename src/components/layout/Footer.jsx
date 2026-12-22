@@ -1,4 +1,4 @@
-import { ArrowUp, SquareArrowUpRightExit } from 'lucide-react';
+import { ArrowUp, Copyright, SquareArrowUpRightExit } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { FOOTER_CONTENT, RESOURCES, SITE_META } from '../../data/siteContent';
 import { BrandCrest } from '../common/BrandCrest';
@@ -148,12 +148,12 @@ export function Footer({ onNavigate }) {
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm font-semibold text-red-50/90 text-center sm:text-left">
             {t(FOOTER_CONTENT.copyrightPrefix)}{' '}
-            <span
-              className="font-en inline-block text-base font-normal leading-none align-[-0.06em]"
+            <Copyright
+              className="inline-block w-3.5 h-3.5 align-[-0.14em]"
+              strokeWidth={2.15}
               aria-hidden="true"
-            >
-              ©
-            </span>{' '}
+            />
+            <span className="sr-only">{isBn ? 'কপিরাইট' : 'Copyright'}</span>{' '}
             {t(FOOTER_CONTENT.copyrightHolder)}
           </p>
 
