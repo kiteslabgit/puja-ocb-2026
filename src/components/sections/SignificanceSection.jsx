@@ -5,7 +5,7 @@ import { SectionHeader } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function SignificanceSection() {
-  const { t, rt, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
   const paragraphs = rt(SIGNIFICANCE_CONTENT.storyParagraphs);
 
   return (
@@ -49,7 +49,7 @@ export function SignificanceSection() {
             />
 
             <p className="mt-6 text-lg font-semibold leading-relaxed text-slate-900">
-              {t(SIGNIFICANCE_CONTENT.lead)}
+              {rt(SIGNIFICANCE_CONTENT.lead)}
             </p>
 
             <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-600">
