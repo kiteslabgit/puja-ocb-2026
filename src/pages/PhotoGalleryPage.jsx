@@ -7,7 +7,7 @@ import { SectionLotusBadge } from '../components/common/LotusMotif';
 import { ResilientImage } from '../components/common/ResilientImage';
 
 export function PhotoGalleryPage({ onNavigate }) {
-  const { lang, t, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
   const [selectedYear, setSelectedYear] = useState('all');
   const [activeCategory, setActiveCategory] = useState('all');
   const [query, setQuery] = useState('');
@@ -129,7 +129,7 @@ export function PhotoGalleryPage({ onNavigate }) {
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">
-            {t(GALLERY_CONTENT.pageSubtitle)}
+            {rt(GALLERY_CONTENT.pageSubtitle)}
           </p>
 
           {/* Annual Edition Quick Jump Controls */}
@@ -315,10 +315,10 @@ export function PhotoGalleryPage({ onNavigate }) {
                             isBn ? 'leading-[1.3]' : 'leading-snug'
                           }`}
                         >
-                          {t(edition.title)}
+                          {rt(edition.title)}
                         </h2>
                         <p className="mt-2 max-w-3xl text-sm sm:text-base text-slate-600 leading-relaxed">
-                          {t(edition.summary)}
+                          {rt(edition.summary)}
                         </p>
                       </div>
 
@@ -364,10 +364,10 @@ export function PhotoGalleryPage({ onNavigate }) {
                             {t(item.year)}
                           </p>
                           <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
-                            {t(item.title)}
+                            {rt(item.title)}
                           </h3>
                           <p className="mt-1 text-sm text-white/85 line-clamp-2">
-                            {t(item.caption)}
+                            {rt(item.caption)}
                           </p>
                         </div>
                       </button>

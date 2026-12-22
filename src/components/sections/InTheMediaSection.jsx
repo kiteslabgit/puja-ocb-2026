@@ -5,7 +5,7 @@ import { MEDIA_CONTENT, RESOURCES } from '../../data/siteContent';
 import { SectionHeader } from '../common/LotusMotif';
 
 export function InTheMediaSection() {
-  const { lang, t, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
   const [selectedArticle, setSelectedArticle] = useState(null);
 
   const getLogoSrc = (article) => {
@@ -60,11 +60,11 @@ export function InTheMediaSection() {
                 </div>
 
                 <h3 className="mt-4 text-lg sm:text-xl font-bold text-slate-900 leading-snug group-hover:text-red-700 transition-colors">
-                  {t(article.headline)}
+                  {rt(article.headline)}
                 </h3>
 
                 <p className="mt-3 text-sm leading-relaxed text-slate-600">
-                  {t(article.excerpt)}
+                  {rt(article.excerpt)}
                 </p>
               </div>
 
@@ -123,10 +123,10 @@ export function InTheMediaSection() {
                 {t(selectedArticle.date)} · {t(selectedArticle.category)}
               </p>
               <h3 className="mt-3 text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
-                {t(selectedArticle.headline)}
+                {rt(selectedArticle.headline)}
               </h3>
               <p className="mt-4 text-base leading-relaxed text-slate-700">
-                {t(selectedArticle.fullSummary)}
+                {rt(selectedArticle.fullSummary)}
               </p>
               <div className="mt-6 pt-5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
                 <a

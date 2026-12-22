@@ -6,7 +6,7 @@ import { formatDigits } from '../../utils/format';
 import { SectionHeader } from '../common/LotusMotif';
 
 export function PublicationsSection() {
-  const { lang, t, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
   const [category, setCategory] = useState('all');
   const [query, setQuery] = useState('');
   const [readingPub, setReadingPub] = useState(null);
@@ -155,9 +155,9 @@ export function PublicationsSection() {
 
                 {/* Card Details & Actions */}
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-sm font-semibold text-red-700">{t(pub.editor)}</p>
+                  <p className="text-sm font-semibold text-red-700">{rt(pub.editor)}</p>
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600 flex-1">
-                    {t(pub.synopsis)}
+                    {rt(pub.synopsis)}
                   </p>
 
                   <div className="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-slate-200/80">
@@ -250,7 +250,7 @@ export function PublicationsSection() {
             <div className="flex-1 overflow-y-auto px-6 py-8 sm:px-12 sm:py-10 bg-white">
               {(() => {
                 const pg = readingPub.readerPages[pageIdx];
-                const bodyLines = t(pg.body);
+                const bodyLines = rt(pg.body);
                 return (
                   <div className="mx-auto max-w-2xl">
                     <p className="text-sm font-bold uppercase tracking-wider text-red-700">

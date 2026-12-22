@@ -5,8 +5,8 @@ import { SectionHeader } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function SignificanceSection() {
-  const { t, isBn } = useLanguage();
-  const paragraphs = t(SIGNIFICANCE_CONTENT.storyParagraphs);
+  const { t, rt, isBn } = useLanguage();
+  const paragraphs = rt(SIGNIFICANCE_CONTENT.storyParagraphs);
 
   return (
     <section id="significance" className="relative py-20 sm:py-24 bg-gradient-to-b from-red-50 via-white to-red-50 overflow-hidden">

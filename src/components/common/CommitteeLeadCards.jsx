@@ -6,7 +6,7 @@ import { COMMITTEE_CONTENT } from '../../data/siteContent';
  * studio background with zero distracting motifs behind the portraits.
  */
 export function CommitteeLeadCards() {
-  const { t } = useLanguage();
+  const { t, rt } = useLanguage();
 
   return (
     <div className="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-3 gap-7">
@@ -41,10 +41,10 @@ export function CommitteeLeadCards() {
               {t(member.name)}
             </h3>
             <p className="mt-1.5 text-sm font-semibold text-red-700 leading-relaxed">
-              {t(member.role)}
+              {rt(member.role)}
             </p>
             <p className="mt-1 text-sm text-slate-500">
-              {t(member.org)}
+              {rt(member.org)}
             </p>
           </div>
         </article>

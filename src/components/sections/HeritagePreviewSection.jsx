@@ -5,7 +5,7 @@ import { SectionLotusBadge } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function HeritagePreviewSection({ onOpenHeritagePage }) {
-  const { t, isBn } = useLanguage();
+  const { t, rt, isBn } = useLanguage();
 
   return (
     <section className="relative py-20 sm:py-24 bg-white overflow-hidden">
@@ -21,11 +21,11 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                   isBn ? 'leading-[1.3]' : 'leading-tight'
                 }`}
               >
-                {t(TIMELINE_CONTENT.pageCtaTitle)}
+                {rt(TIMELINE_CONTENT.pageCtaTitle)}
               </h2>
 
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                {t(TIMELINE_CONTENT.pageCtaDesc)}
+                {rt(TIMELINE_CONTENT.pageCtaDesc)}
               </p>
 
               <div className="mt-8">

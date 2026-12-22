@@ -5,8 +5,8 @@ import { BrandCrest } from '../common/BrandCrest';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function Footer({ onNavigate }) {
-  const { t, isBn } = useLanguage();
-  const addressLines = t(FOOTER_CONTENT.addressLines);
+  const { t, rt, isBn } = useLanguage();
+  const addressLines = rt(FOOTER_CONTENT.addressLines);
 
   const handleNavClick = (e, item) => {
     e.preventDefault();
@@ -149,14 +149,14 @@ export function Footer({ onNavigate }) {
         {/* Bottom Copyright & Invocation Strip */}
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm font-semibold text-red-50/90 text-center sm:text-left">
-            {t(FOOTER_CONTENT.copyrightPrefix)}{' '}
+            {rt(FOOTER_CONTENT.copyrightPrefix)}{' '}
             <Copyright
               className="inline-block w-3.5 h-3.5 align-[-0.14em]"
               strokeWidth={2.15}
               aria-hidden="true"
             />
             <span className="sr-only">{isBn ? 'কপিরাইট' : 'Copyright'}</span>{' '}
-            {t(FOOTER_CONTENT.copyrightHolder)}
+            {rt(FOOTER_CONTENT.copyrightHolder)}
           </p>
 
           <div className="flex items-center gap-4">

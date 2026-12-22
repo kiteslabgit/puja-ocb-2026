@@ -5,7 +5,7 @@ import { formatDigits } from '../../utils/format';
 import { SectionHeader } from '../common/LotusMotif';
 
 export function ScheduleSection() {
-  const { lang, t, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
 
   return (
     <section id="schedule" className="relative py-20 sm:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50">
@@ -121,7 +121,7 @@ export function ScheduleSection() {
                         {t(ev.title)}
                       </h3>
                       <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-                        {t(ev.description)}
+                        {rt(ev.description)}
                       </p>
                     </div>
                   </div>

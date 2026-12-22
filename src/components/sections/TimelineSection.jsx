@@ -4,7 +4,7 @@ import { LotusIcon, SectionHeader } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function TimelineSection() {
-  const { t, isBn } = useLanguage();
+  const { t, rt, isBn } = useLanguage();
 
   return (
     <section id="timeline" className="relative py-20 sm:py-24 bg-white overflow-hidden">
@@ -112,7 +112,7 @@ export function TimelineSection() {
                             item.isCurrent ? 'text-white' : 'text-slate-900'
                           }`}
                         >
-                          {t(item.title)}
+                          {rt(item.title)}
                         </h3>
 
                         <p
@@ -120,7 +120,7 @@ export function TimelineSection() {
                             item.isCurrent ? 'text-white/85' : 'text-slate-600'
                           }`}
                         >
-                          {t(item.description)}
+                          {rt(item.description)}
                         </p>
                       </div>
                     </article>

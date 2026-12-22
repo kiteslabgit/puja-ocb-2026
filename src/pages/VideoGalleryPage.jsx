@@ -8,7 +8,7 @@ import { SectionLotusBadge } from '../components/common/LotusMotif';
 import { ResilientImage } from '../components/common/ResilientImage';
 
 export function VideoGalleryPage({ onNavigate }) {
-  const { lang, t, isBn } = useLanguage();
+  const { lang, t, rt, isBn } = useLanguage();
   const [selectedYear, setSelectedYear] = useState('all');
   const [activeCategory, setActiveCategory] = useState('all');
   const [query, setQuery] = useState('');
@@ -234,7 +234,7 @@ export function VideoGalleryPage({ onNavigate }) {
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">
-            {t(VIDEO_GALLERY_META.pageSubtitle)}
+            {rt(VIDEO_GALLERY_META.pageSubtitle)}
           </p>
 
           {/* Annual Edition Quick Jump & Official Channel CTA */}
@@ -444,10 +444,10 @@ export function VideoGalleryPage({ onNavigate }) {
                               isBn ? 'leading-[1.3]' : 'leading-snug'
                             }`}
                           >
-                            {t(edition.title)}
+                            {rt(edition.title)}
                           </h2>
                           <p className="mt-2 max-w-3xl text-sm sm:text-base text-slate-600 leading-relaxed">
-                            {t(edition.summary)}
+                            {rt(edition.summary)}
                           </p>
                         </div>
 

@@ -5,7 +5,7 @@ import { LotusIcon } from '../common/LotusMotif';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function HeroSection() {
-  const { t, isBn } = useLanguage();
+  const { t, rt, isBn } = useLanguage();
 
   return (
     <section
@@ -65,17 +65,17 @@ export function HeroSection() {
             </p>
 
             <h1
-              className={`hero-title-shimmer py-1 font-bold tracking-tight ${
+              className={`hero-title-shimmer whitespace-nowrap py-1 font-bold tracking-tight ${
                 isBn
-                  ? 'text-[clamp(1.55rem,6.2vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.28]'
-                  : 'text-[clamp(1.85rem,7.2vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.08]'
+                  ? 'text-[clamp(1.38rem,5.8vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.28]'
+                  : 'text-[clamp(1.75rem,7vw,2.25rem)] sm:text-5xl lg:text-6xl leading-[1.08]'
               }`}
             >
-              {t(HERO_CONTENT.headline)}
+              {rt(HERO_CONTENT.headline)}
             </h1>
 
             <p className="mt-6 mx-auto lg:mx-0 max-w-2xl text-base sm:text-lg text-white/90 leading-relaxed">
-              {t(HERO_CONTENT.subheadline)}
+              {rt(HERO_CONTENT.subheadline)}
             </p>
 
             {/* Dual Icon CTAs */}

@@ -3,7 +3,7 @@ import { DISCUSSION_CONTENT } from '../../data/siteContent';
 import { SectionHeader } from '../common/LotusMotif';
 
 export function DiscussionSection() {
-  const { t } = useLanguage();
+  const { t, rt } = useLanguage();
 
   return (
     <section id="discussion" className="relative py-20 sm:py-24 bg-white">
@@ -36,7 +36,7 @@ export function DiscussionSection() {
               {t(DISCUSSION_CONTENT.chairperson.name)}
             </h3>
             <p className="mt-2 text-sm sm:text-base text-white/85 leading-relaxed">
-              {t(DISCUSSION_CONTENT.chairperson.designation)}
+              {rt(DISCUSSION_CONTENT.chairperson.designation)}
             </p>
           </div>
         </div>
@@ -118,7 +118,7 @@ export function DiscussionSection() {
                     {t(speaker.name)}
                   </h4>
                   <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                    {t(speaker.designation)}
+                    {rt(speaker.designation)}
                   </p>
                 </div>
               </div>

@@ -3,8 +3,8 @@ import { INVITATION_CONTENT, RESOURCES } from '../../data/siteContent';
 import { LotusIcon, SectionHeader } from '../common/LotusMotif';
 
 export function InvitationSection() {
-  const { t, isBn } = useLanguage();
-  const paragraphs = t(INVITATION_CONTENT.bodyParagraphs);
+  const { t, rt, isBn } = useLanguage();
+  const paragraphs = rt(INVITATION_CONTENT.bodyParagraphs);
 
   const sectionTitle = isBn ? (
     <>
@@ -90,7 +90,7 @@ export function InvitationSection() {
                       {t(host.name)}
                     </h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-                      {t(host.role)}
+                      {rt(host.role)}
                     </p>
                   </div>
                 ))}

@@ -6,7 +6,7 @@ import { SignificanceSection } from '../components/sections/SignificanceSection'
 import { TimelineSection } from '../components/sections/TimelineSection';
 
 export function HeritageTimelinePage({ onNavigate }) {
-  const { t, isBn } = useLanguage();
+  const { rt, isBn } = useLanguage();
 
   return (
     <div>
@@ -41,15 +41,15 @@ export function HeritageTimelinePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-3xl sm:text-5xl font-bold tracking-tight text-white ${
+            className={`text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
               isBn ? 'leading-[1.28]' : 'leading-[1.15]'
             }`}
           >
-            {t(TIMELINE_CONTENT.pageCtaTitle)}
+            {rt(TIMELINE_CONTENT.pageCtaTitle)}
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">
-            {t(TIMELINE_CONTENT.pageCtaDesc)}
+            {rt(TIMELINE_CONTENT.pageCtaDesc)}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

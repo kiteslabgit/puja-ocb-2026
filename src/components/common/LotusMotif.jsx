@@ -1,4 +1,4 @@
-import { useLanguage } from '../../context/LanguageContext';
+import { renderNoWrapText, useLanguage } from '../../context/LanguageContext';
 import { SITE_META } from '../../data/siteContent';
 
 export function LotusIcon({ className = 'w-8 h-6', color = '#B91C1C' }) {
@@ -100,7 +100,7 @@ export function LotusSectionWatermark() {
  * Unified Lotus badge rendered consistently across every section and subpage header.
  */
 export function SectionLotusBadge({ light = false, whiteBg = false, className = '' }) {
-  const { t } = useLanguage();
+  const { rt } = useLanguage();
   const surfaceClass = light
     ? 'bg-white/12 text-red-50 border border-white/25 backdrop-blur-sm'
     : whiteBg
@@ -109,10 +109,10 @@ export function SectionLotusBadge({ light = false, whiteBg = false, className = 
 
   return (
     <div
-      className={`inline-flex max-w-full items-center justify-center gap-2.5 rounded-full px-4 py-1.5 text-center text-sm font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
+      className={`inline-flex max-w-full flex-wrap items-center justify-center gap-x-2.5 gap-y-1 rounded-full px-4 py-1.5 text-center text-sm font-semibold tracking-wider uppercase mb-4 ${surfaceClass} ${className}`}
     >
       <LotusIcon className="w-6 h-4 shrink-0" color={light ? '#FFFFFF' : '#B91C1C'} />
-      <span>{t(SITE_META.sectionBadge)}</span>
+      <span>{rt(SITE_META.sectionBadge)}</span>
     </div>
   );
 }
@@ -125,11 +125,11 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
       {eyebrow !== false && <SectionLotusBadge light={light} />}
 
       <h2
-        className={`text-balance text-[clamp(1.18rem,4.8vw,1.75rem)] sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
+        className={`text-balance text-[clamp(1.1rem,4.4vw,1.75rem)] sm:text-4xl lg:text-[2.65rem] font-bold tracking-tight ${
           isBn ? 'leading-[1.28]' : 'leading-[1.18]'
         } ${light ? 'text-white' : 'text-red-700'}`}
       >
-        {title}
+        {typeof title === 'string' ? renderNoWrapText(title) : title}
       </h2>
 
       <div className={`mt-5 flex items-center gap-3.5 ${isLeft ? 'justify-start' : 'justify-center'}`}>
@@ -152,7 +152,7 @@ export function SectionHeader({ eyebrow, title, subtitle, light = false, align =
             light ? 'text-white/85' : 'text-slate-600'
           }`}
         >
-          {subtitle}
+          {typeof subtitle === 'string' ? renderNoWrapText(subtitle) : subtitle}
         </p>
       )}
     </div>

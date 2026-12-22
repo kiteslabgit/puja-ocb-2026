@@ -26,7 +26,7 @@ function PatronMonogram({ initials }) {
 }
 
 export function ExecutiveCommitteePage({ onNavigate }) {
-  const { t, isBn } = useLanguage();
+  const { t, rt, isBn } = useLanguage();
   const [groupFilter, setGroupFilter] = useState('all');
   const [query, setQuery] = useState('');
 
@@ -82,16 +82,16 @@ export function ExecutiveCommitteePage({ onNavigate }) {
           <SectionLotusBadge light />
 
           <h1
-            className={`text-[clamp(1.18rem,4.7vw,2.25rem)] sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
+            className={`text-[clamp(1.05rem,4.3vw,2.25rem)] sm:text-4xl lg:text-5xl font-bold tracking-tight text-white ${
               isBn ? 'leading-[1.32]' : 'leading-[1.18]'
             }`}
           >
-            <span className="block">{t(COMMITTEE_CONTENT.pageTitleOrg)}</span>
-            <span className="block mt-1">{t(COMMITTEE_CONTENT.pageTitle)}</span>
+            <span className="block whitespace-nowrap">{rt(COMMITTEE_CONTENT.pageTitleOrg)}</span>
+            <span className="block whitespace-nowrap mt-1">{rt(COMMITTEE_CONTENT.pageTitle)}</span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base sm:text-lg text-white/90 leading-relaxed">
-            {t(COMMITTEE_CONTENT.pageSubtitle)}
+            {rt(COMMITTEE_CONTENT.pageSubtitle)}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

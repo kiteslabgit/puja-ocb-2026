@@ -24,6 +24,9 @@ const NON_BREAKING_PHRASES = [
   [/Officers Club Dhaka/g, 'Officers\u00A0Club\u00A0Dhaka'],
 ];
 
+const NOWRAP_SPLIT_REGEX =
+  /(শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা\u00A0২০২৬|শ্রীশ্রী\u00A0সরস্বতী\u00A0পূজা(?:র)?|সরস্বতী\u00A0পূজা\u00A0২০২৬|বাণী\u00A0অর্চনা\u00A0১৪৩২|পূজা\u00A0উদযাপন\u00A0উপকমিটি\u00A0\(২০২৪\u00A0\u2060–\u2060\u00A0২০২৬\)|পূজা\u00A0উদযাপন\u00A0উপকমিটি(?:র)?|অফিসার্স\u00A0ক্লাব\u00A0ঢাকা(?:র|য়)?|Saraswati\u00A0Puja\u00A02026|Saraswati\u00A0Puja|Bani\u00A0Archana\u00A01432|Puja\u00A0Udjapon\u00A0Sub\u2011Committee\u00A0\(2024\u00A0\u2060–\u2060\u00A02026\)|Puja\u00A0Udjapon\u00A0Sub\u2011Committee|Officers\u00A0Club\u00A0Dhaka)/g;
+
 function protectPhrases(value) {
   if (typeof value !== 'string') return value;
   let result = value;
@@ -31,6 +34,22 @@ function protectPhrases(value) {
     result = result.replace(pattern, replacement);
   }
   return result;
+}
+
+export function renderNoWrapText(value) {
+  if (typeof value !== 'string') return value;
+  const protectedStr = protectPhrases(value);
+  const parts = protectedStr.split(NOWRAP_SPLIT_REGEX);
+  if (parts.length === 1) return protectedStr;
+  return parts.map((part, idx) =>
+    idx % 2 === 1 ? (
+      <span key={idx} className="whitespace-nowrap">
+        {part}
+      </span>
+    ) : (
+      part
+    )
+  );
 }
 
 const LanguageContext = createContext(null);
@@ -74,6 +93,13 @@ export function LanguageProvider({ children }) {
           typeof entry === 'string' ? entry : (entry[lang] ?? entry.en ?? '');
         if (Array.isArray(resolved)) return resolved.map(protectPhrases);
         return protectPhrases(resolved);
+      },
+      rt: (entry) => {
+        if (entry == null) return '';
+        const resolved =
+          typeof entry === 'string' ? entry : (entry[lang] ?? entry.en ?? '');
+        if (Array.isArray(resolved)) return resolved.map(renderNoWrapText);
+        return renderNoWrapText(resolved);
       },
     }),
     [lang]
