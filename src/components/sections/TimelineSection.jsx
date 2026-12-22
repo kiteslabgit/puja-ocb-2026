@@ -86,6 +86,7 @@ export function TimelineSection() {
                             src={item.photo}
                             fallback={RESOURCES.heroArtFallback}
                             alt={t(item.title)}
+                            style={{ objectPosition: item.objectPosition || '50% 15%' }}
                             className="h-full w-full object-cover"
                           />
                           <div

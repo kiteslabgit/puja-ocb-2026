@@ -732,6 +732,7 @@ export const TIMELINE_CONTENT = {
         bn: '২৩ জানুয়ারি ২০২৬ তারিখে মাননীয় উপদেষ্টাগণ, ভারত-নেপাল-ভুটানের কূটনীতিকবৃন্দ ও মন্ত্রিপরিষদ সচিবের উপস্থিতিতে আলোচনা, পুষ্পাঞ্জলি, হাতেখড়ি এবং ‘মঙ্গলালোক ১৪৩২’ ডিজিটাল আর্কাইভের যাত্রা।',
       },
       photo: RESOURCES.flickrPhotos.heroMain,
+      objectPosition: '50% 12%',
       isCurrent: true,
     },
     {
@@ -747,6 +748,7 @@ export const TIMELINE_CONTENT = {
         bn: 'মঙ্গল প্রদীপ প্রজ্বলন, ‘মঙ্গলালোক’ স্মরণিকার মোড়ক উন্মোচন এবং সমাজকল্যাণমূলক মানবিক সহায়তার মধ্য দিয়ে ১৪৩১ বঙ্গাব্দের বাণী অর্চনা ব্যাপক প্রশংসা অর্জন করে।',
       },
       photo: RESOURCES.flickrPhotos.ceremonyFour,
+      objectPosition: '50% 42%',
       isCurrent: false,
     },
     {
@@ -762,6 +764,7 @@ export const TIMELINE_CONTENT = {
         bn: '১৪ ফেব্রুয়ারি ২০২৪ তারিখে সরস্বতী পূজা ও পহেলা ফাল্গুনের অপূর্ব মেলবন্ধনে শিশুদের হাতেখড়ি, বসন্তবরণ ও মনোজ্ঞ সাংস্কৃতিক সন্ধ্যা আয়োজিত হয়।',
       },
       photo: RESOURCES.flickrPhotos.ceremonyFive,
+      objectPosition: '50% 28%',
       isCurrent: false,
     },
     {
@@ -899,6 +902,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2026',
       src: RESOURCES.flickrPhotos.heroMain,
       fallback: RESOURCES.heroArtFallback,
+      objectPosition: '50% 15%',
       category: 'pratima',
       year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
@@ -915,6 +919,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2026',
       src: RESOURCES.flickrPhotos.ceremonyTwo,
       fallback: RESOURCES.significanceArt,
+      objectPosition: '58% 12%',
       category: 'rituals',
       year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
@@ -931,6 +936,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2026',
       src: RESOURCES.flickrPhotos.ceremonyThree,
       fallback: RESOURCES.heroArtFallback,
+      objectPosition: '50% 20%',
       category: 'heritage',
       year: { en: '2026 · 1432', bn: '২০২৬ · ১৪৩২' },
       title: {
@@ -947,6 +953,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2025',
       src: RESOURCES.flickrPhotos.ceremonyFour,
       fallback: RESOURCES.significanceArt,
+      objectPosition: '50% 42%',
       category: 'pratima',
       year: { en: '2025 · 1431', bn: '২০২৫ · ১৪৩১' },
       title: {
@@ -963,6 +970,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2025',
       src: RESOURCES.flickrPhotos.ceremonyFive,
       fallback: RESOURCES.heroArtFallback,
+      objectPosition: '50% 28%',
       category: 'rituals',
       year: { en: '2025 · 1431', bn: '২০২৫ · ১৪৩১' },
       title: {
@@ -979,6 +987,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2024',
       src: RESOURCES.flickrPhotos.ceremonySix,
       fallback: RESOURCES.significanceArt,
+      objectPosition: '50% 10%',
       category: 'heritage',
       year: { en: '2024 · 1430', bn: '২০২৪ · ১৪৩০' },
       title: {
@@ -995,6 +1004,7 @@ export const GALLERY_CONTENT = {
       yearKey: '2024',
       src: RESOURCES.significanceArt,
       fallback: RESOURCES.heroArtFallback,
+      objectPosition: '50% 50%',
       category: 'rituals',
       year: { en: '2024 · 1430', bn: '২০২৪ · ১৪৩০' },
       title: {

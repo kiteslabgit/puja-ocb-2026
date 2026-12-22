@@ -48,6 +48,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                     src={RESOURCES.flickrPhotos.ceremonySix}
                     fallback={RESOURCES.significanceArt}
                     alt={t(SIGNIFICANCE_CONTENT.title)}
+                    style={{ objectPosition: '50% 10%' }}
                     className="h-full w-full object-cover"
                   />
                 </div>
@@ -58,6 +59,7 @@ export function HeritagePreviewSection({ onOpenHeritagePage }) {
                     src={RESOURCES.flickrPhotos.ceremonyFive}
                     fallback={RESOURCES.heroArtFallback}
                     alt={t(TIMELINE_CONTENT.title)}
+                    style={{ objectPosition: '50% 28%' }}
                     className="h-full w-full object-cover"
                   />
                 </div>

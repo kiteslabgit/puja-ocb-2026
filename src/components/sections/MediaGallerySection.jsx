@@ -77,6 +77,7 @@ export function MediaGallerySection({ onOpenPhotoGalleryPage }) {
                 src={item.src}
                 fallback={item.fallback}
                 alt={t(item.title)}
+                style={{ objectPosition: item.objectPosition || '50% 20%' }}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent opacity-90 group-hover:opacity-100 transition-opacity" />

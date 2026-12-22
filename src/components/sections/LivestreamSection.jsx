@@ -62,6 +62,7 @@ export function LivestreamSection() {
                 }
                 fallback={RESOURCES.heroArtFallback}
                 alt={t(current.name)}
+                style={{ objectPosition: isYoutube ? '58% 12%' : '50% 42%' }}
                 className="h-full w-full object-cover opacity-55"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-red-950/90 via-red-800/50 to-red-800/25" />
