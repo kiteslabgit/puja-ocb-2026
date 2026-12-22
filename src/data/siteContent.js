@@ -4,7 +4,7 @@ export const RESOURCES = {
   facebookPhotoUrl: 'https://www.facebook.com/photo/?fbid=420265580216596&set=a.420265550216599',
   youtubeChannelUrl: 'https://www.youtube.com/@OfficersClubPuja',
   logoLocal: '/images/ocd-logo.png',
-  heroMurti: '/images/saraswati-hero-prabhamandala.webp',
+  heroMurti: '/images/saraswati-hero-final.webp',
   heroArtFallback: '/images/saraswati-hero-art.jpg',
   significanceArt: '/images/significance-offerings.jpg',
   flickrPhotos: {
