@@ -97,21 +97,29 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right 5 Columns — Centered Horizontally When Stacked on Smaller Screens */}
+          {/* Right 5 Columns — Graphically Enhanced Devi Saraswati Hero Showcase */}
           <div className="lg:col-span-5 flex justify-center lg:block">
             <div className="relative w-full mx-auto max-w-md sm:max-w-lg lg:max-w-none">
-              <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-white/20 via-red-800/75 to-red-950/85 p-2.5 ring-1 ring-white/25 shadow-2xl">
-                <div className="relative aspect-[4/3] sm:aspect-[5/4] overflow-hidden rounded-[1.25rem] bg-red-950">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-4 rounded-[2.25rem] opacity-70 blur-2xl"
+                style={{
+                  background:
+                    'radial-gradient(circle at 50% 42%, rgba(254, 226, 226, 0.24) 0%, rgba(185, 28, 28, 0.28) 48%, transparent 76%)',
+                }}
+              />
+              <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-white/20 via-red-800/75 to-red-950/90 p-2 ring-1 ring-white/25 shadow-[0_24px_70px_rgba(69,10,10,0.55)]">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-[1.3rem] bg-red-950">
                   <ResilientImage
-                    src={RESOURCES.flickrPhotos.heroMain}
-                    fallback={RESOURCES.significanceArt}
+                    src={RESOURCES.heroMurti}
+                    fallback={RESOURCES.flickrPhotos.heroMain}
                     alt={
                       isBn
                         ? 'অফিসার্স ক্লাব ঢাকা শ্রীশ্রী সরস্বতী পূজা প্রতিমা'
                         : 'Devi Shri Shri Saraswati at Officers Club Dhaka'
                     }
                     loading="eager"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                    className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
                   />
                 </div>
               </div>
