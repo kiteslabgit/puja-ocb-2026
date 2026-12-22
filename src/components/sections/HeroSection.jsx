@@ -38,8 +38,8 @@ export function HeroSection() {
       </div>
 
       {/* Main Content Split: Centered Vertically for Full-Height Scaling on Larger Monitors */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
+      <div className="relative z-10 mx-auto max-w-7xl w-full flex-1 flex items-center px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center w-full">
           {/* Left 7 Columns — Centered Horizontally When Stacked on Smaller Screens, Left-Aligned on Desktop */}
           <div className="lg:col-span-7 flex flex-col items-center text-center lg:items-start lg:text-left">
             {/* Sacred Invocation Badge with Larger White Lotus */}
@@ -97,33 +97,22 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right 5 Columns — Graphically Enhanced Devi Saraswati Hero Showcase */}
-          <div className="lg:col-span-5 flex justify-center lg:block">
-            <div className="relative w-full mx-auto max-w-md sm:max-w-lg lg:max-w-none">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -inset-4 rounded-[2.25rem] opacity-70 blur-2xl"
-                style={{
-                  background:
-                    'radial-gradient(circle at 50% 42%, rgba(254, 226, 226, 0.24) 0%, rgba(185, 28, 28, 0.28) 48%, transparent 76%)',
-                }}
-              />
-              <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-white/20 via-red-800/75 to-red-950/90 p-2 ring-1 ring-white/25 shadow-[0_24px_70px_rgba(69,10,10,0.55)]">
-                <div className="relative aspect-[4/3] overflow-hidden rounded-[1.3rem] bg-red-950">
-                  <ResilientImage
-                    src={RESOURCES.heroMurti}
-                    fallback={RESOURCES.flickrPhotos.heroMain}
-                    alt={
-                      isBn
-                        ? 'অফিসার্স ক্লাব ঢাকা শ্রীশ্রী সরস্বতী পূজা প্রতিমা'
-                        : 'Devi Shri Shri Saraswati at Officers Club Dhaka'
-                    }
-                    loading="eager"
-                    className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
-                  />
-                </div>
-              </div>
-            </div>
+          {/* Right 5 Columns — Frameless Direct 3:2 Height-to-Width Devi Saraswati Showcase */}
+          <div className="lg:col-span-5 flex justify-center">
+            <ResilientImage
+              src={RESOURCES.heroMurti}
+              fallback={RESOURCES.flickrPhotos.heroMain}
+              width={960}
+              height={1440}
+              alt={
+                isBn
+                  ? 'অফিসার্স ক্লাব ঢাকা শ্রীশ্রী সরস্বতী পূজা প্রতিমা'
+                  : 'Devi Shri Shri Saraswati at Officers Club Dhaka'
+              }
+              loading="eager"
+              fetchPriority="high"
+              className="w-full max-w-[18.5rem] sm:max-w-[21rem] lg:max-w-[23rem] xl:max-w-[25rem] aspect-[2/3] object-contain object-center select-none transition-transform duration-700 ease-out hover:scale-[1.02]"
+            />
           </div>
         </div>
       </div>
