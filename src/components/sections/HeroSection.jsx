@@ -102,8 +102,8 @@ export function HeroSection() {
             <ResilientImage
               src={RESOURCES.heroMurti}
               fallback={RESOURCES.flickrPhotos.heroMain}
-              width={960}
-              height={1040}
+              width={1040}
+              height={1140}
               alt={
                 isBn
                   ? 'অফিসার্স ক্লাব ঢাকা শ্রীশ্রী সরস্বতী পূজা প্রতিমা'
@@ -111,7 +111,7 @@ export function HeroSection() {
               }
               loading="eager"
               fetchPriority="high"
-              className="w-full max-w-[24rem] sm:max-w-[29rem] lg:max-w-none lg:w-full xl:w-[34rem] xl:shrink-0 aspect-[12/13] object-contain object-center select-none transition-transform duration-700 ease-out hover:scale-[1.02]"
+              className="w-full max-w-[24rem] sm:max-w-[29rem] lg:max-w-none lg:w-full xl:w-[34.5rem] xl:shrink-0 aspect-[52/57] object-contain object-center select-none transition-transform duration-700 ease-out hover:scale-[1.02]"
             />
           </div>
         </div>
