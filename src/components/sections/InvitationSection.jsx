@@ -3,17 +3,17 @@ import { INVITATION_CONTENT, RESOURCES } from '../../data/siteContent';
 import { LotusIcon, SectionHeader } from '../common/LotusMotif';
 
 export function InvitationSection() {
-  const { lang, t, isBn } = useLanguage();
-  const paragraphs = INVITATION_CONTENT.bodyParagraphs[lang];
+  const { t, isBn } = useLanguage();
+  const paragraphs = t(INVITATION_CONTENT.bodyParagraphs);
 
   const sectionTitle = isBn ? (
     <>
-      অফিসার্স ক্লাব ঢাকা আয়োজিত{' '}
+      <span className="whitespace-nowrap">অফিসার্স ক্লাব ঢাকা</span> আয়োজিত{' '}
       <span className="whitespace-nowrap">বাণী অর্চনা ১৪৩২</span>
     </>
   ) : (
     <>
-      Officers Club Dhaka Presents{' '}
+      <span className="whitespace-nowrap">Officers Club Dhaka</span> Presents{' '}
       <span className="whitespace-nowrap">Bani Archana 1432</span>
     </>
   );

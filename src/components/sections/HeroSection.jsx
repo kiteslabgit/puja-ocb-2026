@@ -53,12 +53,12 @@ export function HeroSection() {
             <p className="hero-eyebrow-tracking text-sm sm:text-base font-semibold capitalize text-red-50/95 mb-4">
               {isBn ? (
                 <>
-                  অফিসার্স ক্লাব ঢাকা আয়োজিত{' '}
+                  <span className="whitespace-nowrap">অফিসার্স ক্লাব ঢাকা</span> আয়োজিত{' '}
                   <span className="whitespace-nowrap">বাণী অর্চনা ১৪৩২</span>
                 </>
               ) : (
                 <>
-                  Officers Club Dhaka Presents{' '}
+                  <span className="whitespace-nowrap">Officers Club Dhaka</span> Presents{' '}
                   <span className="whitespace-nowrap">Bani Archana 1432</span>
                 </>
               )}

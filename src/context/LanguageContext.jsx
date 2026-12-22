@@ -2,6 +2,22 @@ import { createContext, useContext, useLayoutEffect, useMemo, useState } from 'r
 
 const STORAGE_KEY = 'ocd-saraswati-puja-2026-lang';
 
+const NON_BREAKING_PHRASES = [
+  [/অফিসার্স ক্লাব ঢাকা/g, 'অফিসার্স\u00A0ক্লাব\u00A0ঢাকা'],
+  [/বাণী অর্চনা ১৪৩২/g, 'বাণী\u00A0অর্চনা\u00A0১৪৩২'],
+  [/Officers Club Dhaka/g, 'Officers\u00A0Club\u00A0Dhaka'],
+  [/Bani Archana 1432/g, 'Bani\u00A0Archana\u00A01432'],
+];
+
+function protectPhrases(value) {
+  if (typeof value !== 'string') return value;
+  let result = value;
+  for (const [pattern, replacement] of NON_BREAKING_PHRASES) {
+    result = result.replace(pattern, replacement);
+  }
+  return result;
+}
+
 const LanguageContext = createContext(null);
 
 export function LanguageProvider({ children }) {
@@ -39,8 +55,10 @@ export function LanguageProvider({ children }) {
       toggleLang: () => setLang((prev) => (prev === 'en' ? 'bn' : 'en')),
       t: (entry) => {
         if (entry == null) return '';
-        if (typeof entry === 'string') return entry;
-        return entry[lang] ?? entry.en ?? '';
+        const resolved =
+          typeof entry === 'string' ? entry : (entry[lang] ?? entry.en ?? '');
+        if (Array.isArray(resolved)) return resolved.map(protectPhrases);
+        return protectPhrases(resolved);
       },
     }),
     [lang]

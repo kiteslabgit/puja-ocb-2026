@@ -250,7 +250,7 @@ export function PublicationsSection() {
             <div className="flex-1 overflow-y-auto px-6 py-8 sm:px-12 sm:py-10 bg-white">
               {(() => {
                 const pg = readingPub.readerPages[pageIdx];
-                const bodyLines = pg.body[lang] ?? pg.body.en;
+                const bodyLines = t(pg.body);
                 return (
                   <div className="mx-auto max-w-2xl">
                     <p className="text-sm font-bold uppercase tracking-wider text-red-700">

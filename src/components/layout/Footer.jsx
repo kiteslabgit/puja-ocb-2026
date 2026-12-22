@@ -5,8 +5,8 @@ import { BrandCrest } from '../common/BrandCrest';
 import { ResilientImage } from '../common/ResilientImage';
 
 export function Footer({ onNavigate }) {
-  const { lang, t, isBn } = useLanguage();
-  const addressLines = FOOTER_CONTENT.addressLines[lang];
+  const { t, isBn } = useLanguage();
+  const addressLines = t(FOOTER_CONTENT.addressLines);
 
   const handleNavClick = (e, item) => {
     e.preventDefault();
@@ -57,7 +57,7 @@ export function Footer({ onNavigate }) {
             >
               {t(SITE_META.brandTitle)}
             </h2>
-            <p className="text-sm sm:text-base font-semibold text-red-50 mt-0.5">
+            <p className="text-sm sm:text-base font-semibold text-red-50 whitespace-nowrap mt-0.5">
               {t(SITE_META.brandSub)}
             </p>
           </div>
