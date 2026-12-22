@@ -138,28 +138,28 @@ export const INVITATION_CONTENT = {
   },
   hosts: [
     {
-      name: { en: 'A B M Abdus Sattar', bn: 'এ বি এম আব্দুস সাত্তার' },
+      name: { en: 'Mr. A B M Abdus Sattar', bn: 'জনাব এ বি এম আব্দুস সাত্তার' },
       role: {
         en: 'General Secretary, Officers Club Dhaka',
         bn: 'সাধারণ সম্পাদক, অফিসার্স ক্লাব ঢাকা',
       },
     },
     {
-      name: { en: 'Bijon Kanti Sarker', bn: 'বিজন কান্তি সরকার' },
+      name: { en: 'Shri Bijon Kanti Sarker', bn: 'শ্রী বিজন কান্তি সরকার' },
       role: {
         en: 'Chairman, Puja Udjapon Sub-Committee, Officers Club Dhaka',
         bn: 'চেয়ারম্যান, পূজা উদযাপন উপকমিটি, অফিসার্স ক্লাব ঢাকা',
       },
     },
     {
-      name: { en: 'Tapan Chandra Majumder', bn: 'তপন চন্দ্র মজুমদার' },
+      name: { en: 'Shri Tapan Chandra Majumder', bn: 'শ্রী তপন চন্দ্র মজুমদার' },
       role: {
         en: 'Co-Chairman, Puja Udjapon Sub-Committee, Officers Club Dhaka',
         bn: 'কো-চেয়ারম্যান, পূজা উদযাপন উপকমিটি, অফিসার্স ক্লাব ঢাকা',
       },
     },
     {
-      name: { en: 'Rathindra Nath Dutta', bn: 'রথীন্দ্র নাথ দত্ত' },
+      name: { en: 'Shri Rathindra Nath Dutta', bn: 'শ্রী রথীন্দ্র নাথ দত্ত' },
       role: {
         en: 'Member Secretary, Puja Udjapon Sub-Committee, Officers Club Dhaka',
         bn: 'সদস্যসচিব, পূজা উদযাপন উপকমিটি, অফিসার্স ক্লাব ঢাকা',
